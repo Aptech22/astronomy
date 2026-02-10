@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+        <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+
+<body>
+    
+<div class="stars" ></div>
+
+    <div id="header"></div>
+
+    <section class="andromeda-hero" id="overview">
+        <div class="container">
+            <h1 class="andromeda-title animate__animated animate__fadeInDown">Andromeda Galaxy</h1>
+            <p class="andromeda-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                Messier 31 (M31), our closest spiral galaxy neighbor and the largest galaxy in the Local Group. 
+                Located 2.537 million light-years from Earth, Andromeda is on a collision course with the Milky Way 
+                and will merge with our galaxy in about 4.5 billion years.
+            </p>
+            <div class="galaxy-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">220K ly</div>
+                            <div class="stat-label">Diameter</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">1 Trillion</div>
+                            <div class="stat-label">Stars</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">2.537M ly</div>
+                            <div class="stat-label">Distance</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">~10B yr</div>
+                            <div class="stat-label">Age</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards-section" id="features">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Galactic Features & Structure</h2>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Black Hole.webp" alt="">
+                        </div>
+                        <h3 class="feature-title">Supermassive Black Hole</h3>
+                        <p class="feature-description">
+                            Andromeda's center contains a supermassive black hole with approximately 
+                            100-140 million solar masses, over 30 times larger than Sagittarius A* in 
+                            the Milky Way. It's surrounded by a dense cluster of blue stars.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-andromeda">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Spiral Structure.jfif" alt="">
+                        </div>
+                        <h3 class="feature-title">Spiral Structure</h3>
+                        <p class="feature-description">
+                            Andromeda is a barred spiral galaxy (type Sb) with two major arms and several 
+                            minor arms. Its spiral structure is more pronounced than the Milky Way's, 
+                            making it an ideal template for studying spiral galaxy morphology.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-andromeda">
+                               <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Satellite Galaxies.jfif" alt="">
+                        </div>
+                        <h3 class="feature-title">Satellite Galaxies</h3>
+                        <p class="feature-description">
+                            Andromeda has at least 14 dwarf galaxies orbiting it, including M32 and M110. 
+                            These satellite galaxies are being slowly absorbed, and their tidal streams 
+                            provide evidence of past galactic cannibalism.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-andromeda">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Stellar Populations.jpg" alt="">
+                        </div>
+                        <h3 class="feature-title">Stellar Populations</h3>
+                        <p class="feature-description">
+                            Andromeda contains diverse stellar populations: young blue stars in the spiral 
+                            arms, older yellow stars in the bulge, and ancient red stars in the halo. 
+                            Its stellar halo extends over 1 million light-years.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-andromeda">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                           <img src="assets/images/Interstellar Medium.webp" alt="">
+                        </div>
+                        <h3 class="feature-title">Interstellar Medium</h3>
+                        <p class="feature-description">
+                            Andromeda's interstellar medium contains about 7.2×10⁹ solar masses of neutral 
+                            hydrogen. It has numerous H II regions, molecular clouds, and dust lanes that 
+                            trace its spiral structure and star-forming regions.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-andromeda">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/history.jfif" alt="">
+                        </div>
+                        <h3 class="feature-title">Formation History</h3>
+                        <p class="feature-description">
+                            Andromeda formed through hierarchical merging of smaller galaxies over 10 billion 
+                            years. Evidence suggests a major merger about 2 billion years ago that triggered 
+                            intense star formation and shaped its current structure.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-andromeda">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="info-cards" id="collision">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInLeft">
+                    <div class="info-card andromeda-card-collision">
+                        <h3 class="info-title">
+                            Galactic Collision
+                        </h3>
+                        <p class="feature-description" style="margin-bottom: 1.5rem;">
+                            Andromeda is approaching the Milky Way at about 110 km/s. In 4.5 billion years, 
+                            they will collide and merge to form "Milkomeda" or "Andromilky." Stars are so far 
+                            apart that direct collisions are unlikely.
+                        </p>
+                        <div class="info-button">
+                            <button class="btn btn-andromeda">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInUp">
+                    <div class="info-card andromeda-card-history">
+                        <h3 class="info-title">
+                            Observation History
+                        </h3>
+                        <p class="feature-description" style="margin-bottom: 1.5rem;">
+                            First recorded by Persian astronomer Al-Sufi in 964 AD as "little cloud." 
+                            Charles Messier cataloged it as M31 in 1764. Edwin Hubble identified it as a 
+                            separate galaxy in 1923, proving the universe extends beyond the Milky Way.
+                        </p>
+                        <div class="info-button">
+                            <button class="btn btn-andromeda">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInRight">
+                    <div class="info-card andromeda-card-research">
+                        <h3 class="info-title">
+                             Current Research
+                        </h3>
+                        <p class="feature-description" style="margin-bottom: 1.5rem;">
+                            Hubble Space Telescope studies star formation rates. Spitzer examines dust and 
+                            gas. Chandra observes X-ray sources. The PHAT survey mapped millions of stars. 
+                            Future JWST observations will reveal more about its formation.
+                        </p>
+                        <div class="info-button">
+                            <button class="btn btn-andromeda">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+ 
+<div class="modal fade andromeda-modal" id="andromedaDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Andromeda Galaxy Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid p-0">
+                    <div class="row g-0">
+
+                        <div class="col-12">
+                            <div class="modal-image-container">
+                                <img id="andromedaModalImage" src="" alt="" class="img-fluid">
+                            </div>
+                        </div>
+
+                        <div class="col-12">
+                            <div class="modal-content-container">
+                                <h3 class="modal-feature-title" id="andromedaModalTitle"></h3>
+                                <p class="modal-description" id="andromedaModalDescription"></p>
+                                
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h5 class="modal-section-title">Key Features</h5>
+                                        <ul class="info-list" id="andromedaModalInfoList"></ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="modal-section-title">Galactic Facts</h5>
+                                        <div class="facts-grid" id="andromedaModalFactsGrid"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="additional-details" id="andromedaModalAdditional"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                    <i class="fas fa-times"></i> Close
+                </button>
+                <button type="button" class="btn btn-andromeda btn-sm" id="andromedaLearnMoreBtn">
+                    <i class="fas fa-rocket"></i> Explore More
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const andromedaModalData = [
+        {
+            title: "Supermassive Black Hole",
+            description: "Andromeda's center contains one of the most massive black holes known in nearby galaxies, with an estimated mass of 100-140 million solar masses. This colossal black hole influences the dynamics of stars in the galactic core.",
+            features: [
+                "Mass: 100-140 million solar masses (30x Milky Way's Sgr A*)",
+                "Surrounded by a dense cluster of blue stars",
+                "Active in X-ray and radio wavelengths",
+                "Influences stellar orbits within 1.5 light-years",
+                "May have multiple smaller companion black holes"
+            ],
+            facts: [
+                { label: "Black Hole Mass", value: "100-140M M☉" },
+                { label: "Compared to Milky Way", value: "30x larger" },
+                { label: "Discovery", value: "1993 (Hubble)" },
+                { label: "Activity Level", value: "Low" }
+            ],
+            additional: "The black hole's relatively low activity suggests it's currently in a quiescent state, consuming little surrounding matter."
+        },
+        {
+            title: "Spiral Structure",
+            description: "Andromeda is classified as a barred spiral galaxy (type Sb) with two prominent arms that emerge from a central bar structure. Its spiral pattern is more defined than the Milky Way's.",
+            features: [
+                "Type: Barred spiral galaxy (Sb)",
+                "Two major spiral arms with dust lanes",
+                "Central bar spans approximately 8,000 light-years",
+                "Well-defined spiral pattern visible in optical light",
+                "Spiral arms rich in young, hot blue stars"
+            ],
+            facts: [
+                { label: "Galaxy Type", value: "Barred Spiral (Sb)" },
+                { label: "Major Arms", value: "2" },
+                { label: "Bar Length", value: "8,000 ly" },
+                { label: "Spiral Pattern", value: "Well-defined" }
+            ],
+            additional: "Andromeda's spiral structure serves as an important reference for studying spiral galaxy formation and evolution."
+        },
+        {
+            title: "Satellite Galaxies",
+            description: "Andromeda has a retinue of at least 14 confirmed dwarf galaxies, with many more likely awaiting discovery. These satellites provide crucial insights into galaxy formation and dark matter distribution.",
+            features: [
+                "M32: Compact elliptical galaxy being cannibalized",
+                "M110: Bright elliptical companion galaxy",
+                "Andromeda I-XIV: Dwarf spheroidal galaxies",
+                "Tidal streams from disrupted satellites visible",
+                "Total satellites estimated at 30-50"
+            ],
+            facts: [
+                { label: "Confirmed Satellites", value: "14+" },
+                { label: "Major Satellites", value: "M32, M110" },
+                { label: "Estimated Total", value: "30-50" },
+                { label: "Cannibalization", value: "Ongoing" }
+            ],
+            additional: "The distribution of Andromeda's satellites suggests its dark matter halo may be more massive and extended than previously thought."
+        },
+        {
+            title: "Stellar Populations",
+            description: "Andromeda contains diverse stellar populations that reveal its complex formation history, from ancient stars in the halo to young, hot stars in the spiral arms.",
+            features: [
+                "Halo: Ancient, metal-poor red giants",
+                "Bulge: Older, yellow-white stars",
+                "Spiral arms: Young, hot blue stars",
+                "Globular clusters: Over 450 identified",
+                "Stellar streams from past mergers"
+            ],
+            facts: [
+                { label: "Globular Clusters", value: "450+" },
+                { label: "Halo Extent", value: "1M+ light-years" },
+                { label: "Star Formation", value: "0.7-1 M☉/year" },
+                { label: "Stellar Mass", value: "1.5×10¹² M☉" }
+            ],
+            additional: "Andromeda's stellar halo extends over 1 million light-years, making it one of the largest known galactic halos."
+        },
+        {
+            title: "Interstellar Medium",
+            description: "Andromeda's interstellar medium contains vast reservoirs of gas and dust that fuel ongoing star formation, with structures that trace the galaxy's spiral arms.",
+            features: [
+                "Neutral hydrogen mass: 7.2×10⁹ solar masses",
+                "Dust lanes tracing spiral structure",
+                "Numerous H II regions (star-forming areas)",
+                "Molecular clouds in spiral arms",
+                "Diffuse ionized gas throughout disk"
+            ],
+            facts: [
+                { label: "HI Mass", value: "7.2×10⁹ M☉" },
+                { label: "Dust Mass", value: "3.6×10⁷ M☉" },
+                { label: "H II Regions", value: "Thousands" },
+                { label: "Gas Distribution", value: "Spiral arms" }
+            ],
+            additional: "The distribution of interstellar gas reveals how Andromeda's spiral density waves trigger star formation."
+        },
+        {
+            title: "Formation History",
+            description: "Andromeda formed through a series of mergers and accretion events over 10 billion years, with evidence of a major merger about 2 billion years ago that shaped its current structure.",
+            features: [
+                "Age: ~10 billion years",
+                "Major merger ~2 billion years ago",
+                "Multiple minor mergers ongoing",
+                "Formed hierarchically from smaller galaxies",
+                "Central bulge formed early in its history"
+            ],
+            facts: [
+                { label: "Age", value: "~10B years" },
+                { label: "Last Major Merger", value: "~2B years ago" },
+                { label: "Formation Method", value: "Hierarchical" },
+                { label: "Bulge Age", value: "Old" }
+            ],
+            additional: "Evidence from stellar streams suggests Andromeda is still actively accreting smaller galaxies."
+        },
+        {
+            title: "Galactic Collision",
+            description: "Andromeda is on a collision course with the Milky Way, approaching at about 110 km/s. The galaxies will begin merging in approximately 4.5 billion years.",
+            features: [
+                "Approach speed: 110 km/s towards Milky Way",
+                "Collision begins: ~4.5 billion years",
+                "Merger duration: Several billion years",
+                "Result: Giant elliptical galaxy 'Milkomeda'",
+                "Stars unlikely to collide directly"
+            ],
+            facts: [
+                { label: "Approach Speed", value: "110 km/s" },
+                { label: "Collision Start", value: "4.5B years" },
+                { label: "Current Distance", value: "2.537M ly" },
+                { label: "Merger Result", value: "Milkomeda" }
+            ],
+            additional: "Despite the dramatic merger, the vast distances between stars mean our Solar System will likely remain intact."
+        },
+        {
+            title: "Observation History",
+            description: "Andromeda has been observed for over a millennium, with its nature as an external galaxy only confirmed in the early 20th century.",
+            features: [
+                "964 AD: First recorded by Persian astronomer Al-Sufi",
+                "1764: Cataloged by Charles Messier as M31",
+                "1887: First photograph taken by Isaac Roberts",
+                "1923: Edwin Hubble identified Cepheid variables",
+                "1943: Walter Baade resolved stars in central region"
+            ],
+            facts: [
+                { label: "First Record", value: "964 AD" },
+                { label: "Messier Catalog", value: "1764" },
+                { label: "External Galaxy Proof", value: "1923" },
+                { label: "Photograph", value: "1887" }
+            ],
+            additional: "Hubble's 1923 discovery that Andromeda was far beyond the Milky Way revolutionized our understanding of the universe's scale."
+        },
+        {
+            title: "Current Research",
+            description: "Modern telescopes continue to reveal new details about Andromeda, making it one of the most studied galaxies beyond our own.",
+            features: [
+                "Hubble Space Telescope: High-resolution imaging",
+                "Spitzer Space Telescope: Infrared studies of dust",
+                "Chandra X-ray Observatory: Black hole and binary studies",
+                "PHAT survey: Panchromatic Hubble Andromeda Treasury",
+                "Future JWST observations planned"
+            ],
+            facts: [
+                { label: "Hubble Studies", value: "Since 1990" },
+                { label: "PHAT Survey", value: "2010-2013" },
+                { label: "Chandra Observations", value: "Since 1999" },
+                { label: "Future Missions", value: "JWST, Roman" }
+            ],
+            additional: "The PHAT survey mapped about one-third of Andromeda's disk in six wavelength bands, revealing over 100 million stars."
+        },
+        {
+            title: "Naked Eye Visibility",
+            description: "Andromeda is the most distant object regularly visible to the naked eye, appearing as a faint, elongated smudge under dark skies.",
+            features: [
+                "Apparent magnitude: +3.44",
+                "Angular size: 3.167° × 1° (6× full Moon width)",
+                "Best viewing: Autumn evenings, Northern Hemisphere",
+                "Location: Andromeda constellation",
+                "Distance: 2.537 million light-years"
+            ],
+            facts: [
+                { label: "Apparent Magnitude", value: "+3.44" },
+                { label: "Angular Size", value: "3.167° × 1°" },
+                { label: "Best Season", value: "Autumn" },
+                { label: "Constellation", value: "Andromeda" }
+            ],
+            additional: "The light reaching your eyes from Andromeda today began its journey 2.5 million years ago, during Earth's Pleistocene epoch."
+        },
+        {
+            title: "Scientific Importance",
+            description: "As our nearest large spiral neighbor, Andromeda serves as a crucial laboratory for understanding galaxy formation, evolution, and dynamics.",
+            features: [
+                "Template for spiral galaxy studies",
+                "Proximity allows detailed stellar population analysis",
+                "Reveals dark matter distribution through satellite dynamics",
+                "Provides insights into galaxy mergers and evolution",
+                "Reference for cosmological distance measurements"
+            ],
+            facts: [
+                { label: "Distance Reference", value: "Standard Candle" },
+                { label: "Dark Matter Studies", value: "Satellite dynamics" },
+                { label: "Evolution Studies", value: "Merger history" },
+                { label: "Importance", value: "Critical" }
+            ],
+            additional: "Andromeda's proximity allows astronomers to study individual stars, something impossible in more distant galaxies."
+        },
+        {
+            title: "Future Exploration",
+            description: "Next-generation telescopes and missions will revolutionize our understanding of Andromeda, answering fundamental questions about galaxy evolution.",
+            features: [
+                "James Webb Space Telescope: Infrared star formation studies",
+                "Nancy Grace Roman Telescope: Wide-field stellar surveys",
+                "Euclid Space Telescope: Dark matter mapping",
+                "Square Kilometre Array: Radio studies of gas",
+                "Thirty Meter Telescope: High-resolution spectroscopy"
+            ],
+            facts: [
+                { label: "JWST Launch", value: "2021" },
+                { label: "Roman Telescope", value: "2027" },
+                { label: "Euclid Telescope", value: "2023" },
+                { label: "TMT", value: "Late 2020s" }
+            ],
+            additional: "These future observations will provide unprecedented detail about Andromeda's structure, composition, and evolutionary history."
+        }
+    ];
+
+    const andromedaModal = new bootstrap.Modal(document.getElementById('andromedaDetailModal'));
+
+    function showAndromedaModal(cardIndex) {
+        const data = andromedaModalData[cardIndex];
+        
+        const cards = document.querySelectorAll('.feature-card, .info-card');
+        const card = cards[cardIndex];
+        
+        let imgSrc;
+        const imgElement = card.querySelector('img');
+        if (imgElement && imgElement.src) {
+            imgSrc = imgElement.src;
+        } else {
+            imgSrc = "https://images.unsplash.com/photo-1465101162943-5b559b6e8c77?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80";
+        }
+        
+        document.getElementById('andromedaModalImage').src = imgSrc;
+        document.getElementById('andromedaModalImage').alt = data.title;
+        
+        document.getElementById('andromedaModalTitle').textContent = data.title;
+        document.getElementById('andromedaModalDescription').textContent = data.description;
+        
+        const infoList = document.getElementById('andromedaModalInfoList');
+        infoList.innerHTML = '';
+        data.features.forEach(feature => {
+            const li = document.createElement('li');
+            li.textContent = feature;
+            infoList.appendChild(li);
+        });
+        
+        const factsGrid = document.getElementById('andromedaModalFactsGrid');
+        factsGrid.innerHTML = '';
+        data.facts.forEach(fact => {
+            const factCard = document.createElement('div');
+            factCard.className = 'fact-card';
+            factCard.innerHTML = `
+                <div class="fact-label">${fact.label}</div>
+                <div class="fact-value">${fact.value}</div>
+            `;
+            factsGrid.appendChild(factCard);
+        });
+        
+        document.getElementById('andromedaModalAdditional').innerHTML = `
+            <div class="alert alert-andromeda">
+                <i class="fas fa-info-circle"></i> ${data.additional}
+            </div>
+        `;
+        
+        document.getElementById('andromedaLearnMoreBtn').onclick = function() {
+            alert(`Opening detailed information about: ${data.title}`);
+            andromedaModal.hide();
+        };
+        
+        andromedaModal.show();
+    }
+
+    document.querySelectorAll('.btn-andromeda').forEach((button, index) => {
+        button.addEventListener('click', function (e) {
+            e.preventDefault();
+            showAndromedaModal(index);
+        });
+    });
+
+    document.querySelectorAll('.btn-andromeda, .btn-andromeda-collision, .btn-andromeda-history, .btn-andromeda-research').forEach((button, index) => {
+        button.removeEventListener('click', function () {
+            const cardTitle = this.closest('.feature-card, .info-card').querySelector('.feature-title, .info-title').textContent;
+            alert(`Exploring: ${cardTitle}\n\nThis would open detailed information about this aspect of the Andromeda Galaxy.`);
+        });
+        y
+        button.addEventListener('click', function (e) {
+            e.preventDefault();
+            showAndromedaModal(index);
+        });
+    });
+
+    document.querySelectorAll('.feature-card, .info-card').forEach((card, index) => {
+        card.setAttribute('data-index', index);
+    });
+});
+</script>
+
+    <div id="footer"></div>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>
+    
+</body>

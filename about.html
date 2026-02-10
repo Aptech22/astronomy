@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+ <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+        <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+    
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+
+<body>
+<div class="stars" ></div>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand animate__animated animate__fadeInLeft" href="index.html">
+               🌍 <span> Spacecore </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navmenu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item animate__animated animate__fadeInDown" style="animation-delay: 0.1s">
+                        <a class="nav-link " href="index.html">
+                            <i class="fas fa-home"></i> Home
+                        </a>
+                    </li>
+                    
+
+
+                    <li class="nav-item dropdown animate__animated animate__fadeInDown" style="animation-delay: 0.2s">
+                        <a class="nav-link dropdown-toggle" href="#" id="planetsDropdown" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-globe-americas"></i> Planets
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="mercury.html"><i class="fas fa-circle" style="color: #8c8c8c;"></i> Mercury</a></li>
+                            <li><a class="dropdown-item" href="venus.html"><i class="fas fa-circle" style="color: #ffcc66;"></i> Venus</a></li>
+                            <li><a class="dropdown-item" href="earth.html"><i class="fas fa-circle" style="color: #4d94ff;"></i> Earth</a></li>
+                            <li><a class="dropdown-item" href="mars.html"><i class="fas fa-circle" style="color: var(--mars-red);"></i> Mars</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="jupiter.html"><i class="fas fa-circle" style="color: var(--jupiter-brown);"></i> Jupiter</a></li>
+                            <li><a class="dropdown-item" href="saturn.html"><i class="fas fa-circle" style="color: var(--saturn-gold);"></i> Saturn</a></li>
+                            <li><a class="dropdown-item" href="uranus.html"><i class="fas fa-circle" style="color: #66ccff;"></i> Uranus</a></li>
+                            <li><a class="dropdown-item" href="neptune.html"><i class="fas fa-circle" style="color: #3366ff;"></i> Neptune</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown animate__animated animate__fadeInDown" style="animation-delay: 0.3s">
+                        <a class="nav-link dropdown-toggle" href="#" id="starsDropdown" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-star"></i> Stars
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="sun.html"><i class="fas fa-sun" style="color: #ffcc00;"></i> The Sun</a></li>
+                            <li><a class="dropdown-item" href="stellarevolution.html"><i class="fas fa-infinity"></i> Stellar Evolution</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="milkyway.html"><i class="fas fa-cloud" style="color: #cc99ff;"></i> Milky Way</a></li>
+                            <li><a class="dropdown-item" href="andromeda.html"><i class="fas fa-cloud" style="color: #9966ff;"></i> Andromeda Galaxy</a></li>
+                            <li><a class="dropdown-item" href="nebulas.html"><i class="fas fa-cloud" style="color: #ff66cc;"></i> Nebulas</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item dropdown animate__animated animate__fadeInDown" style="animation-delay: 0.5s">
+                        <a class="nav-link dropdown-toggle" href="#" id="theoriesDropdown" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-atom"></i> Theories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="bigbang.html"><i class="fas fa-expand-alt"></i> Big Bang Theory</a></li>
+                            <li><a class="dropdown-item" href="blackhole.html"><i class="fas fa-circle-notch"></i> Black Holes</a></li>
+                            <li><a class="dropdown-item" href="evolutionofearth.html"><i class="fas fa-mountain"></i> Evolution of Earth</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li class="nav-item animate__animated animate__fadeInDown" style="animation-delay: 0.6s">
+                        <a class="nav-link" href="about.html">
+                            <i class="fas fa-info-circle"></i> About
+                        </a>
+                    </li>
+                    
+                    <li class="nav-item animate__animated animate__fadeInDown" style="animation-delay: 0.7s">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope"></i> Contact
+                        </a>
+                    </li>
+                </ul>
+                
+            </div>
+        </div>
+    </nav>
+
+    <section class="about-hero">
+        <div class="container">
+            <h1 class="about-title animate__animated animate__fadeInDown">About Galaxyra Astronomy</h1>
+            <p class="about-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                We are a passionate community of astronomers, educators, and space enthusiasts dedicated to unveiling 
+                the mysteries of the universe and making cosmic knowledge accessible to everyone.
+            </p>
+            <div class="mt-5 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <a href="#mission" class="btn btn-primary me-3">
+                    <i class="fas fa-bullseye"></i> Our Mission
+                </a>
+                <a href="#team" class="btn btn-outline-primary" style="border-color: var(--neon-blue); color: var(--neon-blue);">
+                    <i class="fas fa-users"></i> Meet Our Team
+                </a>
+            </div>
+        </div>
+    </section>
+ 
+    <section id="mission" class="mission-vision-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0 animate__animated animate__fadeInLeft">
+                    <div class="mission-box">
+                        <h2 class="mission-title">Our Mission</h2>
+                        <p class="text-center">
+                            To inspire curiosity and foster understanding of the cosmos through engaging, accurate, 
+                            and accessible astronomical content. We aim to bridge the gap between complex scientific 
+                            discoveries and public comprehension.
+                        </p>
+                        <div class="mt-4">
+                            <ul style="text-align: left; padding-left: 20px;">
+                                <li>Make astronomy accessible to all ages and backgrounds</li>
+                                <li>Promote scientific literacy and critical thinking</li>
+                                <li>Share the latest discoveries from space agencies worldwide</li>
+                                <li>Foster a global community of space enthusiasts</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 animate__animated animate__fadeInRight">
+                    <div class="vision-box">
+                        <h2 class="vision-title">Our Vision</h2>
+                        <p class="text-center">
+                            To become the leading digital platform for astronomy education, where anyone can explore 
+                            the universe, understand cosmic phenomena, and participate in the ongoing journey of 
+                            space discovery.
+                        </p>
+                        <div class="mt-4">
+                            <ul style="text-align: left; padding-left: 20px;">
+                                <li>Create immersive virtual space experiences</li>
+                                <li>Develop interactive learning tools for schools</li>
+                                <li>Build a global network of amateur astronomers</li>
+                                <li>Partner with leading space agencies and research institutions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="team" class="team-section">
+        <div class="container">
+            <h2 class="team-title animate__animated animate__fadeIn">Meet Our Cosmic Guides</h2>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-user-astronaut"></i>
+                        </div>
+                        <h3 class="member-name">Dr. Sarah Chen</h3>
+                        <div class="member-role">Chief Astronomer & Founder</div>
+                        <p class="member-bio">
+                            Former NASA astrophysicist with 15+ years of research experience. Specializes in exoplanet 
+                            detection and stellar evolution. PhD in Astrophysics from Caltech.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-user-graduate"></i>
+                        </div>
+                        <h3 class="member-name">Marcus Johnson</h3>
+                        <div class="member-role">Education Director</div>
+                        <p class="member-bio">
+                            Science educator with 20 years of experience developing astronomy curriculum for schools 
+                            and museums. Masters in Science Education from Harvard.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-satellite"></i>
+                        </div>
+                        <h3 class="member-name">Dr. Elena Rodriguez</h3>
+                        <div class="member-role">Space Exploration Specialist</div>
+                        <p class="member-bio">
+                            Former ESA mission scientist with expertise in planetary geology and rover operations. 
+                            Contributed to multiple Mars missions.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-video"></i>
+                        </div>
+                        <h3 class="member-name">James Wilson</h3>
+                        <div class="member-role">Content Producer</div>
+                        <p class="member-bio">
+                            Award-winning science communicator and documentary filmmaker. Creates immersive visual 
+                            experiences that bring the cosmos to life.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3 class="member-name">Aisha Patel</h3>
+                        <div class="member-role">Technology Lead</div>
+                        <p class="member-bio">
+                            Software engineer specializing in data visualization and VR/AR experiences. Develops 
+                            interactive tools for exploring astronomical data.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 col-md-6 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="team-member">
+                        <div class="member-photo">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3 class="member-name">Dr. Kenji Tanaka</h3>
+                        <div class="member-role">Cosmology Researcher</div>
+                        <p class="member-bio">
+                            Theoretical physicist specializing in dark matter and the early universe. Professor 
+                            Emeritus at University of Tokyo and visiting scholar at CERN.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Our Impact in Numbers</h2>
+            <div class="row">
+                <div class="col-md-3 col-6 animate__animated animate__fadeIn" style="animation-delay: 0.1s">
+                    <div class="stat-box">
+                        <div class="stat-number">5M+</div>
+                        <div class="stat-label">Monthly Visitors</div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 animate__animated animate__fadeIn" style="animation-delay: 0.2s">
+                    <div class="stat-box">
+                        <div class="stat-number">200+</div>
+                        <div class="stat-label">Educational Institutions</div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 animate__animated animate__fadeIn" style="animation-delay: 0.3s">
+                    <div class="stat-box">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">Languages</div>
+                    </div>
+                </div>
+                
+                <div class="col-md-3 col-6 animate__animated animate__fadeIn" style="animation-delay: 0.4s">
+                    <div class="stat-box">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Expert Contributors</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="cta-title animate__animated animate__fadeInDown">Join Our Cosmic Journey</h2>
+            <p class="about-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                Whether you're a curious beginner or an experienced astronomer, there's a place for you in 
+                our community. Explore the universe with us!
+            </p>
+            <div class="mt-5 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <a href="contact.html" class="btn btn-primary btn-lg me-3">
+                    <i class="fas fa-envelope"></i> Get In Touch
+                </a>
+                <a href="index.html" class="btn btn-outline-primary btn-lg" style="border-color: var(--neon-blue); color: var(--neon-blue);">
+                    <i class="fas fa-rocket"></i> Start Exploring
+                </a>
+            </div>
+        </div>
+    </section>
+    
+<footer class="py-4" style="background: rgba(5, 8, 15, 0.9); border-top: 1px solid rgba(0, 243, 255, 0.2);">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <h4 style="color: var(--neon-blue); font-family: 'Orbitron', sans-serif;">Spacecore</h4>
+                    <p>Exploring the universe, one discovery at a time.</p>
+                </div>
+             
+   <div class="col mb-4">
+                    <h5 class="space-subtitle">Quick Links</h5>
+                    <ul class=' justify-content-center' type="none">
+                        <li style="font-size:15px" class="nav-item"><a class="nav-link" href="#home" class="space-body" style="text-decoration: none;">Home</a></li>
+                        <li style="font-size:15px" class="nav-item"><a class="nav-link" href="#about" class="space-body" style="text-decoration: none;">About us</a></li>
+                        <li style="font-size:15px" class="nav-item"><a class="nav-link" href="#bigbang" class="space-body" style="text-decoration: none;">Big Bang</a></li>
+                        <li style="font-size:15px" class="nav-item"><a class="nav-link" href="#blackhole" class="space-body" style="text-decoration: none;">Black Hole</a></li>
+                        <li style="font-size:15px" class="nav-item"><a class="nav-link" href="contact.html" class="space-body" style="text-decoration: none;">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col text-md-end">
+                    <p>&copy; 2025 Spacecore. All rights reserved.</p>
+                    <p>Follow us: 
+                        <a href="#" style="color: var(--neon-blue); margin: 0 5px;"><i class="fab fa-twitter"></i></a>
+                        <a href="#" style="color: var(--neon-blue); margin: 0 5px;"><i class="fab fa-facebook"></i></a>
+                        <a href="#" style="color: var(--neon-blue); margin: 0 5px;"><i class="fab fa-instagram"></i></a>
+                        <a href="#" style="color: var(--neon-blue); margin: 0 5px;"><i class="fab fa-youtube"></i></a>
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+    <script src="assets/js/header.js"></script>
+</html>

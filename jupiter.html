@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            text-shadow: none !important;
+            -webkit-text-stroke: 0 !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            filter: none !important;
+            backdrop-filter: none !important;
+            color: var(--neon-blue) !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .section-title,
+        .hero-title,
+        .planet-title,
+        .feature-title,
+        .hero-main-title,
+        .milkyway-title,
+        .andromeda-title,
+        .nebula-title,
+        .sun-title,
+        .stellar-title,
+        .jupiter-title,
+        .saturn-title,
+        .uranus-title,
+        .neptune-title,
+        .mars-title,
+        .earth-title,
+        .venus-title,
+        .mercury-title,
+        .about-title,
+        .contact-title,
+        .iss-title,
+        .modal-title,
+        .timeline-title,
+        .card-title,
+        .feature-title {
+            text-shadow: none !important;
+            -webkit-text-stroke: 0 !important;
+            filter: none !important;
+            backdrop-filter: none !important;
+            -webkit-background-clip: initial !important;
+            background-clip: initial !important;
+            -webkit-text-fill-color: initial !important;
+            background: none !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        .section-title,
+        .about-title,
+        .contact-title {
+            color: var(--neon-blue) !important;
+        }
+
+        .mercury-title,
+        .mercury-hero h1 {
+            color: var(--mercury-light) !important;
+        }
+
+        .venus-title,
+        .venus-hero h1 {
+            color: var(--venus-yellow) !important;
+        }
+
+        .earth-title,
+        .earth-hero h1 {
+            color: var(--earth-blue) !important;
+        }
+
+        .mars-title,
+        .mars-hero h1 {
+            color: var(--mars-red) !important;
+        }
+
+        .jupiter-title,
+        .jupiter-hero h1 {
+            color: var(--jupiter-brown) !important;
+        }
+
+        .saturn-title,
+        .saturn-hero h1 {
+            color: var(--saturn-gold) !important;
+        }
+
+        .uranus-title,
+        .uranus-hero h1 {
+            color: var(--uranus-blue) !important;
+        }
+
+        .neptune-title,
+        .neptune-hero h1 {
+            color: var(--andromeda-cyan) !important;
+        }
+
+        .sun-title,
+        .sun-hero h1 {
+            color: var(--sun-yellow) !important;
+        }
+
+        .stellar-title,
+        .stellar-hero h1 {
+            color: var(--star-gold) !important;
+        }
+
+        .milkyway-title,
+        .milkyway-hero h1 {
+            color: var(--galaxy-cyan) !important;
+        }
+
+        .andromeda-title,
+        .andromeda-hero h1 {
+            color: var(--andromeda-cyan) !important;
+        }
+
+        .nebula-title,
+        .nebula-hero h1 {
+            color: var(--nebula-cyan) !important;
+        }
+
+        .iss-title,
+        .iss-hero h1 {
+            color: var(--iss-blue) !important;
+        }
+
+        .planet-title {
+            color: var(--planet-orange) !important;
+        }
+
+        .feature-title {
+            color: var(--comet-green) !important;
+        }
+
+        .card-title {
+            color: var(--starlight) !important;
+        }
+
+        h1,
+        h2,
+        h3 {
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+        }
+
+        .hero-main-title,
+        .milkyway-title,
+        .andromeda-title,
+        .nebula-title,
+        .sun-title,
+        .stellar-title,
+        .jupiter-title,
+        .saturn-title,
+        .uranus-title,
+        .neptune-title,
+        .mars-title,
+        .earth-title,
+        .venus-title,
+        .mercury-title {
+            background: none !important;
+            background-image: none !important;
+        }
+    </style>
+</head>
+
+<body>
+    
+<div class="stars" ></div>
+
+    <div id="header"></div>
+
+    <section class="jupiter-hero">
+        <div class="container">
+            <h1 class="jupiter-title animate__animated animate__fadeInDown">Jupiter</h1>
+            <p class="jupiter-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                The largest planet in our Solar System, a gas giant with a mass one-thousandth that of the Sun.
+                Jupiter is known for its Great Red Spot and numerous moons, including the four large Galilean moons.
+            </p>
+
+            <div class="planet-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">139,820 km</div>
+                            <div class="stat-label">Diameter</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">11.86 years</div>
+                            <div class="stat-label">Orbital Period</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">778.5M km</div>
+                            <div class="stat-label">From Sun</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">79</div>
+                            <div class="stat-label">Known Moons</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards-section">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Jupiter's Majestic Features</h2>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/jupiter1.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Great Red Spot</h3>
+                        <p class="feature-description">
+                            A giant persistent storm larger than Earth that has been raging for at least
+                            400 years. This anticyclonic storm features wind speeds up to 432 km/h and
+                            is slowly shrinking but remains the largest storm in the Solar System.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-jupiter">
+                               <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/jpier-2.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Galilean Moons</h3>
+                        <p class="feature-description">
+                            The four largest moons discovered by Galileo in 1610: Io (volcanic), Europa
+                            (icy with subsurface ocean), Ganymede (largest moon in Solar System), and
+                            Callisto (heavily cratered). Each is a unique world with potential for life.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-jupiter">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ring.avif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Ring System</h3>
+                        <p class="feature-description">
+                            Jupiter has a faint planetary ring system composed of three main segments:
+                            an inner torus of particles (halo ring), a relatively bright main ring,
+                            and an outer gossamer ring. The rings are made of dust particles from impacts.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-jupiter">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/jupiter-4.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Powerful Magnetosphere</h3>
+                        <p class="feature-description">
+                            Jupiter has the strongest magnetic field of any planet in our Solar System,
+                            14 times stronger than Earth's. Its magnetosphere extends up to 7 million km
+                            toward the Sun and as far as Saturn's orbit in the opposite direction.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-jupiter">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/layers.avif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Atmospheric Layers</h3>
+                        <p class="feature-description">
+                            Jupiter's atmosphere is composed of approximately 90% hydrogen and 10% helium,
+                            with trace amounts of methane, water vapor, ammonia, and silicon compounds.
+                            Distinct cloud bands and zones create its colorful appearance.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-jupiter">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/jupitr6.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Space Missions</h3>
+                        <p class="feature-description">
+                            Multiple spacecraft have studied Jupiter including Pioneer, Voyager, Galileo,
+                            Cassini, and Juno. Juno currently orbits Jupiter, studying its composition,
+                            gravitational field, magnetic field, and polar magnetosphere.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-jupiter">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section class="info-cards">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInLeft">
+                    <div class="info-card">
+                        <h3 class="info-title">Planetary Protector</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Jupiter's massive gravity acts as a cosmic vacuum cleaner, deflecting or
+                            capturing comets and asteroids that might otherwise threaten Earth,
+                            making it our Solar System's protective big brother.
+                        </p>
+                        <button class="btn btn-jupiter">
+                           <i class="fas fa-search"></i> See Details
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInUp">
+                    <div class="info-card">
+                        <h3 class="info-title">Internal Heat</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Jupiter radiates more heat than it receives from the Sun, generating
+                            internal heat through the Kelvin-Helmholtz mechanism of gradual
+                            gravitational compression, creating powerful atmospheric convection.
+                        </p>
+                        <button class="btn btn-jupiter">
+                              <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInRight">
+                    <div class="info-card">
+                        <h3 class="info-title">Observation Tips</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Jupiter is easily visible to the naked eye as a bright star. Through
+                            binoculars, you can see its four largest moons. A small telescope
+                            reveals cloud bands and the Great Red Spot when facing Earth.
+                        </p>
+                        <button class="btn btn-jupiter">
+                             <i class="fas fa-search"></i> See Details
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade jupiter-modal" id="jupiterDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Jupiter Exploration</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid p-0">
+                        <div class="row g-0">
+                            <div class="col-12">
+                                <div class="modal-image-container">
+                                    <img id="jupiterModalImage" src="" alt="" class="img-fluid">
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <div class="modal-content-container">
+                                    <h3 class="modal-feature-title" id="jupiterModalTitle"></h3>
+                                    <p class="modal-description" id="jupiterModalDescription"></p>
+
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Key Features</h5>
+                                            <ul class="info-list" id="jupiterModalInfoList"></ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Quick Facts</h5>
+                                            <div class="facts-grid" id="jupiterModalFactsGrid"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="additional-details" id="jupiterModalAdditional"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                        <i class="fas fa-times"></i> Close
+                    </button>
+                    <button type="button" class="btn btn-jupiter btn-sm" id="jupiterLearnMoreBtn">
+                        <i class="fas fa-rocket"></i> Explore More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            createStars();
+
+            const jupiterModalData = [
+                {
+                    title: "Great Red Spot",
+                    description: "The Great Red Spot is a giant persistent storm larger than Earth that has been raging for at least 400 years, making it the longest-lasting storm in the Solar System.",
+                    features: [
+                        "Diameter: 16,350 km (currently)",
+                        "Wind speeds: Up to 432 km/h (270 mph)",
+                        "Anticyclonic rotation: Counterclockwise",
+                        "Located in Jupiter's southern hemisphere",
+                        "Has been shrinking but remains massive"
+                    ],
+                    facts: [
+                        { label: "Diameter", value: "16,350 km" },
+                        { label: "Wind Speed", value: "432 km/h" },
+                        { label: "Age", value: "400+ years" },
+                        { label: "Location", value: "22°S latitude" }
+                    ],
+                    additional: "The Great Red Spot has been continuously observed since 1830 and may have existed since 1665."
+                },
+                {
+                    title: "Galilean Moons",
+                    description: "Discovered by Galileo Galilei in 1610, these four large moons revolutionized our understanding of the Solar System and remain key targets for exploration.",
+                    features: [
+                        "Io: Most volcanically active body in Solar System",
+                        "Europa: Icy surface with subsurface ocean",
+                        "Ganymede: Largest moon (larger than Mercury)",
+                        "Callisto: Heavily cratered ancient surface",
+                        "All tidally locked to Jupiter"
+                    ],
+                    facts: [
+                        { label: "Io Diameter", value: "3,643 km" },
+                        { label: "Europa Diameter", value: "3,122 km" },
+                        { label: "Ganymede Diameter", value: "5,268 km" },
+                        { label: "Callisto Diameter", value: "4,821 km" }
+                    ],
+                    additional: "Europa's subsurface ocean may contain twice as much water as all of Earth's oceans combined."
+                },
+                {
+                    title: "Ring System",
+                    description: "Jupiter has a faint ring system discovered by Voyager 1 in 1979, composed mainly of dust particles from meteoroid impacts on the inner moons.",
+                    features: [
+                        "Halo ring: Innermost, torus-shaped",
+                        "Main ring: Brightest, 6,400-129,000 km from Jupiter",
+                        "Gossamer rings: Outermost, very faint",
+                        "Composition: Mostly microscopic dust",
+                        "Source: Impacts on Metis and Adrastea"
+                    ],
+                    facts: [
+                        { label: "Main Ring Width", value: "6,500 km" },
+                        { label: "Outer Radius", value: "226,000 km" },
+                        { label: "Thickness", value: "30 km" },
+                        { label: "Discovery", value: "1979 (Voyager 1)" }
+                    ],
+                    additional: "Jupiter's rings are much fainter than Saturn's and were only discovered by spacecraft."
+                },
+                {
+                    title: "Powerful Magnetosphere",
+                    description: "Jupiter has the strongest magnetic field of any planet in our Solar System, creating a magnetosphere that extends millions of kilometers into space.",
+                    features: [
+                        "Field strength: 4.2 gauss at equator",
+                        "14 times stronger than Earth's",
+                        "Extends 7 million km toward Sun",
+                        "Traps dangerous radiation belts",
+                        "Creates intense auroras"
+                    ],
+                    facts: [
+                        { label: "Field Strength", value: "4.2 gauss" },
+                        { label: "Stronger Than Earth", value: "14x" },
+                        { label: "Magnetosphere", value: "Largest in Solar System" },
+                        { label: "Radiation Belts", value: "Extremely intense" }
+                    ],
+                    additional: "Jupiter's magnetosphere is so large that if it were visible, it would appear larger than the full Moon from Earth."
+                },
+                {
+                    title: "Atmospheric Layers",
+                    description: "Jupiter's atmosphere is divided into distinct bands and zones with complex cloud formations, driven by powerful internal heat and rapid rotation.",
+                    features: [
+                        "Composition: 90% hydrogen, 10% helium",
+                        "Cloud layers: Ammonia ice, ammonium hydrosulfide, water ice",
+                        "Belts and zones: Alternate east-west wind patterns",
+                        "Great Red Spot: Persistent storm system",
+                        "Internal heat drives convection"
+                    ],
+                    facts: [
+                        { label: "Hydrogen", value: "90%" },
+                        { label: "Helium", value: "10%" },
+                        { label: "Wind Speed", value: "Up to 620 km/h" },
+                        { label: "Cloud Layers", value: "3 main layers" }
+                    ],
+                    additional: "Jupiter's colorful bands are created by different chemicals in the clouds reacting to sunlight."
+                },
+                {
+                    title: "Space Missions",
+                    description: "Multiple spacecraft have revolutionized our understanding of Jupiter, from early flybys to current orbiters studying the giant planet in unprecedented detail.",
+                    features: [
+                        "Pioneer 10 & 11: First Jupiter flybys (1973-74)",
+                        "Voyager 1 & 2: Detailed imaging (1979)",
+                        "Galileo: First orbiter (1995-2003)",
+                        "Cassini: Flyby en route to Saturn (2000)",
+                        "Juno: Current orbiter (2016-present)"
+                    ],
+                    facts: [
+                        { label: "First Flyby", value: "1973 (Pioneer 10)" },
+                        { label: "First Orbiter", value: "1995 (Galileo)" },
+                        { label: "Current Mission", value: "Juno (2016-)" },
+                        { label: "Future Mission", value: "JUICE (ESA)" }
+                    ],
+                    additional: "Juno has revealed stunning details about Jupiter's poles, auroras, and internal structure."
+                },
+                {
+                    title: "Planetary Protector",
+                    description: "Jupiter's massive gravity acts as a cosmic vacuum cleaner, protecting Earth and other inner planets by deflecting or capturing dangerous asteroids and comets.",
+                    features: [
+                        "Gravity well traps incoming objects",
+                        "Deflects long-period comets",
+                        "Captures asteroids as temporary moons",
+                        "Reduces impact threat to Earth",
+                        "1994 Comet Shoemaker-Levy 9 impact demonstrated this"
+                    ],
+                    facts: [
+                        { label: "Mass", value: "318 Earths" },
+                        { label: "Gravity", value: "2.4x Earth's" },
+                        { label: "Known Impacts", value: "Multiple recorded" },
+                        { label: "Protective Role", value: "Significant" }
+                    ],
+                    additional: "Without Jupiter, Earth would experience 100-1000 times more asteroid and comet impacts."
+                },
+                {
+                    title: "Internal Heat",
+                    description: "Jupiter radiates more heat than it receives from the Sun, generating internal energy through gravitational compression and creating powerful atmospheric dynamics.",
+                    features: [
+                        "Kelvin-Helmholtz mechanism",
+                        "Radiates 1.67 times more heat than received",
+                        "Core temperature: ~24,000°C",
+                        "Drives powerful convection currents",
+                        "Creates complex weather patterns"
+                    ],
+                    facts: [
+                        { label: "Heat Output", value: "1.67x solar input" },
+                        { label: "Core Temperature", value: "24,000°C" },
+                        { label: "Energy Source", value: "Gravitational contraction" },
+                        { label: "Effect", value: "Drives weather" }
+                    ],
+                    additional: "If Jupiter were 80 times more massive, it would have become a brown dwarf star."
+                },
+                {
+                    title: "Observation Tips",
+                    description: "Jupiter is one of the most rewarding planets to observe, with visible features even through small telescopes and dramatic changes visible over time.",
+                    features: [
+                        "Fourth brightest object in sky (after Sun, Moon, Venus)",
+                        "Galilean moons visible in binoculars",
+                        "Cloud bands visible in small telescopes",
+                        "Great Red Spot visible when facing Earth",
+                        "Moons transit and cast shadows on Jupiter"
+                    ],
+                    facts: [
+                        { label: "Apparent Magnitude", value: "-2.94 max" },
+                        { label: "Best Viewing", value: "At opposition" },
+                        { label: "Telescope Needed", value: "3+ inch for details" },
+                        { label: "Moon Visibility", value: "Binoculars" }
+                    ],
+                    additional: "Jupiter's rapid rotation means you can see changes in just 10 minutes of observation."
+                }
+            ];
+
+            const jupiterModal = new bootstrap.Modal(document.getElementById('jupiterDetailModal'));
+
+            document.querySelectorAll('.cards-section .btn-jupiter').forEach((button, index) => {
+                button.addEventListener('click', function () {
+                    const card = this.closest('.feature-card');
+                    const imgSrc = card.querySelector('img').src;
+                    const data = jupiterModalData[index];
+
+                    document.getElementById('jupiterModalImage').src = imgSrc;
+                    document.getElementById('jupiterModalImage').alt = data.title;
+
+                    document.getElementById('jupiterModalTitle').textContent = data.title;
+                    document.getElementById('jupiterModalDescription').textContent = data.description;
+
+                    const infoList = document.getElementById('jupiterModalInfoList');
+                    infoList.innerHTML = '';
+                    data.features.forEach(feature => {
+                        const li = document.createElement('li');
+                        li.textContent = feature;
+                        infoList.appendChild(li);
+                    });
+
+                    const factsGrid = document.getElementById('jupiterModalFactsGrid');
+                    factsGrid.innerHTML = '';
+                    data.facts.forEach(fact => {
+                        const factCard = document.createElement('div');
+                        factCard.className = 'fact-card';
+                        factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                        factsGrid.appendChild(factCard);
+                    });
+
+                    document.getElementById('jupiterModalAdditional').innerHTML = `
+                <div class="alert alert-jupiter">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+
+                    document.getElementById('jupiterLearnMoreBtn').onclick = function () {
+                        alert(`Opening detailed information about: ${data.title}\n\nThis would take you to a dedicated page about ${data.title} on Jupiter.`);
+                    };
+
+                    jupiterModal.show();
+                });
+            });
+
+            document.querySelectorAll('.info-cards .btn-jupiter').forEach((button, index) => {
+                button.addEventListener('click', function () {
+                    const startIndex = 6;
+                    const data = jupiterModalData[startIndex + index];
+
+                    const tempModal = new bootstrap.Modal(document.getElementById('jupiterDetailModal'));
+
+                    const card = this.closest('.info-card');
+                    const imgSrc = card.querySelector('img') ? card.querySelector('img').src : 'assets/images/jupiter1.jpg';
+                    document.getElementById('jupiterModalImage').src = imgSrc;
+                    document.getElementById('jupiterModalImage').alt = data.title;
+
+                    document.getElementById('jupiterModalTitle').textContent = data.title;
+                    document.getElementById('jupiterModalDescription').textContent = data.description;
+
+                    const infoList = document.getElementById('jupiterModalInfoList');
+                    infoList.innerHTML = '';
+                    data.features.forEach(feature => {
+                        const li = document.createElement('li');
+                        li.textContent = feature;
+                        infoList.appendChild(li);
+                    });
+
+                    const factsGrid = document.getElementById('jupiterModalFactsGrid');
+                    factsGrid.innerHTML = '';
+                    data.facts.forEach(fact => {
+                        const factCard = document.createElement('div');
+                        factCard.className = 'fact-card';
+                        factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                        factsGrid.appendChild(factCard);
+                    });
+
+                    document.getElementById('jupiterModalAdditional').innerHTML = `
+                <div class="alert alert-jupiter">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+
+                    tempModal.show();
+                });
+            });
+
+            document.querySelectorAll('.jupiter-hero .feature-card .btn-jupiter').forEach((button, index) => {
+                button.addEventListener('click', function () {
+                    const bottomData = [
+                        {
+                            title: "Did You Know?",
+                            description: "Jupiter is full of incredible facts and records that make it one of the most fascinating planets in our Solar System.",
+                            features: [
+                                "Fastest rotation: 9h 56m (at equator)",
+                                "Massive size: Could fit 1,300 Earths inside",
+                                "Strongest magnetic field in Solar System",
+                                "Most moons: 95 confirmed satellites",
+                                "Largest planetary atmosphere"
+                            ],
+                            facts: [
+                                { label: "Rotation Speed", value: "45,300 km/h" },
+                                { label: "Volume", value: "1,321 Earths" },
+                                { label: "Magnetic Field", value: "14x Earth's" },
+                                { label: "Moons", value: "95 confirmed" }
+                            ],
+                            additional: "Jupiter's moon Ganymede is the only moon known to have its own magnetic field."
+                        },
+                        {
+                            title: "Future Exploration",
+                            description: "Multiple exciting missions are planned to explore Jupiter and its intriguing moons in unprecedented detail.",
+                            features: [
+                                "ESA's JUICE: Launch 2023, arrive 2031",
+                                "NASA's Europa Clipper: Launch 2024",
+                                "Study subsurface oceans of icy moons",
+                                "Search for signs of habitability",
+                                "Detailed mapping of Jupiter system"
+                            ],
+                            facts: [
+                                { label: "JUICE Mission", value: "ESA (2023-2031)" },
+                                { label: "Europa Clipper", value: "NASA (2024)" },
+                                { label: "Primary Target", value: "Icy moons" },
+                                { label: "Key Goal", value: "Search for life" }
+                            ],
+                            additional: "These missions could determine whether life exists in the subsurface oceans of Europa and Ganymede."
+                        }
+                    ];
+
+                    const data = bottomData[index];
+
+                    const tempModal = new bootstrap.Modal(document.getElementById('jupiterDetailModal'));
+
+                    document.getElementById('jupiterModalImage').src = index === 0 ? 'assets/images/jupiter-facts.jpg' : 'assets/images/future-exploration.jpg';
+                    document.getElementById('jupiterModalImage').alt = data.title;
+
+                    document.getElementById('jupiterModalTitle').textContent = data.title;
+                    document.getElementById('jupiterModalDescription').textContent = data.description;
+
+                    const infoList = document.getElementById('jupiterModalInfoList');
+                    infoList.innerHTML = '';
+                    data.features.forEach(feature => {
+                        const li = document.createElement('li');
+                        li.textContent = feature;
+                        infoList.appendChild(li);
+                    });
+
+                    const factsGrid = document.getElementById('jupiterModalFactsGrid');
+                    factsGrid.innerHTML = '';
+                    data.facts.forEach(fact => {
+                        const factCard = document.createElement('div');
+                        factCard.className = 'fact-card';
+                        factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                        factsGrid.appendChild(factCard);
+                    });
+
+                    document.getElementById('jupiterModalAdditional').innerHTML = `
+                <div class="alert alert-jupiter">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+
+                    tempModal.show();
+                });
+            });
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.feature-card, .info-card').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+
+        function createStars() {
+            const starsContainer = document.getElementById('stars');
+            const starCount = 150;
+
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+
+                const size = Math.random() * 2 + 1;
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+
+                star.style.left = `${Math.random() * 100}%`;
+                star.style.top = `${Math.random() * 100}%`;
+
+                const duration = Math.random() * 5 + 3;
+                star.style.animationDuration = `${duration}s`;
+
+                star.style.animationDelay = `${Math.random() * 5}s`;
+
+                starsContainer.appendChild(star);
+            }
+        }
+
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+
+    <div id="footer"></div>
+</body>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+/* Other pages */
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+/* Card titles */
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+
+<body>
+<div class="stars" ></div>
+
+    <div id="header"></div>    
+
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1 class="hero-title animate__animated animate__fadeInDown">Explore the Cosmos</h1>
+            <p class="hero-subtitle animate__animated animate__fadeInUp">Discover the wonders of our universe, from the
+                planets in our solar system to distant galaxies billions of light-years away.</p>
+            <a href="#planets" class="btn btn-primary btn-lg animate__animated animate__fadeInUp"
+                style="animation-delay: 0.3s">
+                <i class="fas fa-globe-americas"></i> Begin Your Journey
+            </a>
+        </div>
+    </section>
+
+    <section id="planets" class="content-section">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Our Solar System</h2>
+            <p class="text-center mb-5 animate__animated animate__fadeIn" style="animation-delay: 0.2s">Explore the
+                planets that orbit our Sun, each with unique characteristics and mysteries.</p>
+
+            <div class="row">
+                <div class="col-md-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="planet-card">
+                        <div class="planet-icon">
+                            <img src="assets/images/mars.gif" width="300">
+                        </div>
+                        <h3 class="planet-title">Mars</h3>
+                        <p class="planet-description">The fourth planet from the Sun, often called the "Red Planet" due
+                            to its reddish appearance. Mars has the largest volcano and deepest canyon in the solar
+                            system.</p>
+                        <div class="planet-fact">
+                            <strong>Fun Fact:</strong> A day on Mars is 24 hours and 37 minutes - almost the same as
+                            Earth!
+                        </div>
+                        <a href="mars.html" class="btn btn-outline-primary"
+                            style="border-color: var(--neon-blue); color: var(--neon-blue); margin-top: 90px; align-items: center;">Learn
+                            More</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="planet-card">
+                        <div class="planet-icon">
+                            <img src="assets/images/jupiter.webp" width="300">
+                        </div>
+                        <h3 class="planet-title">Jupiter</h3>
+                        <p class="planet-description">The largest planet in our solar system, a gas giant with a
+                            prominent Great Red Spot - a giant storm bigger than Earth that has raged for centuries.</p>
+                        <div class="planet-fact">
+                            <strong>Fun Fact:</strong> Jupiter has 79 known moons, including Ganymede, the largest moon
+                            in the solar system.
+                        </div>
+                        <a href="jupiter.html" class="btn btn-outline-primary"
+                            style="border-color: var(--neon-blue); color: var(--neon-blue); margin-top: 90px; align-items: center;">Learn
+                            More</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="planet-card">
+                        <div class="planet-icon">
+                            <img src="assets/images/sturn.gif" width="300">
+                        </div>
+                        <h3 class="planet-title">Saturn</h3>
+                        <p class="planet-description">Famous for its spectacular ring system made of ice particles,
+                            rocky debris, and dust. Saturn is the second-largest planet in our solar system.</p>
+                        <div class="planet-fact">
+                            <strong>Fun Fact:</strong> Saturn is so light that it would float in water if you could find
+                            a large enough ocean!
+                        </div>
+                        <a href="saturn.html" class="btn btn-outline-primary"
+                            style="border-color: var(--neon-blue); color: var(--neon-blue); margin-top: 90px; align-items: center;">Learn
+                            More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section id="features" class="content-section" style="background: rgba(10, 14, 23, 0.5);">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Astronomy Topics</h2>
+
+            <div class="row">
+                <div class="col-md-4 animate__animated animate__fadeInLeft" style="animation-delay: 0.2s">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <img src="assets/images/stars-nub.gif" width="300" height="250">
+                        </div>
+                        <h3 class="feature-title">Stars & Nebulas</h3>
+                        <p>Explore the life cycle of stars, from stellar nurseries in nebulas to supernovae and black
+                            holes.</p>
+                        <a href="saturn.html" class="btn btn-outline-primary"
+                            style="border-color: var(--neon-blue); color: var(--neon-blue);">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <img src="assets/images/space.webp" width="300" height="250">
+                        </div>
+                        <h3 class="feature-title">Space Exploration</h3>
+                        <p>Discover the latest missions, telescopes, and technology expanding our understanding of the
+                            cosmos.</p>
+                        <a href="nebulas.html" class="btn btn-outline-primary"
+                            style="border-color: var(--neon-blue); color: var(--neon-blue);">Learn More</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 animate__animated animate__fadeInRight" style="animation-delay: 0.4s">
+                    <div class="feature-box">
+                        <div class="feature-icon">
+                            <img src="assets/images/cos.gif" width="300" height="250">
+                        </div>
+                        <h3 class="feature-title">Cosmology</h3>
+                        <p>Study the origin, evolution, and eventual fate of the universe, from the Big Bang to dark
+                            matter.</p>
+                        <a href="stellarevolution.html" class="btn btn-outline-primary"
+                            style="border-color: var(--neon-blue); color: var(--neon-blue);">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="stats" class="content-section">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Cosmic Numbers</h2>
+
+            <div class="row">
+                <div class="col-md-3 col-6 animate__animated animate__fadeIn" style="animation-delay: 0.2s">
+                    <div class="stats-box">
+                        <div class="stats-number">8</div>
+                        <div class="stats-label">Planets in Our Solar System</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-6 animate__animated animate__fadeIn" style="animation-delay: 0.3s">
+                    <div class="stats-box">
+                        <div class="stats-number">100+ Billion</div>
+                        <div class="stats-label">Stars in Milky Way</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-6 animate__animated animate__fadeIn" style="animation-delay: 0.4s">
+                    <div class="stats-box">
+                        <div class="stats-number">13.8 Billion</div>
+                        <div class="stats-label">Years Since Big Bang</div>
+                    </div>
+                </div>
+
+                <div class="col-md-3 col-6 animate__animated animate__fadeIn" style="animation-delay: 0.5s">
+                    <div class="stats-box">
+                        <div class="stats-number">2 Trillion+</div>
+                        <div class="stats-label">Galaxies in Observable Universe</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="footer"></div>
+    
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>

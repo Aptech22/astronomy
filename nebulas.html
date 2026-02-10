@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+          <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+    
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+<body>
+
+<div class="stars" ></div>
+    <div id="header"></div>
+
+    <section class="nebula-hero" id="overview">
+        <div class="container">
+            <h1 class="nebula-title animate__animated animate__fadeInDown">Nebulae</h1>
+            <p class="nebula-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                Cosmic clouds of gas and dust where stars are born and die. Nebulae are among the most 
+                beautiful and scientifically important objects in the universe, serving as stellar nurseries, 
+                star graveyards, and chemical factories that enrich the cosmos with heavy elements.
+            </p>
+
+            <div class="nebula-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">4 Types</div>
+                            <div class="stat-label">Main Categories</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">10-100 ly</div>
+                            <div class="stat-label">Typical Size</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">-260°C to 10K°C</div>
+                            <div class="stat-label">Temperature Range</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">99% Gas</div>
+                            <div class="stat-label">Composition</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards-section" id="types">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Types of Nebulae</h2>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                             <img src="assets/images/Emission Nebulae.webp" alt="">
+                        </div>
+                        <h3 class="feature-title">Emission Nebulae</h3>
+                        <p class="feature-description">
+                            Brightly glowing clouds of ionized gas that emit their own light. Heated by nearby 
+                            hot stars, they glow in characteristic red (hydrogen alpha), green (oxygen), and 
+                            blue (hydrogen beta) colors. Examples: Orion Nebula, Lagoon Nebula.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-nebula">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Reflection Nebulae.jfif" alt="">
+                        </div>
+                        <h3 class="feature-title">Reflection Nebulae</h3>
+                        <p class="feature-description">
+                            Clouds of dust that reflect light from nearby stars. They typically appear blue 
+                            because blue light is scattered more efficiently than red light. Unlike emission 
+                            nebulae, they don't emit their own light. Examples: Pleiades Nebula, Witch Head.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-nebula">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Planetary Nebulae.jpg" alt="">
+                        </div>
+                        <h3 class="feature-title">Planetary Nebulae</h3>
+                        <p class="feature-description">
+                            Shells of gas ejected from dying low-mass stars. Despite the name, they have 
+                            nothing to do with planets. They represent the final stages of stars like our Sun. 
+                            Examples: Ring Nebula, Helix Nebula, Cat's Eye Nebula.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-nebula">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Supernova Remnants.jpg" alt="">
+                        </div>
+                        <h3 class="feature-title">Supernova Remnants</h3>
+                        <p class="feature-description">
+                            Expanding clouds of debris from exploded massive stars. These nebulae are rich in 
+                            heavy elements and shock waves that can trigger new star formation. Examples: 
+                            Crab Nebula, Veil Nebula, Cassiopeia A.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-nebula">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Dark Nebulae.jfif" alt="">
+                        </div>
+                        <h3 class="feature-title">Dark Nebulae</h3>
+                        <p class="feature-description">
+                            Dense clouds of dust that block background light, appearing as dark patches 
+                            against brighter regions. They are cold molecular clouds where new stars form. 
+                            Examples: Horsehead Nebula, Coalsack Nebula, Pipe Nebula.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-nebula">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Wolf-Rayet Nebulae.png" alt="">
+                        </div>
+                        <h3 class="feature-title">Wolf-Rayet Nebulae</h3>
+                        <p class="feature-description">
+                            Nebulae around massive Wolf-Rayet stars that shed enormous amounts of material 
+                            through intense stellar winds. These nebulae are rich in processed elements and 
+                            have complex, often asymmetric shapes. Examples: Crescent Nebula.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-nebula">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-cards" id="formation">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4 animate__animated animate__fadeInLeft">
+                <div class="info-card nebula-card-formation">
+                    <h3 class="info-title">
+                         Formation Processes
+                    </h3>
+                    <p class="feature-description" style="margin-bottom: 1.5rem;">
+                        Nebulae form through various processes: gravitational collapse of interstellar 
+                        clouds, stellar winds from massive stars, supernova explosions, and planetary 
+                        nebula ejection. They constantly recycle material between stars and interstellar 
+                        space.
+                    </p>
+                    <div class="info-button">
+                        <button class="btn btn-nebula">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 animate__animated animate__fadeInUp">
+                <div class="info-card nebula-card-chemistry">
+                    <h3 class="info-title">
+                        Chemical Composition
+                    </h3>
+                    <p class="feature-description" style="margin-bottom: 1.5rem;">
+                        Nebulae are 99% gas (mostly hydrogen and helium) and 1% dust (silicates, carbon, 
+                        ice). They contain complex organic molecules and are enriched with heavy elements 
+                        from previous generations of stars—crucial for planet and life formation.
+                    </p>
+                    <div class="info-button">
+                        <button class="btn btn-nebula">
+                             <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 animate__animated animate__fadeInRight">
+                <div class="info-card nebula-card-observation">
+                    <h3 class="info-title">
+                        Observation Methods
+                    </h3>
+                    <p class="feature-description" style="margin-bottom: 1.5rem;">
+                        Different nebula types require different observation techniques: optical for 
+                        emission and reflection nebulae, infrared for dark nebulae, radio for molecular 
+                        clouds, and X-ray for supernova remnants. Each wavelength reveals different 
+                        aspects of nebular physics.
+                    </p>
+                    <div class="info-button">
+                        <button class="btn btn-nebula">
+                           <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade nebula-modal" id="nebulaDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Nebulae Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid p-0">
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="modal-image-container">
+                                <img id="nebulaModalImage" src="" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="modal-content-container">
+                                <h3 class="modal-feature-title" id="nebulaModalTitle"></h3>
+                                <p class="modal-description" id="nebulaModalDescription"></p>
+                                
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h5 class="modal-section-title">Key Characteristics</h5>
+                                        <ul class="info-list" id="nebulaModalInfoList"></ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="modal-section-title">Quick Facts</h5>
+                                        <div class="facts-grid" id="nebulaModalFactsGrid"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="additional-details" id="nebulaModalAdditional"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                    <i class="fas fa-times"></i> Close
+                </button>
+                <button type="button" class="btn btn-nebula btn-sm" id="nebulaLearnMoreBtn">
+                    <i class="fas fa-rocket"></i> Explore More
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+   
+    const nebulaModalData = [
+        {
+            title: "Emission Nebulae",
+            description: "Emission nebulae are interstellar clouds of ionized gas that emit light at various colors. They are often called H II regions because they're primarily composed of ionized hydrogen.",
+            features: [
+                "Ionized by ultraviolet radiation from nearby hot stars",
+                "Emit characteristic colors: red (H-alpha), green (O III), blue (H-beta)",
+                "Temperatures: 8,000-20,000 K",
+                "Densities: 100-10,000 particles/cm³",
+                "Often associated with ongoing star formation"
+            ],
+            facts: [
+                { label: "Primary Gas", value: "Ionized Hydrogen" },
+                { label: "Temperature", value: "8,000-20,000 K" },
+                { label: "Color", value: "Red (H-alpha)" },
+                { label: "Examples", value: "Orion, Lagoon" }
+            ],
+            additional: "The distinctive red color comes from hydrogen alpha emission at 656.3 nm wavelength."
+        },
+        {
+            title: "Reflection Nebulae",
+            description: "Reflection nebulae are clouds of interstellar dust that reflect light from nearby stars rather than emitting their own light. They typically appear blue due to Rayleigh scattering.",
+            features: [
+                "Reflect light from nearby stars",
+                "Blue color from efficient blue light scattering",
+                "Composed of fine dust grains (0.1-1 micron)",
+                "Often associated with young stellar clusters",
+                "Can coexist with emission nebulae"
+            ],
+            facts: [
+                { label: "Light Source", value: "Reflected starlight" },
+                { label: "Typical Color", value: "Blue" },
+                { label: "Dust Size", value: "0.1-1 micron" },
+                { label: "Examples", value: "Pleiades, Witch Head" }
+            ],
+            additional: "The blue color results from the same scattering process that makes Earth's sky appear blue."
+        },
+        {
+            title: "Planetary Nebulae",
+            description: "Planetary nebulae are shells of gas ejected from dying low- to intermediate-mass stars. Despite their name, they have no relation to planets—the name comes from their round, planet-like appearance in early telescopes.",
+            features: [
+                "Formed during asymptotic giant branch phase",
+                "Central white dwarf ionizes the ejected shell",
+                "Complex shapes: rings, butterflies, hourglasses",
+                "Short-lived: 10,000-50,000 years",
+                "Enrich interstellar medium with heavy elements"
+            ],
+            facts: [
+                { label: "Source Stars", value: "1-8 solar masses" },
+                { label: "Lifespan", value: "10,000-50,000 yr" },
+                { label: "Central Star", value: "White dwarf" },
+                { label: "Examples", value: "Ring, Helix, Cat's Eye" }
+            ],
+            additional: "These represent the future fate of our Sun in about 5 billion years."
+        },
+        {
+            title: "Supernova Remnants",
+            description: "Supernova remnants are expanding clouds of debris from massive stars that exploded in supernovae. They play crucial roles in enriching galaxies with heavy elements and triggering new star formation.",
+            features: [
+                "Created by Type II or Type Ia supernovae",
+                "Expand at thousands of km/s",
+                "Produce shock waves that heat interstellar gas",
+                "Often contain pulsars or neutron stars",
+                "Sources of cosmic rays"
+            ],
+            facts: [
+                { label: "Expansion Speed", value: "1,000-10,000 km/s" },
+                { label: "Temperature", value: "10⁶-10⁷ K" },
+                { label: "Lifespan", value: "~100,000 years" },
+                { label: "Examples", value: "Crab, Veil, Cassiopeia A" }
+            ],
+            additional: "Supernova remnants are the primary source of elements heavier than iron in the universe."
+        },
+        {
+            title: "Dark Nebulae",
+            description: "Dark nebulae are dense molecular clouds that block background light, appearing as dark patches against brighter regions. They are cold nurseries where new stars form.",
+            features: [
+                "Cold molecular clouds (10-50 K)",
+                "High densities (10²-10⁶ molecules/cm³)",
+                "Composed mostly of molecular hydrogen",
+                "Contain complex organic molecules",
+                "Sites of ongoing star formation"
+            ],
+            facts: [
+                { label: "Temperature", value: "10-50 K" },
+                { label: "Main Molecule", value: "H₂" },
+                { label: "Detection", value: "Radio, infrared" },
+                { label: "Examples", value: "Horsehead, Coalsack" }
+            ],
+            additional: "These clouds are so dense that visible light cannot penetrate them, but infrared and radio telescopes can peer inside."
+        },
+        {
+            title: "Wolf-Rayet Nebulae",
+            description: "Wolf-Rayet nebulae are formed around massive Wolf-Rayet stars that lose mass through powerful stellar winds. These nebulae are rich in processed elements and have complex morphologies.",
+            features: [
+                "Created by massive stars (>25 solar masses)",
+                "Extremely strong stellar winds (1,000-3,000 km/s)",
+                "Rich in helium, carbon, nitrogen, oxygen",
+                "Complex, often asymmetric shapes",
+                "Relatively short-lived (~100,000 years)"
+            ],
+            facts: [
+                { label: "Star Mass", value: ">25 M☉" },
+                { label: "Wind Speed", value: "1,000-3,000 km/s" },
+                { label: "Elements", value: "He, C, N, O enriched" },
+                { label: "Examples", value: "Crescent Nebula" }
+            ],
+            additional: "Wolf-Rayet stars are in the final stages of massive star evolution before supernova explosions."
+        },
+        {
+            title: "Formation Processes",
+            description: "Nebulae form through various astrophysical processes that move material between stars and the interstellar medium, creating the beautiful structures we observe.",
+            features: [
+                "Gravitational collapse of interstellar clouds",
+                "Stellar winds from massive stars",
+                "Supernova explosions",
+                "Planetary nebula ejection",
+                "Radiation pressure and photoionization"
+            ],
+            facts: [
+                { label: "Main Process", value: "Stellar evolution" },
+                { label: "Time Scale", value: "10³-10⁶ years" },
+                { label: "Gas Source", value: "Interstellar medium" },
+                { label: "Energy Source", value: "Stellar radiation" }
+            ],
+            additional: "Nebulae represent different stages of the continuous cycle of star birth, life, and death."
+        },
+        {
+            title: "Chemical Composition",
+            description: "Nebulae are chemical factories that create and distribute elements essential for planet and life formation throughout galaxies.",
+            features: [
+                "~90% hydrogen, ~9% helium, ~1% heavier elements",
+                "Dust: silicates, carbon grains, ice mantles",
+                "Complex organic molecules (PAHs, alcohols, acids)",
+                "Heavy elements from stellar nucleosynthesis",
+                "Ionized, neutral, and molecular phases"
+            ],
+            facts: [
+                { label: "Hydrogen", value: "~90%" },
+                { label: "Helium", value: "~9%" },
+                { label: "Metals", value: "~1%" },
+                { label: "Dust", value: "1% of mass" }
+            ],
+            additional: "The complex chemistry in nebulae produces prebiotic molecules that may seed planets with ingredients for life."
+        },
+        {
+            title: "Observation Methods",
+            description: "Different types of nebulae require different observational techniques across the electromagnetic spectrum to reveal their full complexity.",
+            features: [
+                "Optical: Emission and reflection nebulae",
+                "Infrared: Cold dust and embedded stars",
+                "Radio: Molecular clouds and cold gas",
+                "X-ray: Hot gas in supernova remnants",
+                "Ultraviolet: Ionization fronts and hot stars"
+            ],
+            facts: [
+                { label: "Optical", value: "Visible colors" },
+                { label: "Infrared", value: "Dust temperature" },
+                { label: "Radio", value: "Molecular lines" },
+                { label: "X-ray", value: "Hot gas (>10⁶ K)" }
+            ],
+            additional: "Multi-wavelength observations are essential to understand the complete physics of nebulae."
+        },
+        {
+            title: "Orion Nebula (M42)",
+            description: "The Orion Nebula is one of the brightest and most studied nebulae, located in Orion's sword. It's a massive star-forming region visible to the naked eye.",
+            features: [
+                "Distance: 1,344 light-years",
+                "Size: 24 light-years across",
+                "Contains Trapezium Cluster of young stars",
+                "Intense star formation ongoing",
+                "Prototype for studying star formation"
+            ],
+            facts: [
+                { label: "Distance", value: "1,344 ly" },
+                { label: "Size", value: "24 ly" },
+                { label: "Age", value: "3 million years" },
+                { label: "Type", value: "Emission nebula" }
+            ],
+            additional: "The Orion Nebula is so bright that it can be seen with the naked eye as the middle 'star' in Orion's sword."
+        },
+        {
+            title: "Crab Nebula (M1)",
+            description: "The Crab Nebula is a supernova remnant from a star that exploded in 1054 AD. It contains a rapidly spinning pulsar and is one of the most energetic objects in our galaxy.",
+            features: [
+                "Supernova recorded in 1054 AD by Chinese astronomers",
+                "Central pulsar spins 30 times per second",
+                "Expanding at 1,500 km/s",
+                "Emits across entire electromagnetic spectrum",
+                "Standard candle for astronomical distance measurements"
+            ],
+            facts: [
+                { label: "Distance", value: "6,500 ly" },
+                { label: "Age", value: "969 years" },
+                { label: "Expansion", value: "1,500 km/s" },
+                { label: "Pulsar Period", value: "33 ms" }
+            ],
+            additional: "The Crab Nebula's pulsar was one of the first discovered and remains a crucial object for studying neutron star physics."
+        },
+        {
+            title: "Stellar Nurseries",
+            description: "Nebulae serve as cosmic cradles where new stars and planetary systems form from collapsing clouds of gas and dust.",
+            features: [
+                "Gravitational collapse of molecular clouds",
+                "Formation of protostars and protoplanetary disks",
+                "Creation of organic molecules and ices",
+                "Triggering of star formation by shock waves",
+                "Birthplaces of star clusters"
+            ],
+            facts: [
+                { label: "Cloud Mass", value: "10²-10⁶ M☉" },
+                { label: "Star Formation", value: "1-100 M☉/Myr" },
+                { label: "Efficiency", value: "1-10%" },
+                { label: "Products", value: "Stars, planets" }
+            ],
+            additional: "All stars, including our Sun, formed in nebulae similar to those we observe today in distant regions of our galaxy."
+        },
+        {
+            title: "Cosmic Recycling",
+            description: "Nebulae complete the stellar life cycle by returning processed material to the interstellar medium, enriching galaxies for future generations of stars and planets.",
+            features: [
+                "Return of heavy elements to interstellar medium",
+                "Creation of dust grains from stellar ejecta",
+                "Distribution of organic molecules",
+                "Triggering new star formation cycles",
+                "Chemical evolution of galaxies"
+            ],
+            facts: [
+                { label: "Recycling Time", value: "10⁷-10⁹ years" },
+                { label: "Metal Enrichment", value: "Continuous" },
+                { label: "Galactic Impact", value: "Fundamental" },
+                { label: "Life Connection", value: "Essential" }
+            ],
+            additional: "Without nebulae recycling stellar material, the universe would contain only hydrogen and helium, with no planets or life."
+        }
+    ];
+
+    const nebulaModal = new bootstrap.Modal(document.getElementById('nebulaDetailModal'));
+
+    function showNebulaModal(cardIndex) {
+        const data = nebulaModalData[cardIndex];
+        
+        const cards = document.querySelectorAll('.feature-card, .info-card');
+        const card = cards[cardIndex];
+        
+        let imgSrc;
+        const imgElement = card.querySelector('img');
+        if (imgElement && imgElement.src) {
+            imgSrc = imgElement.src;
+        } else {
+            imgSrc = "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80";
+        }
+        
+        document.getElementById('nebulaModalImage').src = imgSrc;
+        document.getElementById('nebulaModalImage').alt = data.title;
+        
+        document.getElementById('nebulaModalTitle').textContent = data.title;
+        document.getElementById('nebulaModalDescription').textContent = data.description;
+        
+        const infoList = document.getElementById('nebulaModalInfoList');
+        infoList.innerHTML = '';
+        data.features.forEach(feature => {
+            const li = document.createElement('li');
+            li.textContent = feature;
+            infoList.appendChild(li);
+        });
+        
+        const factsGrid = document.getElementById('nebulaModalFactsGrid');
+        factsGrid.innerHTML = '';
+        data.facts.forEach(fact => {
+            const factCard = document.createElement('div');
+            factCard.className = 'fact-card';
+            factCard.innerHTML = `
+                <div class="fact-label">${fact.label}</div>
+                <div class="fact-value">${fact.value}</div>
+            `;
+            factsGrid.appendChild(factCard);
+        });
+        
+        document.getElementById('nebulaModalAdditional').innerHTML = `
+            <div class="alert alert-nebula">
+                <i class="fas fa-info-circle"></i> ${data.additional}
+            </div>
+        `;
+        
+        document.getElementById('nebulaLearnMoreBtn').onclick = function() {
+            alert(`Opening detailed information about: ${data.title}`);
+            nebulaModal.hide();
+        };
+        
+        nebulaModal.show();
+    }
+
+    const nebulaButtons = document.querySelectorAll('.btn-nebula, .btn-nebula-formation, .btn-nebula-chemistry, .btn-nebula-observation');
+    
+    nebulaButtons.forEach((button, index) => {
+        const newButton = button.cloneNode(true);
+        button.parentNode.replaceChild(newButton, button);
+        
+        newButton.addEventListener('click', function (e) {
+            e.preventDefault();
+            showNebulaModal(index);
+        });
+    });
+
+    document.querySelectorAll('.feature-card, .info-card').forEach((card, index) => {
+        card.setAttribute('data-index', index);
+    });
+});
+</script>
+
+    <div id="footer"></div>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>
+    
+</body>

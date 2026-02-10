@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+          <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+    
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+
+<body>
+
+<div class="stars" ></div>
+    <div id="header"></div>
+
+    <section class="venus-hero">
+        <div class="container">
+            <h1 class="venus-title animate__animated animate__fadeInDown">Venus</h1>
+            <p class="venus-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                Earth's twin sister and the second planet from the Sun. Named after the Roman goddess of love and
+                beauty,
+                Venus is the hottest planet in our Solar System despite not being the closest to the Sun.
+            </p>
+
+            <div class="planet-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">12,104 km</div>
+                            <div class="stat-label">Diameter</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">225 days</div>
+                            <div class="stat-label">Orbital Period</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">108.2M km</div>
+                            <div class="stat-label">From Sun</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">462°C</div>
+                            <div class="stat-label">Average Temp</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="columns-section">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Exploring Venus's Mysteries</h2>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ve-atmos.png" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Thick Atmosphere</h3>
+                        <p class="card-description">
+                            Venus has the densest atmosphere of all terrestrial planets, composed mainly of
+                            carbon dioxide with clouds of sulfuric acid, creating a powerful greenhouse effect.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ve-heat.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Extreme Heat</h3>
+                        <p class="card-description">
+                            With surface temperatures hot enough to melt lead (462°C), Venus is the hottest
+                            planet in our Solar System due to its runaway greenhouse effect.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ve-rotation.webp" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Retrograde Rotation</h3>
+                        <p class="card-description">
+                            Venus rotates backwards compared to most planets. A day on Venus (243 Earth days)
+                            is longer than its year (225 Earth days).
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ve-volcanic.jfif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Volcanic Surface</h3>
+                        <p class="card-description">
+                            Venus has more volcanoes than any other planet, with over 1,600 major volcanoes
+                            or volcanic features. Most are shield volcanoes like those in Hawaii.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ve-surface.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Surface Pressure</h3>
+                        <p class="card-description">
+                            The atmospheric pressure on Venus is 92 times that of Earth - equivalent to being
+                            900 meters underwater on Earth. It would crush most spacecraft.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                               <img src="assets/images/ve-rotating-atm.jfif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Super-Rotating Atmosphere</h3>
+                        <p class="card-description">
+                            Venus's upper atmosphere rotates 60 times faster than the planet itself, with winds
+                            reaching speeds of 360 km/h - a phenomenon called super-rotation.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.7s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ve-twin.avif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Earth's Twin</h3>
+                        <p class="card-description">
+                            Venus is often called Earth's twin because of their similar size, mass, density,
+                            and composition. Both planets formed around the same time from similar materials.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.8s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                               <img src="assets/images/ve-mission.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Space Missions</h3>
+                        <p class="card-description">
+                            More than 40 spacecraft have explored Venus, including Venera (Soviet), Magellan (NASA),
+                            and Venus Express (ESA). Akatsuki is currently studying its atmosphere.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.9s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ve-condition.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Surface Conditions</h3>
+                        <p class="card-description">
+                            The Venusian surface is a dry desertscape with periodic resurfacing by volcanoes.
+                            Rocks appear orange due to the thick atmosphere filtering sunlight.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 1.0s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ve-bright.webp" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Brightest Planet</h3>
+                        <p class="card-description">
+                            Venus is the brightest natural object in the night sky after the Moon,
+                            often called the "Morning Star" or "Evening Star" depending on when it's visible.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 1.1s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                              <img src="assets/images/ve-internl.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Internal Structure</h3>
+                        <p class="card-description">
+                            Venus likely has a metallic iron core, rocky mantle, and crust. Unlike Earth,
+                            it lacks plate tectonics and has a much thicker lithosphere.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 1.2s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                 <img src="assets/images/ve-explor.jfif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Future Exploration</h3>
+                        <p class="card-description">
+                            Future missions like NASA's DAVINCI+ and VERITAS aim to study Venus's atmosphere
+                            and surface to understand why it evolved so differently from Earth.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-venus">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <div class="modal fade venus-modal" id="venusDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Venus Exploration</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid p-0">
+                        <div class="row g-0">
+                            <div class="col-12">
+                                <div class="modal-image-container">
+                                    <img id="venusModalImage" src="" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                            
+                            <div class="col-12">
+                                <div class="modal-content-container">
+                                    <h3 class="modal-feature-title" id="venusModalTitle"></h3>
+                                    <p class="modal-description" id="venusModalDescription"></p>
+                                    
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Key Features</h5>
+                                            <ul class="info-list" id="venusModalInfoList"></ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Quick Facts</h5>
+                                            <div class="facts-grid" id="venusModalFactsGrid"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="additional-details" id="venusModalAdditional"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                        <i class="fas fa-times"></i> Close
+                    </button>
+                    <button type="button" class="btn btn-venus btn-sm" id="venusLearnMoreBtn">
+                        <i class="fas fa-rocket"></i> Explore More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+    createStars();
+
+    const venusModalData = [
+        {
+            title: "Thick Atmosphere",
+            description: "Venus has the densest atmosphere of all terrestrial planets, creating immense surface pressure and a powerful greenhouse effect that traps heat.",
+            features: [
+                "Atmosphere 92 times denser than Earth's",
+                "Composed of 96.5% carbon dioxide",
+                "Clouds of sulfuric acid at 45-70 km altitude",
+                "Creates extreme greenhouse effect",
+                "Surface pressure equals 900m underwater on Earth"
+            ],
+            facts: [
+                { label: "Pressure", value: "92x Earth's" },
+                { label: "CO2 Content", value: "96.5%" },
+                { label: "Cloud Height", value: "45-70 km" },
+                { label: "Acid Clouds", value: "Sulfuric Acid" }
+            ],
+            additional: "The thick atmosphere makes surface observation difficult but also preserves geological features."
+        },
+        {
+            title: "Extreme Heat",
+            description: "Venus is the hottest planet in our Solar System with surface temperatures hot enough to melt lead and zinc.",
+            features: [
+                "Average temperature: 462°C (864°F)",
+                "Hotter than Mercury despite being farther from Sun",
+                "Uniform temperature day and night",
+                "Heat trapped by greenhouse effect",
+                "No significant temperature variations"
+            ],
+            facts: [
+                { label: "Avg Temp", value: "462°C" },
+                { label: "Max Temp", value: "482°C" },
+                { label: "Heat Source", value: "Greenhouse Effect" },
+                { label: "Comparison", value: "Hotter than Mercury" }
+            ],
+            additional: "The extreme heat is maintained by the thick CO2 atmosphere trapping solar energy."
+        },
+        {
+            title: "Retrograde Rotation",
+            description: "Venus rotates in the opposite direction to most planets, with a day longer than its year.",
+            features: [
+                "Rotates clockwise (retrograde)",
+                "Day length: 243 Earth days",
+                "Year length: 225 Earth days",
+                "Axial tilt: 177.3° (essentially upside down)",
+                "Slowest rotation of any planet"
+            ],
+            facts: [
+                { label: "Rotation", value: "Retrograde" },
+                { label: "Day Length", value: "243 Earth days" },
+                { label: "Year Length", value: "225 Earth days" },
+                { label: "Axial Tilt", value: "177.3°" }
+            ],
+            additional: "The unusual rotation may result from a giant impact early in Venus's history."
+        },
+        {
+            title: "Volcanic Surface",
+            description: "Venus has more volcanoes than any other planet in the Solar System, indicating extensive volcanic activity.",
+            features: [
+                "Over 1,600 major volcanic centers",
+                "Shield volcanoes up to 8 km high",
+                "Evidence of recent volcanic activity",
+                "Lava plains cover 80% of surface",
+                "Coronae - unique circular volcanic features"
+            ],
+            facts: [
+                { label: "Volcano Count", value: ">1,600" },
+                { label: "Surface Coverage", value: "80% lava plains" },
+                { label: "Volcano Type", value: "Shield volcanoes" },
+                { label: "Largest", value: "Maat Mons (8 km)" }
+            ],
+            additional: "Venus may still be volcanically active today, based on recent observations."
+        },
+        {
+            title: "Surface Pressure",
+            description: "The atmospheric pressure on Venus is crushing, equivalent to being nearly a kilometer underwater on Earth.",
+            features: [
+                "92 times Earth's atmospheric pressure",
+                "Equivalent to 900m underwater pressure",
+                "Would crush most submarines",
+                "Affects surface geology and erosion",
+                "Creates unique weathering patterns"
+            ],
+            facts: [
+                { label: "Pressure", value: "92 bar" },
+                { label: "Earth Equivalent", value: "900m underwater" },
+                { label: "Effect on Probes", value: "Crushing" },
+                { label: "Surface Survival", value: "<2 hours" }
+            ],
+            additional: "Only specially designed Soviet Venera landers survived briefly on the surface."
+        },
+        {
+            title: "Super-Rotating Atmosphere",
+            description: "Venus's upper atmosphere rotates much faster than the planet itself, creating hurricane-force winds.",
+            features: [
+                "Atmosphere rotates in 4 Earth days",
+                "Surface rotates in 243 Earth days",
+                "Winds reach 360 km/h (220 mph)",
+                "Clouds circle planet every 4-5 days",
+                "Creates global hurricane system"
+            ],
+            facts: [
+                { label: "Wind Speed", value: "360 km/h" },
+                { label: "Atmo Rotation", value: "4 Earth days" },
+                { label: "Surface Rotation", value: "243 Earth days" },
+                { label: "Phenomenon", value: "Super-rotation" }
+            ],
+            additional: "The cause of super-rotation remains one of Venus's greatest mysteries."
+        },
+        {
+            title: "Earth's Twin",
+            description: "Venus is often called Earth's sister planet due to their similarities in size, mass, and composition.",
+            features: [
+                "Similar size (95% of Earth's diameter)",
+                "Similar mass (81% of Earth's mass)",
+                "Similar density and composition",
+                "Both have atmospheres",
+                "Similar formation history"
+            ],
+            facts: [
+                { label: "Diameter", value: "12,104 km" },
+                { label: "Mass", value: "81% of Earth" },
+                { label: "Density", value: "5.24 g/cm³" },
+                { label: "Gravity", value: "90% of Earth" }
+            ],
+            additional: "Despite similarities, Venus evolved very differently due to its proximity to the Sun."
+        },
+        {
+            title: "Space Missions",
+            description: "Venus has been extensively explored by numerous spacecraft from multiple space agencies.",
+            features: [
+                "Over 40 successful missions",
+                "First successful landing: Venera 7 (1970)",
+                "Most detailed mapping: Magellan (1990-94)",
+                "Current orbiter: Akatsuki (Japan)",
+                "First images from surface: Venera 9"
+            ],
+            facts: [
+                { label: "Total Missions", value: "40+" },
+                { label: "First Landing", value: "1970" },
+                { label: "Current Mission", value: "Akatsuki" },
+                { label: "Next Missions", value: "DAVINCI+, VERITAS" }
+            ],
+            additional: "Future missions aim to study Venus's atmosphere and search for signs of past water."
+        },
+        {
+            title: "Surface Conditions",
+            description: "The Venusian surface is a hellish landscape of volcanic plains, mountains, and impact craters.",
+            features: [
+                "Two major continents: Ishtar and Aphrodite",
+                "Maxwell Montes - highest mountain (11 km)",
+                "Few impact craters (young surface)",
+                "Surface appears orange through atmosphere",
+                "Dry, desert-like environment"
+            ],
+            facts: [
+                { label: "Highest Point", value: "Maxwell Montes (11 km)" },
+                { label: "Continents", value: "Ishtar & Aphrodite" },
+                { label: "Surface Age", value: "~300-600 million years" },
+                { label: "Impact Craters", value: "~1,000" }
+            ],
+            additional: "The relatively young surface suggests periodic global resurfacing by volcanic activity."
+        },
+        {
+            title: "Brightest Planet",
+            description: "Venus is the brightest natural object in the night sky after the Moon, visible even in daylight.",
+            features: [
+                "Maximum magnitude: -4.9",
+                "Visible in daytime with naked eye",
+                "Called Morning/Evening Star",
+                "Highly reflective clouds (albedo: 0.76)",
+                "Cyclic appearance patterns"
+            ],
+            facts: [
+                { label: "Max Brightness", value: "-4.9 magnitude" },
+                { label: "Albedo", value: "0.76" },
+                { label: "Visibility", value: "Day & night" },
+                { label: "Distance from Sun", value: "0.72 AU" }
+            ],
+            additional: "Venus's brightness comes from its highly reflective sulfuric acid clouds."
+        },
+        {
+            title: "Internal Structure",
+            description: "Venus likely has a similar internal structure to Earth but with key differences in tectonic activity.",
+            features: [
+                "Iron core about 3,000 km radius",
+                "Rocky mantle similar to Earth's",
+                "Thick lithosphere (no plate tectonics)",
+                "Possible partially molten core",
+                "No significant magnetic field"
+            ],
+            facts: [
+                { label: "Core Radius", value: "~3,000 km" },
+                { label: "Mantle", value: "Rocky silicate" },
+                { label: "Plate Tectonics", value: "None" },
+                { label: "Magnetic Field", value: "Very weak" }
+            ],
+            additional: "The lack of plate tectonics may explain Venus's different evolutionary path."
+        },
+        {
+            title: "Future Exploration",
+            description: "New missions are planned to unravel Venus's mysteries and understand its climate evolution.",
+            features: [
+                "NASA DAVINCI+ (2029): Atmospheric probe",
+                "NASA VERITAS (2031): Surface mapper",
+                "ESA EnVision (2030s): Comprehensive study",
+                "ISRO Shukrayaan-1: Indian orbiter",
+                "Roscosmos Venera-D: Russian mission"
+            ],
+            facts: [
+                { label: "Next NASA Mission", value: "DAVINCI+ (2029)" },
+                { label: "Mapping Mission", value: "VERITAS (2031)" },
+                { label: "European Mission", value: "EnVision" },
+                { label: "Indian Mission", value: "Shukrayaan-1" }
+            ],
+            additional: "These missions will provide unprecedented insights into Venus's climate and geology."
+        }
+    ];
+
+    const venusModal = new bootstrap.Modal(document.getElementById('venusDetailModal'));
+    
+    document.querySelectorAll('.btn-venus').forEach((button, index) => {
+        button.addEventListener('click', function () {
+            const card = this.closest('.column-card');
+            const imgSrc = card.querySelector('img').src;
+            const data = venusModalData[index];
+
+            document.getElementById('venusModalImage').src = imgSrc;
+            document.getElementById('venusModalImage').alt = data.title;
+            
+            document.getElementById('venusModalTitle').textContent = data.title;
+            document.getElementById('venusModalDescription').textContent = data.description;
+            
+            const infoList = document.getElementById('venusModalInfoList');
+            infoList.innerHTML = '';
+            data.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                infoList.appendChild(li);
+            });
+            
+            const factsGrid = document.getElementById('venusModalFactsGrid');
+            factsGrid.innerHTML = '';
+            data.facts.forEach(fact => {
+                const factCard = document.createElement('div');
+                factCard.className = 'fact-card';
+                factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                factsGrid.appendChild(factCard);
+            });
+            
+            document.getElementById('venusModalAdditional').innerHTML = `
+                <div class="alert alert-venus">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+            
+            document.getElementById('venusLearnMoreBtn').onclick = function() {
+                alert(`Opening detailed information about: ${data.title}\n\nThis would take you to a dedicated page about ${data.title} on Venus.`);
+            };
+            
+            venusModal.show();
+        });
+    });
+
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+    
+    document.querySelectorAll('.column-card').forEach((el) => {
+        observer.observe(el);
+    });
+});
+
+function createStars() {
+    const starsContainer = document.getElementById('stars');
+    const starCount = 150;
+
+    for (let i = 0; i < starCount; i++) {
+        const star = document.createElement('div');
+        star.classList.add('star');
+
+        const size = Math.random() * 2 + 1;
+        star.style.width = `${size}px`;
+        star.style.height = `${size}px`;
+
+        star.style.left = `${Math.random() * 100}%`;
+        star.style.top = `${Math.random() * 100}%`;
+
+        const duration = Math.random() * 5 + 3;
+        star.style.animationDuration = `${duration}s`;
+
+        star.style.animationDelay = `${Math.random() * 5}s`;
+
+        starsContainer.appendChild(star);
+    }
+}
+
+window.addEventListener('scroll', function () {
+    const navbar = document.querySelector('.navbar');
+    if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+    </script>
+
+    <div id="footer"></div>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>

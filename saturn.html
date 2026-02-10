@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+          <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+/* Card titles */
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+
+<body>
+    
+<div class="stars" ></div>
+
+    <div id="header"></div>
+
+    <section class="saturn-hero">
+        <div class="container">
+            <h1 class="saturn-title animate__animated animate__fadeInDown">Saturn</h1>
+            <p class="saturn-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                The sixth planet from the Sun and the second-largest in our Solar System. Famous for its
+                spectacular ring system, Saturn is a gas giant with a density lower than water—it would float in a large
+                enough ocean.
+            </p>
+
+            <div class="planet-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">116,460 km</div>
+                            <div class="stat-label">Diameter</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">29.5 years</div>
+                            <div class="stat-label">Orbital Period</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">1.434B km</div>
+                            <div class="stat-label">From Sun</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">82</div>
+                            <div class="stat-label">Known Moons</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards-section">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Saturn's Spectacular Features</h2>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ST-RING.webp" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Iconic Ring System</h3>
+                        <p class="feature-description">
+                            Saturn's rings are the most extensive and complex planetary ring system in
+                            our Solar System. They consist of countless small particles of ice and rock,
+                            ranging in size from micrometers to meters, orbiting Saturn.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-saturn">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ST-TITAN.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Titan - Largest Moon</h3>
+                        <p class="feature-description">
+                            Titan is Saturn's largest moon and the only moon in the Solar System with a
+                            substantial atmosphere. It has rivers, lakes, and seas of liquid methane and
+                            ethane, making it a prime target in the search for extraterrestrial life.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-saturn">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ST-HEXA.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Hexagonal Storm</h3>
+                        <p class="feature-description">
+                            Saturn's north pole features a remarkable hexagonal cloud pattern, a six-sided
+                            jet stream about 30,000 km across. This persistent atmospheric feature has
+                            been observed for decades and remains a meteorological mystery.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-saturn">
+                               <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ST-DENSITY.jfif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Lowest Density</h3>
+                        <p class="feature-description">
+                            Saturn has the lowest density of all planets—only 0.687 g/cm³, which is less
+                            than water. This means Saturn would float if you could find a body of water
+                            large enough to hold it. Its rapid rotation causes an oblate shape.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-saturn">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ST-DIVERSE.jfif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Diverse Moon System</h3>
+                        <p class="feature-description">
+                            Saturn has 82 confirmed moons with Titan being the largest. Other notable
+                            moons include Enceladus (with water geysers), Mimas (resembles the Death Star),
+                            Iapetus (two-toned surface), and Hyperion (spongy appearance).
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-saturn">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/ST-MISSION.jfif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Cassini Mission</h3>
+                        <p class="feature-description">
+                            The Cassini-Huygens mission provided unprecedented data about Saturn from
+                            2004-2017. It discovered new rings, studied seasonal changes, analyzed Titan's
+                            atmosphere, and found evidence of hydrothermal activity on Enceladus.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-saturn">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-cards">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInLeft">
+                    <div class="info-card">
+                        <h3 class="info-title">Ring Evolution</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Saturn's rings are relatively young, possibly only 100 million years old.
+                            They may have formed from the breakup of an icy moon or comet that came
+                            too close to Saturn and was torn apart by tidal forces.
+                        </p>
+                        <button class="btn btn-saturn m-4">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInUp">
+                    <div class="info-card">
+                        <h3 class="info-title">Observation Guide</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Saturn is visible to the naked eye as a bright golden star. Even a small
+                            telescope reveals its iconic rings. The best viewing occurs during
+                            opposition when Saturn is closest to Earth. Ring tilt changes over its
+                            29.5-year orbit.
+                        </p>
+                        <button class="btn btn-saturn m-4">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInRight">
+                    <div class="info-card">
+                        <h3 class="info-title">Internal Heat</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Like Jupiter, Saturn radiates more energy than it receives from the Sun.
+                            This internal heat comes from the slow gravitational compression of its
+                            interior and possibly from helium droplets falling toward the core.
+                        </p>
+                        <button class="btn btn-saturn m-4">
+   <i class="fas fa-search"></i> See Details
+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade saturn-modal" id="saturnDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Saturn Exploration</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid p-0">
+                        <div class="row g-0">
+                            <div class="col-12">
+                                <div class="modal-image-container">
+                                    <img id="saturnModalImage" src="" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                            
+                            <div class="col-12">
+                                <div class="modal-content-container">
+                                    <h3 class="modal-feature-title" id="saturnModalTitle"></h3>
+                                    <p class="modal-description" id="saturnModalDescription"></p>
+                                    
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Key Features</h5>
+                                            <ul class="info-list" id="saturnModalInfoList"></ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Quick Facts</h5>
+                                            <div class="facts-grid" id="saturnModalFactsGrid"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="additional-details" id="saturnModalAdditional"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                        <i class="fas fa-times"></i> Close
+                    </button>
+                    <button type="button" class="btn btn-saturn btn-sm" id="saturnLearnMoreBtn">
+                        <i class="fas fa-rocket"></i> Explore More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+document.addEventListener('DOMContentLoaded', function () {
+    createStars();
+
+    const saturnModalData = [
+        {
+            title: "Iconic Ring System",
+            description: "Saturn's spectacular ring system is the most extensive and complex in our Solar System, consisting of billions of ice particles orbiting the planet in a thin disk.",
+            features: [
+                "Main rings: D, C, B, A, F, G, E (in order outward)",
+                "Composition: 93% water ice, 7% amorphous carbon",
+                "Thickness: Only 10-100 meters thick (extremely thin)",
+                "Diameter: 282,000 km across but paper-thin",
+                "Gaps: Created by moon resonances (Encke, Keeler, Cassini)"
+            ],
+            facts: [
+                { label: "Ring Width", value: "282,000 km" },
+                { label: "Thickness", value: "10-100 m" },
+                { label: "Ice Content", value: "93%" },
+                { label: "Age", value: "100-200M years" }
+            ],
+            additional: "Saturn's rings would appear only about as thick as a sheet of paper if scaled to the size of a football field."
+        },
+        {
+            title: "Titan - Largest Moon",
+            description: "Titan is Saturn's largest moon and the only moon in the Solar System with a substantial atmosphere and stable bodies of surface liquid.",
+            features: [
+                "Diameter: 5,150 km (larger than Mercury)",
+                "Atmosphere: 1.5 times Earth's pressure, mostly nitrogen",
+                "Surface liquids: Methane and ethane lakes and rivers",
+                "Cryovolcanism: Possible ice volcanoes",
+                "Potential subsurface ocean of water and ammonia"
+            ],
+            facts: [
+                { label: "Diameter", value: "5,150 km" },
+                { label: "Atmosphere", value: "1.5x Earth pressure" },
+                { label: "Surface Temp", value: "-179°C" },
+                { label: "Discovery", value: "1655 (Huygens)" }
+            ],
+            additional: "Titan is the only place besides Earth with stable liquid on its surface, though it's liquid methane instead of water."
+        },
+        {
+            title: "Hexagonal Storm",
+            description: "Saturn's north pole features a remarkable and persistent hexagonal cloud pattern, a six-sided jet stream that has baffled scientists for decades.",
+            features: [
+                "Diameter: ~30,000 km across",
+                "Wind speeds: 322 km/h (200 mph)",
+                "Persistent: Observed since Voyager in 1980s",
+                "Depth: Extends at least 100 km into atmosphere",
+                "Unique: Only known hexagonal weather pattern on any planet"
+            ],
+            facts: [
+                { label: "Diameter", value: "30,000 km" },
+                { label: "Wind Speed", value: "322 km/h" },
+                { label: "Sides", value: "6" },
+                { label: "Rotation Period", value: "10h 39m" }
+            ],
+            additional: "The hexagon rotates with a period of 10 hours, 39 minutes, which may be linked to Saturn's radio rotation period."
+        },
+        {
+            title: "Lowest Density",
+            description: "Saturn has the lowest density of any planet in our Solar System—so low that it would float if placed in water large enough to hold it.",
+            features: [
+                "Density: 0.687 g/cm³ (less than water)",
+                "Rapid rotation: Causes significant flattening at poles",
+                "Oblateness: 10% (noticeably flattened)",
+                "Composition: Mostly hydrogen and helium",
+                "Internal structure: Fluid planet with small rocky core"
+            ],
+            facts: [
+                { label: "Density", value: "0.687 g/cm³" },
+                { label: "Water Density", value: "1.0 g/cm³" },
+                { label: "Flattening", value: "10%" },
+                { label: "Rotation Speed", value: "35,500 km/h" }
+            ],
+            additional: "If you could find an ocean large enough, Saturn would float like a giant beach ball in water."
+        },
+        {
+            title: "Diverse Moon System",
+            description: "Saturn has 82 confirmed moons, each with unique characteristics, from icy worlds with subsurface oceans to bizarrely shaped captured asteroids.",
+            features: [
+                "Total moons: 82 (most in Solar System)",
+                "Notable moons: Titan, Enceladus, Mimas, Iapetus, Rhea",
+                "Enceladus: Active water geysers from subsurface ocean",
+                "Mimas: 'Death Star' moon with huge crater",
+                "Iapetus: Two-toned surface, equatorial ridge"
+            ],
+            facts: [
+                { label: "Total Moons", value: "82" },
+                { label: "Largest", value: "Titan" },
+                { label: "Smallest", value: "<1 km diameter" },
+                { label: "Geologically Active", value: "Enceladus" }
+            ],
+            additional: "Enceladus shoots geysers of water ice into space that create Saturn's E ring and may contain organic compounds."
+        },
+        {
+            title: "Cassini Mission",
+            description: "The Cassini-Huygens mission (1997-2017) revolutionized our understanding of Saturn, providing unprecedented data about the planet, its rings, and moons.",
+            features: [
+                "Duration: 20 years (1997-2017)",
+                "Orbits: 294 around Saturn",
+                "Huygens probe: First landing on Titan (2005)",
+                "Discoveries: Enceladus geysers, Titan lakes, new rings",
+                "Grand Finale: 22 dives between Saturn and rings"
+            ],
+            facts: [
+                { label: "Mission Duration", value: "20 years" },
+                { label: "Orbits", value: "294" },
+                { label: "Images", value: "453,048" },
+                { label: "Data", value: "635 GB" }
+            ],
+            additional: "Cassini's Grand Finale provided the closest-ever measurements of Saturn's atmosphere and gravity field before burning up in the atmosphere."
+        },
+        {
+            title: "Ring Evolution",
+            description: "Saturn's rings are relatively young and dynamic, constantly evolving through collisions, moon interactions, and gravitational forces.",
+            features: [
+                "Age: 100-200 million years (young by Solar System standards)",
+                "Formation: Likely from destroyed moon or comet",
+                "Ring rain: Icy particles falling into Saturn's atmosphere",
+                "Shepherd moons: Small moons that maintain ring structure",
+                "Future: May disappear in 100 million years"
+            ],
+            facts: [
+                { label: "Estimated Age", value: "100-200M years" },
+                { label: "Ring Rain Rate", value: "1 ton/second" },
+                { label: "Lifespan", value: "~100M more years" },
+                { label: "Dynamic Features", value: "Spokes, waves, propellers" }
+            ],
+            additional: "Saturn is consuming its own rings at a rate of about 1 ton per second through 'ring rain'."
+        },
+        {
+            title: "Observation Guide",
+            description: "Saturn is one of the most spectacular sights in amateur astronomy, with its rings visible even through small telescopes.",
+            features: [
+                "Visibility: Brightest in sky during opposition",
+                "Apparent magnitude: +0.46 average",
+                "Telescope needed: 30x magnification to see rings",
+                "Best viewing: When rings are tilted toward Earth",
+                "Ring tilt cycle: Complete tilt change every 14-15 years"
+            ],
+            facts: [
+                { label: "Brightness", value: "+0.46 magnitude" },
+                { label: "Best Telescope", value: "3+ inch aperture" },
+                { label: "Ring Visibility", value: "Edge-on every 14-15 years" },
+                { label: "Color", value: "Pale yellow-gold" }
+            ],
+            additional: "The rings were edge-on in 2009 and will be again in 2024-2025, making them temporarily invisible from Earth."
+        },
+        {
+            title: "Internal Heat",
+            description: "Saturn radiates 2.5 times more energy than it receives from the Sun, generating internal heat through gravitational compression and helium precipitation.",
+            features: [
+                "Heat output: 2.5 times solar input",
+                "Source: Kelvin-Helmholtz contraction and helium rain",
+                "Core temperature: ~11,700°C",
+                "Wind speeds: Up to 1,800 km/h at equator",
+                "Seasonal changes: 29.5-year orbit creates long seasons"
+            ],
+            facts: [
+                { label: "Heat Output", value: "2.5x solar input" },
+                { label: "Core Temperature", value: "11,700°C" },
+                { label: "Wind Speed", value: "1,800 km/h" },
+                { label: "Season Length", value: "7+ years" }
+            ],
+            additional: "Saturn's internal heat drives the fastest winds in the Solar System at its equator."
+        }
+    ];
+
+    const saturnModal = new bootstrap.Modal(document.getElementById('saturnDetailModal'));
+    
+    document.querySelectorAll('.cards-section .btn-saturn').forEach((button, index) => {
+        button.addEventListener('click', function () {
+            const card = this.closest('.feature-card');
+            const imgSrc = card.querySelector('img').src;
+            const data = saturnModalData[index];
+            document.getElementById('saturnModalImage').src = imgSrc;
+            document.getElementById('saturnModalImage').alt = data.title;
+            
+            document.getElementById('saturnModalTitle').textContent = data.title;
+            document.getElementById('saturnModalDescription').textContent = data.description;
+            
+            const infoList = document.getElementById('saturnModalInfoList');
+            infoList.innerHTML = '';
+            data.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                infoList.appendChild(li);
+            });
+            
+            const factsGrid = document.getElementById('saturnModalFactsGrid');
+            factsGrid.innerHTML = '';
+            data.facts.forEach(fact => {
+                const factCard = document.createElement('div');
+                factCard.className = 'fact-card';
+                factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                factsGrid.appendChild(factCard);
+            });
+            
+            document.getElementById('saturnModalAdditional').innerHTML = `
+                <div class="alert alert-saturn">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+            
+            document.getElementById('saturnLearnMoreBtn').onclick = function() {
+                alert(`Opening detailed information about: ${data.title}\n\nThis would take you to a dedicated page about ${data.title} on Saturn.`);
+            };
+            
+            saturnModal.show();
+        });
+    });
+
+    document.querySelectorAll('.info-cards .btn-saturn').forEach((button, index) => {
+        button.addEventListener('click', function () {
+            const startIndex = 6; 
+            const data = saturnModalData[startIndex + index];
+            
+            const tempModal = new bootstrap.Modal(document.getElementById('saturnDetailModal'));
+            
+            const card = this.closest('.info-card');
+            const imgSrc = card.querySelector('img') ? card.querySelector('img').src : 'assets/images/ST-RING.webp';
+            document.getElementById('saturnModalImage').src = imgSrc;
+            document.getElementById('saturnModalImage').alt = data.title;
+            
+            document.getElementById('saturnModalTitle').textContent = data.title;
+            document.getElementById('saturnModalDescription').textContent = data.description;
+            
+            const infoList = document.getElementById('saturnModalInfoList');
+            infoList.innerHTML = '';
+            data.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                infoList.appendChild(li);
+            });
+            
+            const factsGrid = document.getElementById('saturnModalFactsGrid');
+            factsGrid.innerHTML = '';
+            data.facts.forEach(fact => {
+                const factCard = document.createElement('div');
+                factCard.className = 'fact-card';
+                factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                factsGrid.appendChild(factCard);
+            });
+
+            document.getElementById('saturnModalAdditional').innerHTML = `
+                <div class="alert alert-saturn">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+            
+            tempModal.show();
+        });
+    });
+
+    document.querySelectorAll('.saturn-hero .feature-card .btn-saturn').forEach((button, index) => {
+        button.addEventListener('click', function () {
+            const bottomData = [
+                {
+                    title: "Amazing Saturn Facts",
+                    description: "Saturn is full of incredible records and fascinating characteristics that make it unique in our Solar System.",
+                    features: [
+                        "Fastest winds: Up to 1,800 km/h at equator",
+                        "Lightest planet: Would float in water",
+                        "Most moons: 82 confirmed (and counting)",
+                        "Shortest day: 10.7 hours rotation period",
+                        "Ring thickness: Only 10-100 meters thick",
+                        "Ring disappearance: Edge-on every 14-15 years"
+                    ],
+                    facts: [
+                        { label: "Wind Speed", value: "1,800 km/h" },
+                        { label: "Density", value: "0.687 g/cm³" },
+                        { label: "Moons", value: "82 confirmed" },
+                        { label: "Day Length", value: "10.7 hours" }
+                    ],
+                    additional: "Saturn's rings are so thin that when they're edge-on to Earth, they essentially disappear from view in small telescopes."
+                },
+                {
+                    title: "Future Exploration",
+                    description: "Exciting new missions are planned to explore Saturn's system, focusing particularly on its intriguing moons Titan and Enceladus.",
+                    features: [
+                        "Dragonfly (NASA): Rotorcraft for Titan (launch 2027)",
+                        "Enceladus Orbilander (proposed): Search for life",
+                        "Titan Mare Explorer (proposed): Boat for methane seas",
+                        "Focus: Search for life in subsurface oceans",
+                        "Technology: Advanced instruments for ocean world study"
+                    ],
+                    facts: [
+                        { label: "Dragonfly Launch", value: "2027" },
+                        { label: "Target", value: "Titan" },
+                        { label: "Primary Goal", value: "Search for life" },
+                        { label: "Mission Type", value: "Rotorcraft" }
+                    ],
+                    additional: "Dragonfly will be the first multi-rotor vehicle to fly on another world, capable of traveling tens of kilometers per flight."
+                }
+            ];
+            
+            const data = bottomData[index];
+            
+            const tempModal = new bootstrap.Modal(document.getElementById('saturnDetailModal'));
+            
+            document.getElementById('saturnModalImage').src = index === 0 ? 'assets/images/ST-RING.webp' : 'assets/images/ST-MISSION.jfif';
+            document.getElementById('saturnModalImage').alt = data.title;
+            
+            document.getElementById('saturnModalTitle').textContent = data.title;
+            document.getElementById('saturnModalDescription').textContent = data.description;
+            
+            const infoList = document.getElementById('saturnModalInfoList');
+            infoList.innerHTML = '';
+            data.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                infoList.appendChild(li);
+            });
+            
+            const factsGrid = document.getElementById('saturnModalFactsGrid');
+            factsGrid.innerHTML = '';
+            data.facts.forEach(fact => {
+                const factCard = document.createElement('div');
+                factCard.className = 'fact-card';
+                factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                factsGrid.appendChild(factCard);
+            });
+            
+            document.getElementById('saturnModalAdditional').innerHTML = `
+                <div class="alert alert-saturn">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+            
+            tempModal.show();
+        });
+    });
+
+    document.querySelectorAll('.cards-section .btn-saturn').forEach((button, index) => {
+        if (index === 6) { 
+            button.addEventListener('click', function () {
+                const ringData = {
+                    title: "Detailed Ring Study",
+                    description: "Saturn's ring system is a complex and dynamic structure with multiple components, each with unique characteristics and mysteries.",
+                    features: [
+                        "D Ring: Innermost, faint, and diffuse",
+                        "C Ring: Transparent, contains Colombo Gap",
+                        "B Ring: Brightest, contains spokes and waves",
+                        "A Ring: Contains Encke and Keeler gaps",
+                        "F Ring: Shepherded by Prometheus and Pandora",
+                        "G Ring: Very faint, extends from Mimas orbit",
+                        "E Ring: Largest, extends to Titan's orbit"
+                    ],
+                    facts: [
+                        { label: "Total Rings", value: "7 main rings" },
+                        { label: "Particle Size", value: "μm to m scale" },
+                        { label: "Ice Content", value: "93-99%" },
+                        { label: "Ring Mass", value: "~1.5×10¹⁹ kg" }
+                    ],
+                    additional: "The Cassini Division (between A and B rings) appears dark from Earth but actually contains many fine ringlets and is not empty."
+                };
+                
+                const tempModal = new bootstrap.Modal(document.getElementById('saturnDetailModal'));
+                
+                document.getElementById('saturnModalImage').src = 'assets/images/ST-RING.webp';
+                document.getElementById('saturnModalImage').alt = ringData.title;
+                
+                document.getElementById('saturnModalTitle').textContent = ringData.title;
+                document.getElementById('saturnModalDescription').textContent = ringData.description;
+                
+                const infoList = document.getElementById('saturnModalInfoList');
+                infoList.innerHTML = '';
+                ringData.features.forEach(feature => {
+                    const li = document.createElement('li');
+                    li.textContent = feature;
+                    infoList.appendChild(li);
+                });
+                
+                const factsGrid = document.getElementById('saturnModalFactsGrid');
+                factsGrid.innerHTML = '';
+                ringData.facts.forEach(fact => {
+                    const factCard = document.createElement('div');
+                    factCard.className = 'fact-card';
+                    factCard.innerHTML = `
+                        <div class="fact-label">${fact.label}</div>
+                        <div class="fact-value">${fact.value}</div>
+                    `;
+                    factsGrid.appendChild(factCard);
+                });
+                
+                document.getElementById('saturnModalAdditional').innerHTML = `
+                    <div class="alert alert-saturn">
+                        <i class="fas fa-info-circle"></i> ${ringData.additional}
+                    </div>
+                `;
+                
+                tempModal.show();
+            });
+        }
+    });
+
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+    
+    document.querySelectorAll('.feature-card, .info-card').forEach((el) => {
+        observer.observe(el);
+    });
+});
+
+function createStars() {
+    const starsContainer = document.getElementById('stars');
+    const starCount = 150;
+
+    for (let i = 0; i < starCount; i++) {
+        const star = document.createElement('div');
+        star.classList.add('star');
+
+        const size = Math.random() * 2 + 1;
+        star.style.width = `${size}px`;
+        star.style.height = `${size}px`;
+
+        star.style.left = `${Math.random() * 100}%`;
+        star.style.top = `${Math.random() * 100}%`;
+
+        const duration = Math.random() * 5 + 3;
+        star.style.animationDuration = `${duration}s`;
+
+        star.style.animationDelay = `${Math.random() * 5}s`;
+
+        starsContainer.appendChild(star);
+    }
+}
+
+window.addEventListener('scroll', function () {
+    const navbar = document.querySelector('.navbar');
+    if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+    </script>
+
+
+    <div id="footer"></div>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>

@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            text-shadow: none !important;
+            -webkit-text-stroke: 0 !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            filter: none !important;
+            backdrop-filter: none !important;
+            color: var(--neon-blue) !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .section-title,
+        .hero-title,
+        .planet-title,
+        .feature-title,
+        .hero-main-title,
+        .milkyway-title,
+        .andromeda-title,
+        .nebula-title,
+        .sun-title,
+        .stellar-title,
+        .jupiter-title,
+        .saturn-title,
+        .uranus-title,
+        .neptune-title,
+        .mars-title,
+        .earth-title,
+        .venus-title,
+        .mercury-title,
+        .about-title,
+        .contact-title,
+        .iss-title,
+        .modal-title,
+        .timeline-title,
+        .card-title,
+        .feature-title {
+            text-shadow: none !important;
+            -webkit-text-stroke: 0 !important;
+            filter: none !important;
+            backdrop-filter: none !important;
+            -webkit-background-clip: initial !important;
+            background-clip: initial !important;
+            -webkit-text-fill-color: initial !important;
+            background: none !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        .section-title,
+        .about-title,
+        .contact-title {
+            color: var(--neon-blue) !important;
+        }
+
+        .mercury-title,
+        .mercury-hero h1 {
+            color: var(--mercury-light) !important;
+        }
+
+        .venus-title,
+        .venus-hero h1 {
+            color: var(--venus-yellow) !important;
+        }
+
+        .earth-title,
+        .earth-hero h1 {
+            color: var(--earth-blue) !important;
+        }
+
+        .mars-title,
+        .mars-hero h1 {
+            color: var(--mars-red) !important;
+        }
+
+        .jupiter-title,
+        .jupiter-hero h1 {
+            color: var(--jupiter-brown) !important;
+        }
+
+        .saturn-title,
+        .saturn-hero h1 {
+            color: var(--saturn-gold) !important;
+        }
+
+        .uranus-title,
+        .uranus-hero h1 {
+            color: var(--uranus-blue) !important;
+        }
+
+        .neptune-title,
+        .neptune-hero h1 {
+            color: var(--andromeda-cyan) !important;
+        }
+
+        .sun-title,
+        .sun-hero h1 {
+            color: var(--sun-yellow) !important;
+        }
+
+        .stellar-title,
+        .stellar-hero h1 {
+            color: var(--star-gold) !important;
+        }
+
+        .milkyway-title,
+        .milkyway-hero h1 {
+            color: var(--galaxy-cyan) !important;
+        }
+
+        .andromeda-title,
+        .andromeda-hero h1 {
+            color: var(--andromeda-cyan) !important;
+        }
+
+        .nebula-title,
+        .nebula-hero h1 {
+            color: var(--nebula-cyan) !important;
+        }
+
+        .iss-title,
+        .iss-hero h1 {
+            color: var(--iss-blue) !important;
+        }
+
+        /* Card titles */
+        .planet-title {
+            color: var(--planet-orange) !important;
+        }
+
+        .feature-title {
+            color: var(--comet-green) !important;
+        }
+
+        .card-title {
+            color: var(--starlight) !important;
+        }
+
+        h1,
+        h2,
+        h3 {
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+        }
+
+        .hero-main-title,
+        .milkyway-title,
+        .andromeda-title,
+        .nebula-title,
+        .sun-title,
+        .stellar-title,
+        .jupiter-title,
+        .saturn-title,
+        .uranus-title,
+        .neptune-title,
+        .mars-title,
+        .earth-title,
+        .venus-title,
+        .mercury-title {
+            background: none !important;
+            background-image: none !important;
+        }
+    </style>
+</head>
+
+<body>
+    
+<div class="stars" ></div>
+
+    <div id="header"></div>
+
+    <section class="neptune-hero" id="overview">
+        <div class="container">
+            <h1 class="neptune-title animate__animated animate__fadeInDown">Neptune</h1>
+            <p class="neptune-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                The eighth and most distant planet from the Sun. Neptune is an ice giant with the strongest winds
+                in the Solar System—reaching speeds of 2,100 km/h. Its deep blue color comes from methane in the
+                atmosphere absorbing red light.
+            </p>
+
+            <div class="planet-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">49,244 km</div>
+                            <div class="stat-label">Diameter</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">164.8 years</div>
+                            <div class="stat-label">Orbital Period</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">4.5B km</div>
+                            <div class="stat-label">From Sun</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">14</div>
+                            <div class="stat-label">Known Moons</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards-section" id="features">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Neptune's Spectacular Features</h2>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/N-WINDD.jfif" alt="">
+                        </div>
+                        <h3 class="feature-title">Supersonic Winds</h3>
+                        <p class="feature-description">
+                            Neptune has the fastest winds in the Solar System, reaching speeds of 2,100 km/h
+                            (1,300 mph)—faster than the speed of sound on Earth. These winds drive massive
+                            storm systems and create distinct cloud bands across the planet's atmosphere.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-neptune">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/N-DARKSPOT.jpg" alt="">
+                        </div>
+                        <h3 class="feature-title">The Great Dark Spot</h3>
+                        <p class="feature-description">
+                            Neptune's most famous feature is the Great Dark Spot, an Earth-sized anticyclonic
+                            storm similar to Jupiter's Great Red Spot. Voyager 2 observed it in 1989, but it had
+                            disappeared by the time Hubble observed Neptune in 1994.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-neptune">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/N-LARG-MOON.jpg" alt="">
+                        </div>
+                        <h3 class="feature-title">Triton - Largest Moon</h3>
+                        <p class="feature-description">
+                            Triton is Neptune's largest moon and one of the coldest objects in the Solar System
+                            (-235°C). It orbits backwards (retrograde), suggesting it was captured by Neptune's
+                            gravity. Triton has active nitrogen geysers and a thin atmosphere.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-neptune">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/N-ICE.avif" alt="">
+                        </div>
+                        <h3 class="feature-title">Ice Giant Composition</h3>
+                        <p class="feature-description">
+                            Neptune is an ice giant with a rocky core surrounded by a hot, dense fluid of
+                            "ices"—water, methane, and ammonia—under high pressure. The atmosphere consists
+                            mainly of hydrogen, helium, and methane, which gives Neptune its blue color.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-neptune">
+                                <i class="fas fa-search"></i> See Details
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/NRING.jpg" alt="">
+                        </div>
+                        <h3 class="feature-title">Faint Ring System</h3>
+                        <p class="feature-description">
+                            Neptune has five main rings named after astronomers: Galle, Le Verrier, Lassell,
+                            Arago, and Adams. These rings are faint and contain large concentrations of dust.
+                            The Adams ring has five distinct arcs named Courage, Liberté, Egalité, Fraternité,
+                            and just Adams.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-neptune">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/n-mission.webp" alt="">
+                        </div>
+                        <h3 class="feature-title">Voyager 2 Mission</h3>
+                        <p class="feature-description">
+                            The only spacecraft to visit Neptune was Voyager 2 in 1989. It discovered six new
+                            moons, observed the Great Dark Spot, measured wind speeds, and confirmed the existence
+                            of Neptune's rings. No future missions to Neptune are currently planned.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-neptune">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-cards" id="atmosphere">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInLeft">
+                    <div class="info-card">
+                        <h3 class="info-title">Mathematical Discovery</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Neptune was the first planet discovered through mathematical predictions rather than
+                            empirical observation. French astronomer Urbain Le Verrier predicted its position
+                            based on perturbations in Uranus's orbit. It was observed in 1846 at Berlin Observatory.
+                        </p>
+                        <button class="btn btn-neptune">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInUp">
+                    <div class="info-card">
+                        <h3 class="info-title">Dynamic Atmosphere</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Neptune's atmosphere shows remarkable activity despite receiving only 1/900th of the
+                            sunlight Earth receives. The planet radiates 2.6 times more energy than it receives
+                            from the Sun, indicating an internal heat source driving its weather systems.
+                        </p>
+                        <button class="btn btn-neptune">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInRight">
+                    <div class="info-card">
+                        <h3 class="info-title">Diamond Rain</h3>
+                        <p class="feature-description" style="margin-bottom: 0;">
+                            Scientists believe that extreme pressure inside Neptune could create diamond rain.
+                        Methane under high pressure breaks apart, with carbon atoms forming diamond crystals
+                        that fall toward the core. These diamonds might form a layer around the rocky core.
+                        </p>
+                        <button class="btn btn-neptune">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <div class="modal fade neptune-modal" id="neptuneDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Neptune Exploration</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid p-0">
+                        <div class="row g-0">
+                            <div class="col-12">
+                                <div class="modal-image-container">
+                                    <img id="neptuneModalImage" src="" alt="" class="img-fluid">
+                                </div>
+                            </div>
+
+                            <div class="col-12">
+                                <div class="modal-content-container">
+                                    <h3 class="modal-feature-title" id="neptuneModalTitle"></h3>
+                                    <p class="modal-description" id="neptuneModalDescription"></p>
+
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Key Features</h5>
+                                            <ul class="info-list" id="neptuneModalInfoList"></ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Quick Facts</h5>
+                                            <div class="facts-grid" id="neptuneModalFactsGrid"></div>
+                                        </div>
+                                    </div>
+
+                                    <div class="additional-details" id="neptuneModalAdditional"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                        <i class="fas fa-times"></i> Close
+                    </button>
+                    <button type="button" class="btn btn-neptune btn-sm" id="neptuneLearnMoreBtn">
+                        <i class="fas fa-rocket"></i> Explore More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            createStars();
+
+            const neptuneModalData = [
+                {
+                    title: "Supersonic Winds",
+                    description: "Neptune has the fastest winds in the Solar System, reaching supersonic speeds that create dramatic weather patterns despite receiving minimal solar energy.",
+                    features: [
+                        "Wind speeds: Up to 2,100 km/h (1,300 mph)",
+                        "Faster than speed of sound on Earth",
+                        "Driven by internal heat rather than solar energy",
+                        "Creates distinct cloud bands and massive storms",
+                        "Zonal wind patterns similar to Jupiter and Saturn"
+                    ],
+                    facts: [
+                        { label: "Max Wind Speed", value: "2,100 km/h" },
+                        { label: "Sound Speed Compare", value: "Supersonic" },
+                        { label: "Energy Source", value: "Internal heat" },
+                        { label: "Cloud Features", value: "Methane ice clouds" }
+                    ],
+                    additional: "Despite being 30 times farther from the Sun than Earth, Neptune has the most active weather in the outer Solar System."
+                },
+                {
+                    title: "The Great Dark Spot",
+                    description: "Neptune's Great Dark Spot was a massive storm system similar to Jupiter's Great Red Spot, observed by Voyager 2 but later disappeared.",
+                    features: [
+                        "Size: Similar to Earth's diameter",
+                        "Type: Anticyclonic storm (high-pressure)",
+                        "Location: Southern hemisphere during Voyager 2 flyby",
+                        "Wind speeds: Up to 2,400 km/h around edges",
+                        "Disappeared: Not visible in Hubble images in 1994"
+                    ],
+                    facts: [
+                        { label: "Diameter", value: "~13,000 km" },
+                        { label: "Wind Speed", value: "2,400 km/h" },
+                        { label: "Discovery", value: "1989 (Voyager 2)" },
+                        { label: "Duration", value: "At least 5 years" }
+                    ],
+                    additional: "New dark spots have appeared since, showing Neptune's atmosphere is highly dynamic despite its great distance from the Sun."
+                },
+                {
+                    title: "Triton - Largest Moon",
+                    description: "Triton is Neptune's largest moon and one of the most geologically active bodies in the outer Solar System, with nitrogen geysers and a possible subsurface ocean.",
+                    features: [
+                        "Diameter: 2,710 km (larger than Pluto)",
+                        "Surface temperature: -235°C (38 K)",
+                        "Orbit: Retrograde (opposite Neptune's rotation)",
+                        "Atmosphere: Thin nitrogen with clouds and hazes",
+                        "Geology: Active nitrogen geysers, 'cantaloupe' terrain"
+                    ],
+                    facts: [
+                        { label: "Diameter", value: "2,710 km" },
+                        { label: "Temperature", value: "-235°C" },
+                        { label: "Orbit Direction", value: "Retrograde" },
+                        { label: "Atmosphere", value: "Nitrogen" }
+                    ],
+                    additional: "Triton is slowly spiraling inward and will eventually be torn apart by Neptune's gravity in about 3.6 billion years."
+                },
+                {
+                    title: "Ice Giant Composition",
+                    description: "Neptune is classified as an ice giant, with a different internal structure from gas giants like Jupiter and Saturn, containing more 'ices' under high pressure.",
+                    features: [
+                        "Core: Rocky, Earth-sized",
+                        "Mantle: Hot, dense fluid of water, ammonia, methane",
+                        "Atmosphere: Hydrogen (80%), helium (19%), methane (1.5%)",
+                        "Methane: Gives Neptune its blue color",
+                        "Internal heat: Radiates 2.6 times more energy than received"
+                    ],
+                    facts: [
+                        { label: "Hydrogen", value: "80%" },
+                        { label: "Helium", value: "19%" },
+                        { label: "Methane", value: "1.5%" },
+                        { label: "Internal Heat", value: "2.6x solar input" }
+                    ],
+                    additional: "The 'ices' in Neptune's mantle are actually hot, dense fluids under extreme pressure, not solid ice as we know it."
+                },
+                {
+                    title: "Faint Ring System",
+                    description: "Neptune has five main rings that are faint and dusty, discovered by Voyager 2 in 1989 and named after astronomers who contributed to Neptune's discovery.",
+                    features: [
+                        "Main rings: Galle, Le Verrier, Lassell, Arago, Adams",
+                        "Composition: Dark material, possibly organic compounds",
+                        "Structure: Adams ring has five distinct arcs",
+                        "Shepherd moons: Galatea and Despina maintain ring structure",
+                        "Thickness: Very thin, mostly microscopic particles"
+                    ],
+                    facts: [
+                        { label: "Number of Rings", value: "5 main rings" },
+                        { label: "Arc Names", value: "Courage, Liberté, Egalité" },
+                        { label: "Discovery", value: "1989 (Voyager 2)" },
+                        { label: "Ring Type", value: "Dark and dusty" }
+                    ],
+                    additional: "The rings are so faint that they weren't discovered until Voyager 2's visit, despite being searched for from Earth."
+                },
+                {
+                    title: "Voyager 2 Mission",
+                    description: "Voyager 2 is the only spacecraft to visit Neptune, providing our only close-up observations of the distant ice giant and its system.",
+                    features: [
+                        "Flyby date: August 25, 1989",
+                        "Closest approach: 4,950 km above cloud tops",
+                        "Discoveries: 6 new moons, complete ring system",
+                        "Images: First detailed images of Neptune and Triton",
+                        "Instruments: Cameras, spectrometers, magnetometers"
+                    ],
+                    facts: [
+                        { label: "Flyby Date", value: "August 25, 1989" },
+                        { label: "Distance", value: "4,950 km" },
+                        { label: "New Moons Found", value: "6" },
+                        { label: "Images Taken", value: "10,000+" }
+                    ],
+                    additional: "Voyager 2's Neptune encounter was the final planetary flyby of its Grand Tour of the outer Solar System."
+                },
+                {
+                    title: "Mathematical Discovery",
+                    description: "Neptune was the first planet discovered through mathematical prediction rather than direct observation, based on irregularities in Uranus's orbit.",
+                    features: [
+                        "Predicted by: Urbain Le Verrier (France) and John Couch Adams (UK)",
+                        "Based on: Perturbations in Uranus's orbit",
+                        "Observed by: Johann Gottfried Galle at Berlin Observatory",
+                        "Date: September 23, 1846",
+                        "Telescope: 9-inch refractor at Berlin Observatory"
+                    ],
+                    facts: [
+                        { label: "Prediction Date", value: "1845-1846" },
+                        { label: "Discovery Date", value: "September 23, 1846" },
+                        { label: "Observatory", value: "Berlin" },
+                        { label: "Telescope", value: "9-inch refractor" }
+                    ],
+                    additional: "Both Le Verrier and Adams independently calculated Neptune's position, but Le Verrier's prediction led directly to its discovery."
+                },
+                {
+                    title: "Dynamic Atmosphere",
+                    description: "Neptune's atmosphere shows remarkable activity for a planet so distant from the Sun, with storms, clouds, and wind patterns driven by internal heat.",
+                    features: [
+                        "Cloud types: Methane ice clouds at different altitudes",
+                        "Storm systems: Great Dark Spot, Scooter, Small Dark Spot",
+                        "Internal heat: 2.6 times solar energy received",
+                        "Seasons: 40-year seasons due to 28° axial tilt",
+                        "Weather patterns: Constantly changing cloud formations"
+                    ],
+                    facts: [
+                        { label: "Axial Tilt", value: "28.3°" },
+                        { label: "Season Length", value: "40+ years" },
+                        { label: "Cloud Height", value: "50-100 km" },
+                        { label: "Storm Lifespan", value: "Years to decades" }
+                    ],
+                    additional: "Neptune's internal heat comes from gravitational contraction and possibly phase separation of helium in its interior."
+                },
+                {
+                    title: "Diamond Rain",
+                    description: "Extreme pressure and temperature conditions inside Neptune may create 'diamond rain' as methane decomposes and carbon forms diamond crystals.",
+                    features: [
+                        "Process: Methane decomposes under high pressure",
+                        "Pressure: Millions of atmospheres in interior",
+                        "Diamond formation: Carbon atoms crystallize into diamonds",
+                        "Diamond size: Could be millions of carats",
+                        "Scientific evidence: Laboratory experiments support theory"
+                    ],
+                    facts: [
+                        { label: "Pressure", value: ">1 million atm" },
+                        { label: "Temperature", value: "~7,000°C" },
+                        { label: "Diamond Size", value: "Up to millions of carats" },
+                        { label: "Evidence", value: "Laboratory confirmed" }
+                    ],
+                    additional: "The diamond rain theory was confirmed in 2017 by experiments that recreated Neptune's interior conditions using high-powered lasers."
+                }
+            ];
+
+            const neptuneModal = new bootstrap.Modal(document.getElementById('neptuneDetailModal'));
+
+            document.querySelectorAll('.cards-section .btn-neptune').forEach((button, index) => {
+                button.addEventListener('click', function () {
+                    const card = this.closest('.feature-card');
+                    const imgSrc = card.querySelector('img').src;
+                    const data = neptuneModalData[index];
+
+                    document.getElementById('neptuneModalImage').src = imgSrc;
+                    document.getElementById('neptuneModalImage').alt = data.title;
+
+                    document.getElementById('neptuneModalTitle').textContent = data.title;
+                    document.getElementById('neptuneModalDescription').textContent = data.description;
+
+                    const infoList = document.getElementById('neptuneModalInfoList');
+                    infoList.innerHTML = '';
+                    data.features.forEach(feature => {
+                        const li = document.createElement('li');
+                        li.textContent = feature;
+                        infoList.appendChild(li);
+                    });
+
+                    const factsGrid = document.getElementById('neptuneModalFactsGrid');
+                    factsGrid.innerHTML = '';
+                    data.facts.forEach(fact => {
+                        const factCard = document.createElement('div');
+                        factCard.className = 'fact-card';
+                        factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                        factsGrid.appendChild(factCard);
+                    });
+
+                    document.getElementById('neptuneModalAdditional').innerHTML = `
+                <div class="alert alert-neptune">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+
+                    document.getElementById('neptuneLearnMoreBtn').onclick = function () {
+                        alert(`Opening detailed information about: ${data.title}\n\nThis would take you to a dedicated page about ${data.title} on Neptune.`);
+                    };
+
+                    neptuneModal.show();
+                });
+            });
+
+            document.querySelectorAll('.info-cards .btn-neptune').forEach((button, index) => {
+                button.addEventListener('click', function () {
+                    const startIndex = 6;
+                    const data = neptuneModalData[startIndex + index];
+
+                    const tempModal = new bootstrap.Modal(document.getElementById('neptuneDetailModal'));
+
+                    const card = this.closest('.info-card');
+                    const imgSrc = 'assets/images/N-WINDD.jfif';
+                    document.getElementById('neptuneModalImage').src = imgSrc;
+                    document.getElementById('neptuneModalImage').alt = data.title;
+
+                    document.getElementById('neptuneModalTitle').textContent = data.title;
+                    document.getElementById('neptuneModalDescription').textContent = data.description;
+
+                    const infoList = document.getElementById('neptuneModalInfoList');
+                    infoList.innerHTML = '';
+                    data.features.forEach(feature => {
+                        const li = document.createElement('li');
+                        li.textContent = feature;
+                        infoList.appendChild(li);
+                    });
+
+                    const factsGrid = document.getElementById('neptuneModalFactsGrid');
+                    factsGrid.innerHTML = '';
+                    data.facts.forEach(fact => {
+                        const factCard = document.createElement('div');
+                        factCard.className = 'fact-card';
+                        factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                        factsGrid.appendChild(factCard);
+                    });
+
+                    document.getElementById('neptuneModalAdditional').innerHTML = `
+                <div class="alert alert-neptune">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+
+                    tempModal.show();
+                });
+            });
+
+            document.querySelectorAll('.neptune-hero .feature-card .btn-neptune').forEach((button, index) => {
+                button.addEventListener('click', function () {
+                    const bottomData = [
+                        {
+                            title: "Amazing Neptune Facts",
+                            description: "Neptune holds many records and unique characteristics that make it one of the most fascinating planets in our Solar System.",
+                            features: [
+                                "Only one orbit since discovery: First complete orbit in 2011",
+                                "Coldest measured temperatures in Solar System",
+                                "Strongest winds of any planet: 2,100 km/h",
+                                "Diamond rain possible in interior",
+                                "Triton spiraling inward to eventual destruction",
+                                "Great Dark Spot disappeared and new ones formed",
+                                "Magnetic field tilted 47° from rotation axis",
+                                "Faint rings discovered only by Voyager 2"
+                            ],
+                            facts: [
+                                { label: "First Orbit", value: "Completed 2011" },
+                                { label: "Wind Speed Record", value: "2,100 km/h" },
+                                { label: "Magnetic Tilt", value: "47°" },
+                                { label: "Rings", value: "5 main rings" }
+                            ],
+                            additional: "Neptune's moon Triton orbits in the opposite direction to Neptune's rotation, suggesting it was captured from the Kuiper Belt."
+                        },
+                        {
+                            title: "Future Exploration",
+                            description: "Despite being visited only once by Voyager 2, several mission concepts have been proposed to return to Neptune and study its mysteries.",
+                            features: [
+                                "Trident mission concept: Triton flyby (proposed)",
+                                "Neptune Orbiter mission studies (various concepts)",
+                                "Focus: Triton's geysers and subsurface ocean",
+                                "Challenges: 4-hour communication delay, 12-year travel time",
+                                "Instruments: Ice-penetrating radar, cameras, spectrometers",
+                                "Science goals: Internal structure, atmosphere, moon geology"
+                            ],
+                            facts: [
+                                { label: "Proposed Mission", value: "Trident" },
+                                { label: "Target", value: "Triton" },
+                                { label: "Travel Time", value: "12+ years" },
+                                { label: "Comm Delay", value: "4 hours" }
+                            ],
+                            additional: "Any future Neptune mission would need nuclear power (RTG) since solar panels are ineffective at Neptune's distance from the Sun."
+                        }
+                    ];
+
+                    const data = bottomData[index];
+
+                    const tempModal = new bootstrap.Modal(document.getElementById('neptuneDetailModal'));
+
+                    document.getElementById('neptuneModalImage').src = index === 0 ? 'assets/images/N-WINDD.jfif' : 'assets/images/n-mission.webp';
+                    document.getElementById('neptuneModalImage').alt = data.title;
+
+                    document.getElementById('neptuneModalTitle').textContent = data.title;
+                    document.getElementById('neptuneModalDescription').textContent = data.description;
+
+                    const infoList = document.getElementById('neptuneModalInfoList');
+                    infoList.innerHTML = '';
+                    data.features.forEach(feature => {
+                        const li = document.createElement('li');
+                        li.textContent = feature;
+                        infoList.appendChild(li);
+                    });
+
+                    const factsGrid = document.getElementById('neptuneModalFactsGrid');
+                    factsGrid.innerHTML = '';
+                    data.facts.forEach(fact => {
+                        const factCard = document.createElement('div');
+                        factCard.className = 'fact-card';
+                        factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                        factsGrid.appendChild(factCard);
+                    });
+
+                    document.getElementById('neptuneModalAdditional').innerHTML = `
+                <div class="alert alert-neptune">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+
+                    tempModal.show();
+                });
+            });
+
+            document.querySelectorAll('.cards-section .btn-neptune').forEach((button, index) => {
+                if (this.closest('.cards-section') && this.closest('.cards-section').querySelector('h2').textContent.includes('Moon System')) {
+                    button.addEventListener('click', function () {
+                        const moonData = {
+                            title: "Detailed Moon Study",
+                            description: "Neptune's moon system is dominated by Triton, but includes 13 other moons with diverse characteristics and origins.",
+                            features: [
+                                "Triton: Captured Kuiper Belt object, geologically active",
+                                "Proteus: Largest irregular moon, heavily cratered",
+                                "Nereid: Most eccentric orbit (0.75), irregular shape",
+                                "Regular moons: Naiad, Thalassa, Despina, Galatea, Larissa",
+                                "Irregular moons: Halimede, Sao, Laomedeia, Psamathe, Neso",
+                                "Shepherd moons: Galatea (Adams ring), Despina (Le Verrier ring)",
+                                "Capture theory: Triton likely captured, others from debris"
+                            ],
+                            facts: [
+                                { label: "Total Moons", value: "14" },
+                                { label: "Regular Moons", value: "7" },
+                                { label: "Irregular Moons", value: "7" },
+                                { label: "Largest", value: "Triton (2,710 km)" }
+                            ],
+                            additional: "The irregular moons have highly eccentric and inclined orbits, suggesting they were captured by Neptune's gravity."
+                        };
+
+                        const tempModal = new bootstrap.Modal(document.getElementById('neptuneDetailModal'));
+
+                        document.getElementById('neptuneModalImage').src = 'assets/images/N-LARG-MOON.jpg';
+                        document.getElementById('neptuneModalImage').alt = moonData.title;
+
+                        document.getElementById('neptuneModalTitle').textContent = moonData.title;
+                        document.getElementById('neptuneModalDescription').textContent = moonData.description;
+
+                        const infoList = document.getElementById('neptuneModalInfoList');
+                        infoList.innerHTML = '';
+                        moonData.features.forEach(feature => {
+                            const li = document.createElement('li');
+                            li.textContent = feature;
+                            infoList.appendChild(li);
+                        });
+
+                        const factsGrid = document.getElementById('neptuneModalFactsGrid');
+                        factsGrid.innerHTML = '';
+                        moonData.facts.forEach(fact => {
+                            const factCard = document.createElement('div');
+                            factCard.className = 'fact-card';
+                            factCard.innerHTML = `
+                        <div class="fact-label">${fact.label}</div>
+                        <div class="fact-value">${fact.value}</div>
+                    `;
+                            factsGrid.appendChild(factCard);
+                        });
+
+                        document.getElementById('neptuneModalAdditional').innerHTML = `
+                    <div class="alert alert-neptune">
+                        <i class="fas fa-info-circle"></i> ${moonData.additional}
+                    </div>
+                `;
+
+                        tempModal.show();
+                    });
+                }
+            });
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.feature-card, .info-card').forEach((el) => {
+                observer.observe(el);
+            });
+        });
+
+        function createStars() {
+            const starsContainer = document.getElementById('stars');
+            const starCount = 150;
+
+            for (let i = 0; i < starCount; i++) {
+                const star = document.createElement('div');
+                star.classList.add('star');
+
+                const size = Math.random() * 2 + 1;
+                star.style.width = `${size}px`;
+                star.style.height = `${size}px`;
+
+                star.style.left = `${Math.random() * 100}%`;
+                star.style.top = `${Math.random() * 100}%`;
+
+                const duration = Math.random() * 5 + 3;
+                star.style.animationDuration = `${duration}s`;
+
+                star.style.animationDelay = `${Math.random() * 5}s`;
+
+                starsContainer.appendChild(star);
+            }
+        }
+
+        window.addEventListener('scroll', function () {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+
+
+
+    <div id="footer"></div>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>

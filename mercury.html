@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+     <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+
+<body>
+    
+<div class="stars" ></div>
+
+    <div id="header"></div>
+
+    <section class="mercury-hero">
+        <div class="container">
+            <h1 class="mercury-title animate__animated animate__fadeInDown">Mercury</h1>
+            <p class="mercury-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                The smallest and innermost planet in our Solar System. Named after the Roman messenger god,
+                Mercury orbits the Sun in just 88 Earth days.
+            </p>
+
+            <div class="planet-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">4,879 km</div>
+                            <div class="stat-label">Diameter</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">88 days</div>
+                            <div class="stat-label">Orbital Period</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">57.9M km</div>
+                            <div class="stat-label">From Sun</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">-173 to 427°C</div>
+                            <div class="stat-label">Temperature</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="columns-section">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Exploring Mercury's Features</h2>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-surface.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Surface Geology</h3>
+                        <p class="card-description">
+                            Mercury's surface is heavily cratered and similar in appearance to the Moon.
+                            It has extensive plains and numerous impact craters from billions of years of bombardment.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-temperature.jfif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Extreme Temperatures</h3>
+                        <p class="card-description">
+                            Mercury has the most extreme temperature variations in the Solar System,
+                            ranging from -173°C at night to 427°C during the day due to its thin atmosphere.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-mf.png" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Magnetic Field</h3>
+                        <p class="card-description">
+                            Surprisingly, Mercury has a global magnetic field about 1% as strong as Earth's.
+                            This suggests it has a partially molten iron core.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-orbit.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Orbital Characteristics</h3>
+                        <p class="card-description">
+                            Mercury has the most eccentric orbit of all planets. Its distance from the Sun
+                            ranges from 46 to 70 million km. A day on Mercury lasts 59 Earth days.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-deposits.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Ice Deposits</h3>
+                        <p class="card-description">
+                            Despite extreme heat, Mercury has water ice in permanently shadowed craters
+                            at its poles. These areas never receive sunlight and remain extremely cold.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-interr.jfif" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Internal Structure</h3>
+                        <p class="card-description">
+                            Mercury has a large iron core that makes up about 85% of its radius.
+                            The core is surrounded by a silicate mantle and a thin crust.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.7s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-atmosphere.png" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Atmosphere</h3>
+                        <p class="card-description">
+                            Mercury has an extremely thin exosphere made up of atoms blasted off
+                            its surface by solar radiation and micrometeoroid impacts.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.8s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                               <img src="assets/images/mer-space.jpeg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Space Missions</h3>
+                        <p class="card-description">
+                            Only two spacecraft have visited Mercury: Mariner 10 in 1974-75 and
+                            MESSENGER which orbited from 2011-2015. BepiColombo is currently en route.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.9s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-sur.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Surface Composition</h3>
+                        <p class="card-description">
+                            Mercury's surface is composed primarily of oxygen, sodium, hydrogen, helium,
+                            and potassium. Its crust contains magnesium, aluminum, calcium, and silicon.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 1.0s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-plantery.png" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Planetary Shrinkage</h3>
+                        <p class="card-description">
+                            Mercury has shrunk by about 14 km in diameter as its core cooled and contracted
+                            over billions of years, creating distinctive cliff-like landforms.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 1.1s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                             <img src="assets/images/mer-obser.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Observability</h3>
+                        <p class="card-description">
+                            Mercury is visible from Earth just before sunrise or after sunset.
+                            It never appears more than 28 degrees from the Sun, making it challenging to observe.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 1.2s">
+                    <div class="column-card">
+                        <div class="card-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/mer-exp.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="card-title">Future Exploration</h3>
+                        <p class="card-description">
+                            The BepiColombo mission, launched in 2018, will arrive at Mercury in 2025
+                            to study its magnetic field, surface, and internal structure in unprecedented detail.
+                        </p>
+                        <div class="card-button">
+                            <button class="btn btn-mercury">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<div class="modal fade mercury-modal" id="mercuryDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Mercury Exploration</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid p-0">
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="modal-image-container">
+                                <img id="modalImage" src="" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="modal-content-container">
+                                <h3 class="modal-feature-title" id="modalTitle"></h3>
+                                <p class="modal-description" id="modalDescription"></p>
+                                
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h5 class="modal-section-title">Key Features</h5>
+                                        <ul class="info-list" id="modalInfoList"></ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="modal-section-title">Quick Facts</h5>
+                                        <div class="facts-grid" id="modalFactsGrid"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="additional-details" id="modalAdditional"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                    <i class="fas fa-times"></i> Close
+                </button>
+                <button type="button" class="btn btn-mercury btn-sm" id="learnMoreBtn">
+                    <i class="fas fa-rocket"></i> Explore More
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+ <script>
+    document.addEventListener('DOMContentLoaded', function () {
+    createStars();
+
+    const modalData = [
+        {
+            title: "Surface Geology",
+            description: "Mercury's surface is heavily cratered and bears a striking resemblance to the Moon, preserving billions of years of geological history in its ancient landscape.",
+            features: [
+                "Extensively cratered like the Moon's surface",
+                "Caloris Basin: Largest impact crater (1,550 km diameter)",
+                "Smooth plains from ancient volcanic activity",
+                "Unique 'weird terrain' formations",
+                "Lobate scarps from planetary shrinkage"
+            ],
+            facts: [
+                { label: "Crater Density", value: "Highest in Solar System" },
+                { label: "Surface Age", value: "3-4 billion years" },
+                { label: "Volcanic Coverage", value: "40% of surface" },
+                { label: "Largest Feature", value: "Caloris Basin" }
+            ],
+            additional: "Mercury's surface has remained relatively unchanged for billions of years, providing a window into the early Solar System."
+        },
+        {
+            title: "Extreme Temperatures",
+            description: "Mercury experiences the most dramatic temperature fluctuations in the Solar System, ranging from scorching heat to freezing cold due to its proximity to the Sun and lack of atmosphere.",
+            features: [
+                "Daytime temperatures reach 427°C (hot enough to melt lead)",
+                "Nighttime temperatures drop to -173°C",
+                "600°C temperature swing between day and night",
+                "Equatorial regions most affected",
+                "Polar craters remain perpetually cold"
+            ],
+            facts: [
+                { label: "Max Temperature", value: "427°C" },
+                { label: "Min Temperature", value: "-173°C" },
+                { label: "Temperature Swing", value: "600°C" },
+                { label: "Heat Source", value: "Direct solar radiation" }
+            ],
+            additional: "The lack of substantial atmosphere prevents heat distribution, causing these extreme variations."
+        },
+        {
+            title: "Magnetic Field",
+            description: "Despite its small size, Mercury possesses a global magnetic field, suggesting it has a partially molten iron core that generates this protective shield.",
+            features: [
+                "Magnetic field strength: 1% of Earth's",
+                "Tilted 11° from rotational axis",
+                "Provides limited solar wind protection",
+                "Evidence of magnetic substorms",
+                "Dipolar structure similar to Earth's"
+            ],
+            facts: [
+                { label: "Field Strength", value: "1% of Earth's" },
+                { label: "Axial Tilt", value: "11 degrees" },
+                { label: "Discovery", value: "Mariner 10, 1974" },
+                { label: "Core State", value: "Partially molten" }
+            ],
+            additional: "Mercury's magnetic field was unexpected given its small size and slow rotation."
+        },
+        {
+            title: "Orbital Characteristics",
+            description: "Mercury's orbit is the most eccentric among planets, leading to significant variations in solar distance and creating unique orbital resonances.",
+            features: [
+                "Highly elliptical orbit (eccentricity: 0.2056)",
+                "3:2 spin-orbit resonance (3 rotations per 2 orbits)",
+                "Closest approach to Sun: 46 million km",
+                "Farthest from Sun: 70 million km",
+                "Solar day lasts 176 Earth days"
+            ],
+            facts: [
+                { label: "Orbital Period", value: "88 Earth days" },
+                { label: "Rotation Period", value: "59 Earth days" },
+                { label: "Eccentricity", value: "0.2056" },
+                { label: "Solar Day", value: "176 Earth days" }
+            ],
+            additional: "Mercury's 3:2 resonance means it rotates three times for every two orbits around the Sun."
+        },
+        {
+            title: "Ice Deposits",
+            description: "Surprisingly, Mercury hosts water ice in permanently shadowed polar craters where temperatures never rise above -170°C, despite being closest to the Sun.",
+            features: [
+                "Ice confirmed by MESSENGER in 2012",
+                "Located in permanently shadowed craters",
+                "Mixed with dark organic material",
+                "Estimated 100 billion kg of ice",
+                "Protected from solar radiation"
+            ],
+            facts: [
+                { label: "Ice Thickness", value: "Up to 20 meters" },
+                { label: "Temperature", value: "< -170°C" },
+                { label: "Discovery Year", value: "2012" },
+                { label: "Ice Quantity", value: "~100B kg" }
+            ],
+            additional: "This ice likely arrived via comet and asteroid impacts over billions of years."
+        },
+        {
+            title: "Internal Structure",
+            description: "Mercury has an unusually large iron core comprising about 85% of its radius, surrounded by a relatively thin silicate mantle and crust.",
+            features: [
+                "Massive iron core (2,000 km radius)",
+                "Thin silicate mantle (~400 km)",
+                "Even thinner crust (~100 km)",
+                "Core partially molten",
+                "High average density (5.43 g/cm³)"
+            ],
+            facts: [
+                { label: "Core Size", value: "85% of radius" },
+                { label: "Mantle Thickness", value: "400 km" },
+                { label: "Crust Thickness", value: "100 km" },
+                { label: "Density", value: "5.43 g/cm³" }
+            ],
+            additional: "Mercury's large core may result from a giant impact that stripped away much of its mantle."
+        },
+        {
+            title: "Atmosphere (Exosphere)",
+            description: "Mercury possesses an extremely thin exosphere composed of atoms blasted off its surface by solar radiation and micrometeoroid impacts.",
+            features: [
+                "Extremely thin (10⁻¹⁵ bar pressure)",
+                "Composition: Oxygen, sodium, hydrogen",
+                "Atoms constantly lost to space",
+                "Replenished by surface sputtering",
+                "No weather or climate systems"
+            ],
+            facts: [
+                { label: "Pressure", value: "10⁻¹⁵ bar" },
+                { label: "Main Elements", value: "O, Na, H" },
+                { label: "Atmosphere Type", value: "Exosphere" },
+                { label: "Source", value: "Surface sputtering" }
+            ],
+            additional: "Mercury's exosphere is so thin that atoms rarely collide with each other."
+        },
+        {
+            title: "Space Missions",
+            description: "Mercury has been visited by only a handful of spacecraft, with each mission revealing new secrets about this enigmatic planet.",
+            features: [
+                "Mariner 10 (1974-75): First flybys",
+                "MESSENGER (2011-2015): First orbiter",
+                "BepiColombo (launched 2018): Current mission",
+                "Planned: Mercury-P (2031)",
+                "Total images: Over 290,000"
+            ],
+            facts: [
+                { label: "First Visit", value: "Mariner 10, 1974" },
+                { label: "First Orbiter", value: "MESSENGER, 2011" },
+                { label: "Current Mission", value: "BepiColombo" },
+                { label: "Next Mission", value: "Mercury-P" }
+            ],
+            additional: "BepiColombo will arrive in 2025 for comprehensive study of Mercury's mysteries."
+        },
+        {
+            title: "Surface Composition",
+            description: "Mercury's surface composition reveals unique mineralogical signatures with unexpected abundances of volatile elements.",
+            features: [
+                "High magnesium to aluminum ratio",
+                "Low iron content on surface (< 2%)",
+                "Evidence of graphite deposits",
+                "Sodium and potassium signatures",
+                "Sulfur-rich surface material"
+            ],
+            facts: [
+                { label: "Main Elements", value: "O, Si, Mg, Al" },
+                { label: "Iron Content", value: "< 2 wt%" },
+                { label: "Volatiles", value: "Na, K, S" },
+                { label: "Dark Material", value: "Graphite" }
+            ],
+            additional: "The graphite may explain Mercury's dark surface compared to the Moon."
+        },
+        {
+            title: "Planetary Shrinkage",
+            description: "Mercury has significantly shrunk as its interior cooled, creating distinctive cliff-like landforms called lobate scarps across its surface.",
+            features: [
+                "Diameter reduced by ~14 km",
+                "Surface area reduced by 0.1%",
+                "Lobate scarps up to 3 km high",
+                "Shrinkage ongoing but slowed",
+                "Evidence of tectonic activity"
+            ],
+            facts: [
+                { label: "Shrinkage", value: "~14 km" },
+                { label: "Scarp Height", value: "Up to 3 km" },
+                { label: "Discovery", value: "Mariner 10" },
+                { label: "Process", value: "Core cooling" }
+            ],
+            additional: "These scarps are among the most prominent tectonic features in the Solar System."
+        },
+        {
+            title: "Observability",
+            description: "Mercury is challenging to observe from Earth due to its proximity to the Sun, appearing only briefly during twilight hours.",
+            features: [
+                "Maximum elongation: 28° from Sun",
+                "Best visible at perihelion",
+                "Transits occur 13-14 times per century",
+                "Never appears in completely dark sky",
+                "Visible naked eye at twilight"
+            ],
+            facts: [
+                { label: "Max Elongation", value: "28°" },
+                { label: "Visibility", value: "Twilight only" },
+                { label: "Transit Frequency", value: "13-14/century" },
+                { label: "Next Transit", value: "November 13, 2032" }
+            ],
+            additional: "The next transit of Mercury across the Sun will occur in 2032."
+        },
+        {
+            title: "Future Exploration",
+            description: "The BepiColombo mission promises revolutionary insights into Mercury's origin, evolution, and current geological activity.",
+            features: [
+                "Launch: October 20, 2018",
+                "Arrival: December 5, 2025",
+                "Two orbiters: MPO and MMO",
+                "Mission duration: 1+ years",
+                "International collaboration (ESA/JAXA)"
+            ],
+            facts: [
+                { label: "Launch", value: "2018" },
+                { label: "Arrival", value: "2025" },
+                { label: "Orbiters", value: "2 (MPO & MMO)" },
+                { label: "Agencies", value: "ESA & JAXA" }
+            ],
+            additional: "BepiColombo will perform the most comprehensive study of Mercury to date."
+        }
+    ];
+
+    const mercuryModal = new bootstrap.Modal(document.getElementById('mercuryDetailModal'));
+    
+    document.querySelectorAll('.btn-mercury').forEach((button, index) => {
+        button.addEventListener('click', function () {
+            const card = this.closest('.column-card');
+            const imgSrc = card.querySelector('img').src;
+            const data = modalData[index];
+            
+            document.getElementById('modalImage').src = imgSrc;
+            document.getElementById('modalImage').alt = data.title;
+            
+            document.getElementById('modalTitle').textContent = data.title;
+            document.getElementById('modalDescription').textContent = data.description;
+            
+            const infoList = document.getElementById('modalInfoList');
+            infoList.innerHTML = '';
+            data.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                infoList.appendChild(li);
+            });
+            
+            const factsGrid = document.getElementById('modalFactsGrid');
+            factsGrid.innerHTML = '';
+            data.facts.forEach(fact => {
+                const factCard = document.createElement('div');
+                factCard.className = 'fact-card';
+                factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                factsGrid.appendChild(factCard);
+            });
+            
+            document.getElementById('modalAdditional').innerHTML = `
+                <div class="alert alert-mercury">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+            
+            document.getElementById('learnMoreBtn').onclick = function() {
+                alert(`Opening detailed information about: ${data.title}`);
+            };
+            
+            mercuryModal.show();
+        });
+    });
+
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+    
+    document.querySelectorAll('.column-card').forEach((el) => {
+        observer.observe(el);
+    });
+});
+
+
+function createStars() {
+}
+
+window.addEventListener('scroll', function () {
+});
+ </script>
+
+    <div id="footer"></div>
+
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>

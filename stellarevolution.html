@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+          <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+
+<body>
+    
+<div class="stars" ></div>
+    <div id="header"></div>
+
+    <section class="stellar-hero" id="overview">
+        <div class="container">
+            <h1 class="stellar-title animate__animated animate__fadeInDown">Stellar Evolution</h1>
+            <p class="stellar-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                The life cycle of stars from birth to death. Stellar evolution describes the process by which 
+                stars change over time, from their formation in giant molecular clouds to their eventual fate 
+                as white dwarfs, neutron stars, or black holes, depending on their initial mass.
+            </p>
+
+            <div class="stellar-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">10M-100B</div>
+                            <div class="stat-label">Years Lifetime</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">0.08-260</div>
+                            <div class="stat-label">Solar Mass Range</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">-1 to +15M°</div>
+                            <div class="stat-label">Surface Temp</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">3 Main</div>
+                            <div class="stat-label">Final States</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards-section" id="stages">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">Stellar Evolution Stages</h2>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/stellar nursery.jfif" alt="">
+                        </div>
+                        <h3 class="feature-title">Stellar Nursery</h3>
+                        <p class="feature-description">
+                            Stars form within giant molecular clouds, also called stellar nurseries. Gravity causes 
+                            regions within these clouds to collapse, forming protostars. These regions can be 
+                            triggered by supernova shockwaves or galactic collisions.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-stellar">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Main Sequence.jfif" alt="">
+                        </div>
+                        <h3 class="feature-title">Main Sequence</h3>
+                        <p class="feature-description">
+                            Stars spend most of their lives (90%) on the main sequence, fusing hydrogen into helium 
+                            in their cores. Our Sun is currently in this stable phase, which will last about 10 
+                            billion years total.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-stellar">
+                               <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                           <img src="assets/images/Red Giant Phase.jpg" alt="">
+                        </div>
+                        <h3 class="feature-title">Red Giant Phase</h3>
+                        <p class="feature-description">
+                            When core hydrogen is exhausted, stars expand into red giants. Lower-mass stars like 
+                            our Sun will expand to 100-200 times their original size, potentially engulfing inner 
+                            planets.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-stellar">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                         <img src="assets/images/Helium Fusion.jpg" alt="">
+                        </div>
+                        <h3 class="feature-title">Helium Fusion</h3>
+                        <p class="feature-description">
+                            In red giants, helium fusion begins in the core (helium flash for low-mass stars). 
+                            Stars with sufficient mass can continue fusing heavier elements up to iron in 
+                            successive shells.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-stellar">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/agb.png" alt="">
+                        </div>
+                        <h3 class="feature-title">Asymptotic Giant Branch</h3>
+                        <p class="feature-description">
+                            For stars 0.6-10 solar masses, they enter the AGB phase with double shell burning. 
+                            This phase is characterized by thermal pulses and strong mass loss through stellar winds.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-stellar">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <img src="assets/images/Planetary Nebula.webp" alt="">
+                        </div>
+                        <h3 class="feature-title">Planetary Nebula</h3>
+                        <p class="feature-description">
+                            Low to intermediate mass stars shed their outer layers, creating beautiful planetary 
+                            nebulae. The remaining core becomes a white dwarf. Despite the name, planetary nebulae 
+                            have nothing to do with planets.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-stellar">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-cards" id="processes">
+        <div class="container">
+            <div class="row">
+                
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInLeft">
+                    <div class="info-card stellar-card-fusion">
+                       
+                        <h3 class="info-title">
+                            Nuclear Fusion
+                        </h3>
+                        <p class="feature-description" style="margin-bottom: 1.5rem;">
+                            The engine of stellar evolution. Fusion converts lighter elements into heavier ones, 
+                            releasing enormous energy. The main sequence fuses hydrogen to helium; later stages 
+                            fuse helium to carbon, oxygen, and up to iron.
+                        </p>
+                        <div class="info-button">
+                            <button class="btn btn-stellar">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInUp">
+                    <div class="info-card stellar-card-winds">
+                        <h3 class="info-title">
+                             Stellar Winds
+                        </h3>
+                        <p class="feature-description" style="margin-bottom: 1.5rem;">
+                            Stars continuously lose mass through stellar winds. Red giants and supergiants have 
+                            particularly strong winds that return processed material to the interstellar medium, 
+                            enriching it with heavy elements for future star formation.
+                        </p>
+                        <div class="info-button">
+                            <button class="btn btn-stellar">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 animate__animated animate__fadeInRight">
+                    <div class="info-card stellar-card-remnants">
+                        <h3 class="info-title">
+                             Stellar Remnants
+                        </h3>
+                        <p class="feature-description" style="margin-bottom: 1.5rem;">
+                            Final states depend on initial mass: white dwarfs (≤8M☉), neutron stars (8-20M☉), 
+                            or black holes (>20M☉). These remnants can continue to influence their surroundings 
+                            for billions of years.
+                        </p>
+                        <div class="info-button">
+                            <button class="btn btn-stellar">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade stellar-modal" id="stellarDetailModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Stellar Evolution</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="container-fluid p-0">
+                        <div class="row g-0">
+                            <div class="col-12">
+                                <div class="modal-image-container">
+                                    <img id="stellarModalImage" src="" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                            
+                            <div class="col-12">
+                                <div class="modal-content-container">
+                                    <h3 class="modal-feature-title" id="stellarModalTitle"></h3>
+                                    <p class="modal-description" id="stellarModalDescription"></p>
+                                    
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Key Features</h5>
+                                            <ul class="info-list" id="stellarModalInfoList"></ul>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <h5 class="modal-section-title">Quick Facts</h5>
+                                            <div class="facts-grid" id="stellarModalFactsGrid"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="additional-details" id="stellarModalAdditional"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                        <i class="fas fa-times"></i> Close
+                    </button>
+                    <button type="button" class="btn btn-stellar btn-sm" id="stellarLearnMoreBtn">
+                        <i class="fas fa-rocket"></i> Explore More
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+    createStars();
+
+    const stellarModalData = [
+        {
+            title: "Stellar Nursery",
+            description: "Stars are born within giant molecular clouds, vast regions of gas and dust where gravity causes collapse and initiates star formation.",
+            features: [
+                "Location: Giant molecular clouds (GMCs)",
+                "Mass: 10³ to 10⁶ solar masses",
+                "Temperature: 10-20 K (extremely cold)",
+                "Trigger mechanisms: Supernova shockwaves, spiral density waves",
+                "First stage: Bok globules collapse into protostars"
+            ],
+            facts: [
+                { label: "Cloud Mass", value: "10³-10⁶ M☉" },
+                { label: "Temperature", value: "10-20 K" },
+                { label: "Density", value: "10²-10⁶ molecules/cm³" },
+                { label: "Size", value: "Up to 300 ly across" }
+            ],
+            additional: "The Orion Nebula is one of the closest and most studied stellar nurseries, only 1,344 light-years away."
+        },
+        {
+            title: "Main Sequence",
+            description: "The longest phase in a star's life, where hydrogen fusion in the core provides energy and maintains hydrostatic equilibrium.",
+            features: [
+                "Duration: 90% of stellar lifetime",
+                "Energy source: Hydrogen fusion (proton-proton chain or CNO cycle)",
+                "Stability: Balance between gravity and radiation pressure",
+                "Mass-luminosity: L ∝ M³·⁵ for main sequence stars",
+                "Types: O, B, A, F, G, K, M (hottest to coolest)"
+            ],
+            facts: [
+                { label: "Sun's Duration", value: "10B years total" },
+                { label: "Mass Range", value: "0.08-50 M☉" },
+                { label: "Luminosity Law", value: "L ∝ M³·⁵" },
+                { label: "Temperature", value: "2,500-50,000 K" }
+            ],
+            additional: "More massive stars burn through their fuel much faster—a 10 solar mass star lasts only 20 million years on main sequence."
+        },
+        {
+            title: "Red Giant Phase",
+            description: "When core hydrogen is exhausted, stars expand dramatically, becoming red giants as they begin burning hydrogen in a shell around the core.",
+            features: [
+                "Expansion: Up to 100-200 times original size",
+                "Luminosity: Increases 1,000-10,000 times",
+                "Surface temperature: Cools to 3,000-4,000 K",
+                "Core contraction: Heats up to 100 million K",
+                "Planetary effects: Inner planets may be engulfed"
+            ],
+            facts: [
+                { label: "Expansion Factor", value: "100-200x" },
+                { label: "Luminosity", value: "1,000-10,000x" },
+                { label: "Temperature", value: "3,000-4,000 K" },
+                { label: "Core Temp", value: "100M K" }
+            ],
+            additional: "In about 5 billion years, the Sun will expand to about Earth's orbit as a red giant."
+        },
+        {
+            title: "Helium Fusion",
+            description: "When the core reaches ~100 million K, helium fusion begins through the triple-alpha process, creating carbon and oxygen.",
+            features: [
+                "Process: Triple-alpha process (3He → C)",
+                "Temperature: 100-200 million K required",
+                "Energy release: Less efficient than hydrogen fusion",
+                "Helium flash: Sudden ignition in low-mass stars",
+                "Further fusion: Carbon can fuse in massive stars"
+            ],
+            facts: [
+                { label: "Ignition Temp", value: "100M K" },
+                { label: "Process", value: "Triple-alpha" },
+                { label: "Products", value: "Carbon, oxygen" },
+                { label: "Duration", value: "~100M years" }
+            ],
+            additional: "The helium flash in low-mass stars releases as much energy in minutes as the Sun does in 100,000 years."
+        },
+        {
+            title: "Asymptotic Giant Branch",
+            description: "A brief but dramatic phase for intermediate-mass stars, characterized by double shell burning and intense mass loss.",
+            features: [
+                "Structure: Carbon-oxygen core with H and He burning shells",
+                "Thermal pulses: Periodic instability every 10,000-100,000 years",
+                "Mass loss: Up to 10⁻⁴ M☉ per year",
+                "Dredge-ups: Bring processed material to surface",
+                "Duration: Only ~1 million years"
+            ],
+            facts: [
+                { label: "Mass Range", value: "0.6-10 M☉" },
+                { label: "Mass Loss", value: "10⁻⁴ M☉/year" },
+                { label: "Pulse Interval", value: "10k-100k years" },
+                { label: "Duration", value: "~1M years" }
+            ],
+            additional: "AGB stars are responsible for producing about half of the elements heavier than iron through the s-process."
+        },
+        {
+            title: "Planetary Nebula",
+            description: "The beautiful final display of low to intermediate mass stars, where expelled outer layers form intricate nebular structures.",
+            features: [
+                "Formation: Expelled outer layers of AGB stars",
+                "Central star: Hot white dwarf (30,000-100,000 K)",
+                "Ionization: Ultraviolet radiation illuminates nebula",
+                "Shapes: Bipolar, elliptical, spherical",
+                "Lifespan: 10,000-20,000 years"
+            ],
+            facts: [
+                { label: "Temperature", value: "30k-100k K" },
+                { label: "Expansion Speed", value: "20-30 km/s" },
+                { label: "Lifespan", value: "10k-20k years" },
+                { label: "Mass", value: "0.1-1 M☉ of gas" }
+            ],
+            additional: "Planetary nebulae have nothing to do with planets—the name comes from their round, planet-like appearance in early telescopes."
+        },
+        {
+            title: "Nuclear Fusion",
+            description: "The engine that powers stars, converting lighter elements into heavier ones and releasing tremendous amounts of energy.",
+            features: [
+                "Hydrogen fusion: Proton-proton chain (low mass) or CNO cycle (high mass)",
+                "Helium fusion: Triple-alpha process (3He → C)",
+                "Advanced burning: C, O, Ne, Si fusion in massive stars",
+                "Energy production: Mass converted to energy via E=mc²",
+                "Final product: Iron (end of exothermic fusion)"
+            ],
+            facts: [
+                { label: "Sun's Fusion Rate", value: "620M tons/s" },
+                { label: "Energy Conversion", value: "0.7% mass to energy" },
+                { label: "Iron Core", value: "Fusion endpoint" },
+                { label: "Temperature Range", value: "10M-3B K" }
+            ],
+            additional: "All elements heavier than hydrogen and helium were created by stellar nucleosynthesis in stars or supernovae."
+        },
+        {
+            title: "Stellar Winds",
+            description: "Continuous mass loss from stars throughout their evolution, returning processed material to the interstellar medium.",
+            features: [
+                "Solar wind: ~10⁻¹⁴ M☉/year (Sun)",
+                "Red giant winds: Up to 10⁻⁶ M☉/year",
+                "Superwind phase: Up to 10⁻⁴ M☉/year (AGB stars)",
+                "Composition: Enriched with heavy elements",
+                "Effects: Shape planetary nebulae, enrich ISM"
+            ],
+            facts: [
+                { label: "Solar Wind", value: "10⁻¹⁴ M☉/year" },
+                { label: "Red Giant Wind", value: "10⁻⁶ M☉/year" },
+                { label: "Superwind", value: "10⁻⁴ M☉/year" },
+                { label: "Speed", value: "10-3,000 km/s" }
+            ],
+            additional: "Over its lifetime, the Sun will lose about 0.1% of its mass through solar wind."
+        },
+        {
+            title: "Stellar Remnants",
+            description: "The final states of stars after nuclear fusion ceases, determined primarily by the star's initial mass.",
+            features: [
+                "White dwarfs: ≤8 M☉, supported by electron degeneracy pressure",
+                "Neutron stars: 8-20 M☉, supported by neutron degeneracy pressure",
+                "Black holes: >20 M☉, gravitational collapse continues",
+                "Pulsars: Rapidly rotating neutron stars with beams",
+                "Magnetars: Neutron stars with extreme magnetic fields"
+            ],
+            facts: [
+                { label: "White Dwarf Mass", value: "≤1.44 M☉" },
+                { label: "Neutron Star Size", value: "~20 km diameter" },
+                { label: "Black Hole Formation", value: ">3 M☉ remnant" },
+                { label: "Pulsar Rotation", value: "Up to 716 Hz" }
+            ],
+            additional: "The Chandrasekhar limit (1.44 M☉) is the maximum mass for a stable white dwarf."
+        }
+    ];
+
+    const stellarModal = new bootstrap.Modal(document.getElementById('stellarDetailModal'));
+    
+    document.querySelectorAll('.cards-section .btn-stellar').forEach((button, index) => {
+        button.addEventListener('click', function () {
+            const card = this.closest('.feature-card');
+            const imgSrc = card.querySelector('img').src;
+            const data = stellarModalData[index];
+            
+            document.getElementById('stellarModalImage').src = imgSrc;
+            document.getElementById('stellarModalImage').alt = data.title;
+            
+            document.getElementById('stellarModalTitle').textContent = data.title;
+            document.getElementById('stellarModalDescription').textContent = data.description;
+            
+            const infoList = document.getElementById('stellarModalInfoList');
+            infoList.innerHTML = '';
+            data.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                infoList.appendChild(li);
+            });
+            
+            const factsGrid = document.getElementById('stellarModalFactsGrid');
+            factsGrid.innerHTML = '';
+            data.facts.forEach(fact => {
+                const factCard = document.createElement('div');
+                factCard.className = 'fact-card';
+                factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                factsGrid.appendChild(factCard);
+            });
+            
+            document.getElementById('stellarModalAdditional').innerHTML = `
+                <div class="alert alert-stellar">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+            
+            document.getElementById('stellarLearnMoreBtn').onclick = function() {
+                alert(`Opening detailed information about: ${data.title}\n\nThis would take you to a dedicated page about ${data.title} in stellar evolution.`);
+            };
+            
+            stellarModal.show();
+        });
+    });
+
+    document.querySelectorAll('.info-cards .btn-stellar').forEach((button, index) => {
+        button.addEventListener('click', function () {
+            const startIndex = 6; 
+            const data = stellarModalData[startIndex + index];
+            
+            const tempModal = new bootstrap.Modal(document.getElementById('stellarDetailModal'));
+            
+            const imgSrc = 'assets/images/stellar nursery.jfif'; 
+            document.getElementById('stellarModalImage').src = imgSrc;
+            document.getElementById('stellarModalImage').alt = data.title;
+            
+            document.getElementById('stellarModalTitle').textContent = data.title;
+            document.getElementById('stellarModalDescription').textContent = data.description;
+            
+            const infoList = document.getElementById('stellarModalInfoList');
+            infoList.innerHTML = '';
+            data.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                infoList.appendChild(li);
+            });
+
+            const factsGrid = document.getElementById('stellarModalFactsGrid');
+            factsGrid.innerHTML = '';
+            data.facts.forEach(fact => {
+                const factCard = document.createElement('div');
+                factCard.className = 'fact-card';
+                factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                factsGrid.appendChild(factCard);
+            });
+            
+            document.getElementById('stellarModalAdditional').innerHTML = `
+                <div class="alert alert-stellar">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+
+            tempModal.show();
+        });
+    });
+
+    document.querySelectorAll('.stellar-hero .feature-card .btn-stellar').forEach((button, index) => {
+        button.addEventListener('click', function () {
+            const finalStatesData = [
+                {
+                    title: "White Dwarfs",
+                    description: "The final evolutionary state for the vast majority of stars, white dwarfs are incredibly dense remnants supported by electron degeneracy pressure.",
+                    features: [
+                        "Mass: Typically 0.6 M☉ (Chandrasekhar limit: 1.44 M☉)",
+                        "Size: Earth-sized (~12,000 km diameter)",
+                        "Density: 10⁶-10⁹ g/cm³ (a teaspoon weighs tons)",
+                        "Composition: Carbon-oxygen (low mass) or oxygen-neon (higher mass)",
+                        "Cooling: Gradual loss of thermal energy over billions of years",
+                        "Binary systems: Can cause novae or Type Ia supernovae",
+                        "Crystallization: Carbon cores may crystallize into diamond",
+                        "Planetary systems: May retain disrupted planetary systems"
+                    ],
+                    facts: [
+                        { label: "Typical Mass", value: "0.6 M☉" },
+                        { label: "Max Mass", value: "1.44 M☉" },
+                        { label: "Size", value: "Earth-sized" },
+                        { label: "Density", value: "10⁶-10⁹ g/cm³" }
+                    ],
+                    additional: "White dwarfs don't generate energy through fusion—they simply cool slowly over trillions of years."
+                },
+                {
+                    title: "Supernovae & Neutron Stars",
+                    description: "The spectacular deaths of massive stars that create neutron stars and enrich the universe with heavy elements.",
+                    features: [
+                        "Type II: Core-collapse of massive stars (>8 M☉)",
+                        "Neutron stars: ~20 km diameter, 1-2 M☉",
+                        "Density: 10¹⁴ g/cm³ (nuclear density)",
+                        "Pulsars: Rotating neutron stars with beams",
+                        "Magnetars: Extreme magnetic fields (10¹⁴-10¹⁵ Gauss)",
+                        "Supernova remnants: Expanding shells of gas",
+                        "Nucleosynthesis: Produces elements heavier than iron",
+                        "Gravitational waves: Detected from neutron star mergers"
+                    ],
+                    facts: [
+                        { label: "Neutron Star Size", value: "~20 km" },
+                        { label: "Density", value: "10¹⁴ g/cm³" },
+                        { label: "Rotation", value: "Up to 716 Hz" },
+                        { label: "Magnetic Field", value: "10¹⁴-10¹⁵ G" }
+                    ],
+                    additional: "A neutron star's magnetic field is a quadrillion times stronger than Earth's magnetic field."
+                }
+            ];
+            
+            const data = finalStatesData[index];
+            
+            const tempModal = new bootstrap.Modal(document.getElementById('stellarDetailModal'));
+            
+            document.getElementById('stellarModalImage').src = index === 0 ? 'assets/images/Planetary Nebula.webp' : 'assets/images/Main Sequence.jfif';
+            document.getElementById('stellarModalImage').alt = data.title;
+            
+            document.getElementById('stellarModalTitle').textContent = data.title;
+            document.getElementById('stellarModalDescription').textContent = data.description;
+            
+            const infoList = document.getElementById('stellarModalInfoList');
+            infoList.innerHTML = '';
+            data.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                infoList.appendChild(li);
+            });
+            
+            const factsGrid = document.getElementById('stellarModalFactsGrid');
+            factsGrid.innerHTML = '';
+            data.facts.forEach(fact => {
+                const factCard = document.createElement('div');
+                factCard.className = 'fact-card';
+                factCard.innerHTML = `
+                    <div class="fact-label">${fact.label}</div>
+                    <div class="fact-value">${fact.value}</div>
+                `;
+                factsGrid.appendChild(factCard);
+            });
+            
+            document.getElementById('stellarModalAdditional').innerHTML = `
+                <div class="alert alert-stellar">
+                    <i class="fas fa-info-circle"></i> ${data.additional}
+                </div>
+            `;
+            
+            tempModal.show();
+        });
+    });
+
+    document.querySelectorAll('.cards-section .btn-stellar').forEach((button, index) => {
+        const section = this.closest('.cards-section');
+        if (section && section.querySelector('h2').textContent.includes('Stellar Evolution Research')) {
+            button.addEventListener('click', function () {
+                const researchData = {
+                    title: "Stellar Evolution Research",
+                    description: "Modern astrophysics uses multiple techniques to understand stellar evolution, from observational astronomy to sophisticated computer simulations.",
+                    features: [
+                        "Observational techniques: Photometry, spectroscopy, asteroseismology",
+                        "Stellar clusters: Natural laboratories with stars of same age",
+                        "Space telescopes: Hubble, Chandra, Spitzer, Kepler, TESS",
+                        "Computer simulations: 1D, 2D, and 3D hydrodynamic models",
+                        "Nucleosynthesis codes: Calculate elemental production",
+                        "Asteroseismology: Studying stellar oscillations like seismology",
+                        "Binary systems: Important for mass determination",
+                        "Future missions: James Webb Space Telescope, PLATO, LISA"
+                    ],
+                    facts: [
+                        { label: "Hubble Age", value: "13.8B years" },
+                        { label: "Kepler Stars", value: "150,000 monitored" },
+                        { label: "Simulation Scale", value: "Up to 3D" },
+                        { label: "Oscillation Study", value: "Asteroseismology" }
+                    ],
+                    additional: "The study of stellar evolution helped establish the age of the universe and our understanding of element formation."
+                };
+                
+                const tempModal = new bootstrap.Modal(document.getElementById('stellarDetailModal'));
+                
+                document.getElementById('stellarModalImage').src = 'assets/images/stellar nursery.jfif';
+                document.getElementById('stellarModalImage').alt = researchData.title;
+                
+                document.getElementById('stellarModalTitle').textContent = researchData.title;
+                document.getElementById('stellarModalDescription').textContent = researchData.description;
+                
+                const infoList = document.getElementById('stellarModalInfoList');
+                infoList.innerHTML = '';
+                researchData.features.forEach(feature => {
+                    const li = document.createElement('li');
+                    li.textContent = feature;
+                    infoList.appendChild(li);
+                });
+                
+                const factsGrid = document.getElementById('stellarModalFactsGrid');
+                factsGrid.innerHTML = '';
+                researchData.facts.forEach(fact => {
+                    const factCard = document.createElement('div');
+                    factCard.className = 'fact-card';
+                    factCard.innerHTML = `
+                        <div class="fact-label">${fact.label}</div>
+                        <div class="fact-value">${fact.value}</div>
+                    `;
+                    factsGrid.appendChild(factCard);
+                });
+                
+                document.getElementById('stellarModalAdditional').innerHTML = `
+                    <div class="alert alert-stellar">
+                        <i class="fas fa-info-circle"></i> ${researchData.additional}
+                    </div>
+                `;
+                
+                tempModal.show();
+            });
+        }
+    });
+
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+    
+    document.querySelectorAll('.feature-card, .info-card').forEach((el) => {
+        observer.observe(el);
+    });
+});
+
+function createStars() {
+    const starsContainer = document.getElementById('stars');
+    const starCount = 200;
+
+    for (let i = 0; i < starCount; i++) {
+        const star = document.createElement('div');
+        star.classList.add('star');
+
+        const size = Math.random() * 3 + 1;
+        star.style.width = `${size}px`;
+        star.style.height = `${size}px`;
+
+        star.style.left = `${Math.random() * 100}%`;
+        star.style.top = `${Math.random() * 100}%`;
+
+        const duration = Math.random() * 5 + 3;
+        star.style.animationDuration = `${duration}s`;
+
+        star.style.animationDelay = `${Math.random() * 5}s`;
+
+        starsContainer.appendChild(star);
+    }
+}
+
+window.addEventListener('scroll', function () {
+    const navbar = document.querySelector('.navbar');
+    if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+    } else {
+        navbar.classList.remove('scrolled');
+    }
+});
+    </script>
+
+
+    <div id="footer"></div>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        * {
+            text-shadow: none !important;
+            -webkit-text-stroke: 0 !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            filter: none !important;
+            backdrop-filter: none !important;
+            color: var(--neon-blue) !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6,
+        .section-title,
+        .hero-title,
+        .planet-title,
+        .feature-title,
+        .hero-main-title,
+        .milkyway-title,
+        .andromeda-title,
+        .nebula-title,
+        .sun-title,
+        .stellar-title,
+        .jupiter-title,
+        .saturn-title,
+        .uranus-title,
+        .neptune-title,
+        .mars-title,
+        .earth-title,
+        .venus-title,
+        .mercury-title,
+        .about-title,
+        .contact-title,
+        .iss-title,
+        .modal-title,
+        .timeline-title,
+        .card-title,
+        .feature-title {
+            text-shadow: none !important;
+            -webkit-text-stroke: 0 !important;
+            filter: none !important;
+            backdrop-filter: none !important;
+            -webkit-background-clip: initial !important;
+            background-clip: initial !important;
+            -webkit-text-fill-color: initial !important;
+            background: none !important;
+        }
+
+        h1,
+        h2,
+        h3,
+        .section-title,
+        .about-title,
+        .contact-title {
+            color: var(--neon-blue) !important;
+        }
+
+        .mercury-title,
+        .mercury-hero h1 {
+            color: var(--mercury-light) !important;
+        }
+
+        .venus-title,
+        .venus-hero h1 {
+            color: var(--venus-yellow) !important;
+        }
+
+        .earth-title,
+        .earth-hero h1 {
+            color: var(--earth-blue) !important;
+        }
+
+        .mars-title,
+        .mars-hero h1 {
+            color: var(--mars-red) !important;
+        }
+
+        .jupiter-title,
+        .jupiter-hero h1 {
+            color: var(--jupiter-brown) !important;
+        }
+
+        .saturn-title,
+        .saturn-hero h1 {
+            color: var(--saturn-gold) !important;
+        }
+
+        .uranus-title,
+        .uranus-hero h1 {
+            color: var(--uranus-blue) !important;
+        }
+
+        .neptune-title,
+        .neptune-hero h1 {
+            color: var(--andromeda-cyan) !important;
+        }
+
+        .sun-title,
+        .sun-hero h1 {
+            color: var(--sun-yellow) !important;
+        }
+
+        .stellar-title,
+        .stellar-hero h1 {
+            color: var(--star-gold) !important;
+        }
+
+        .milkyway-title,
+        .milkyway-hero h1 {
+            color: var(--galaxy-cyan) !important;
+        }
+
+        .andromeda-title,
+        .andromeda-hero h1 {
+            color: var(--andromeda-cyan) !important;
+        }
+
+        .nebula-title,
+        .nebula-hero h1 {
+            color: var(--nebula-cyan) !important;
+        }
+
+        .iss-title,
+        .iss-hero h1 {
+            color: var(--iss-blue) !important;
+        }
+
+        .planet-title {
+            color: var(--planet-orange) !important;
+        }
+
+        .feature-title {
+            color: var(--comet-green) !important;
+        }
+
+        .card-title {
+            color: var(--starlight) !important;
+        }
+
+        h1,
+        h2,
+        h3 {
+            text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+        }
+
+        .hero-main-title,
+        .milkyway-title,
+        .andromeda-title,
+        .nebula-title,
+        .sun-title,
+        .stellar-title,
+        .jupiter-title,
+        .saturn-title,
+        .uranus-title,
+        .neptune-title,
+        .mars-title,
+        .earth-title,
+        .venus-title,
+        .mercury-title {
+            background: none !important;
+            background-image: none !important;
+        }
+    </style>
+</head>
+
+<body>
+    
+<div class="stars" ></div>
+    <div id="header"></div>
+
+    <section class="earth-hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-main-title animate__animated animate__fadeInDown">
+                        EVOLUTION OF EARTH
+                    </h1>
+                    <p class="hero-subtitle animate__animated animate__fadeInUp animate__delay-1s">
+                        A 4.5 billion year journey from a molten ball to the living planet we call home.
+                        Witness the incredible transformation of our world through geological ages.
+                    </p>
+                    <div class="hero-buttons mt-4">
+                        <a href="#timeline"
+                            class="btn btn-earth me-3 animate__animated animate__fadeInUp animate__delay-2s">
+                             Explore Timeline
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+<img src="assets/images/aaa.gif" alt="">
+
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="what-is-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <h2>Earth's Formation Story</h2>
+                <p class="section-subtitle">Understanding our planet's incredible journey through time</p>
+            </div>
+
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="info-card">
+                        <h3>From Cosmic Dust to Planet</h3>
+                        <p>
+                            Earth formed 4.54 billion years ago from the solar nebula - a cloud of gas and dust left
+                            over
+                            from the Sun's formation. Through accretion, particles collided and stuck together,
+                            eventually
+                            forming our planet.
+                        </p>
+                    </div>
+
+                    <div class="info-card mt-4">   
+                        <h3>The Gift of Water</h3>
+                        <p>
+                            Earth's water likely arrived through comet impacts during the Late Heavy Bombardment
+                            period.
+                            This water created the oceans, which became the cradle for the first life forms
+                            approximately
+                            3.8 billion years ago.
+                        </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="info-card">
+                        <h3>The Great Oxygenation</h3>
+                        <p>
+                            About 2.4 billion years ago, cyanobacteria began producing oxygen through
+                            photosynthesis.
+                            This transformed Earth's atmosphere from methane-rich to oxygen-rich, enabling complex
+                            life
+                            to evolve.
+                        </p>
+                    </div>
+
+                    <div class="info-card mt-4">
+                        <h3>Ice Age Cycles</h3>
+                        <p>
+                            Earth has experienced at least five major ice ages. The most recent began about 2.6
+                            million
+                            years ago and continues today, with glaciers advancing and retreating in cycles.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="life-section section-padding" id="eras">
+        <div class="container">
+            <div class="section-header">
+                <h2>Evolution of Life on Earth</h2>
+                <p class="section-subtitle">From single cells to complex civilizations</p>
+            </div>
+
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="life-card">
+                        <div class="life-stage">Stage 1</div>
+                        <h4>Single-Celled Life</h4>
+                        <p>3.8 billion years ago, simple bacteria-like organisms appeared in hydrothermal vents.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="life-card">
+                        <div class="life-stage">Stage 2</div>
+                        <h4>Complex Cells</h4>
+                        <p>2.1 billion years ago, eukaryotic cells with nuclei and organelles evolved.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="life-card">
+                        <div class="life-stage">Stage 3</div>
+                        <h4>Multicellular Life</h4>
+                        <p>600 million years ago, organisms with multiple cells specialized for different functions.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="life-card">
+                        <div class="life-stage">Stage 4</div>
+                        <h4>Cambrian Explosion</h4>
+                        <p>541 million years ago, rapid diversification of complex animals with hard shells.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="life-card">
+                        <div class="life-stage">Stage 5</div>
+                        <h4>Life on Land</h4>
+                        <p>470 million years ago, plants colonized land, followed by insects and amphibians.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4">
+                    <div class="life-card">
+                        <div class="life-stage">Stage 6</div>
+                        <h4>Human Civilization</h4>
+                        <p>10,000 years ago, agriculture began, leading to cities, writing, and modern civilization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <div id="footer"></div>
+
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>

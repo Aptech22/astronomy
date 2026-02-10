@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="Description" content="Spacecore - Explore the wonders of the universe" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+          <style>
+    * { 
+        text-shadow: none !important; 
+        -webkit-text-stroke: 0 !important;
+    }
+    h1, h2, h3, h4, h5, h6 { 
+        filter: none !important; 
+        backdrop-filter: none !important;
+        color: var(--neon-blue) !important;
+    }
+h1, h2, h3, h4, h5, h6,
+.section-title,
+.hero-title,
+.planet-title,
+.feature-title,
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title,
+.about-title,
+.contact-title,
+.iss-title,
+.modal-title,
+.timeline-title,
+.card-title,
+.feature-title {
+    text-shadow: none !important;
+    -webkit-text-stroke: 0 !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-background-clip: initial !important;
+    background-clip: initial !important;
+    -webkit-text-fill-color: initial !important;
+    background: none !important;
+}
+
+h1, h2, h3,
+.section-title,
+.about-title,
+.contact-title {
+    color: var(--neon-blue) !important;
+}
+
+.mercury-title,
+.mercury-hero h1 {
+    color: var(--mercury-light) !important;
+}
+
+.venus-title,
+.venus-hero h1 {
+    color: var(--venus-yellow) !important;
+}
+
+.earth-title,
+.earth-hero h1 {
+    color: var(--earth-blue) !important;
+}
+
+.mars-title,
+.mars-hero h1 {
+    color: var(--mars-red) !important;
+}
+
+.jupiter-title,
+.jupiter-hero h1 {
+    color: var(--jupiter-brown) !important;
+}
+
+.saturn-title,
+.saturn-hero h1 {
+    color: var(--saturn-gold) !important;
+}
+
+.uranus-title,
+.uranus-hero h1 {
+    color: var(--uranus-blue) !important;
+}
+
+.neptune-title,
+.neptune-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.sun-title,
+.sun-hero h1 {
+    color: var(--sun-yellow) !important;
+}
+
+.stellar-title,
+.stellar-hero h1 {
+    color: var(--star-gold) !important;
+}
+
+.milkyway-title,
+.milkyway-hero h1 {
+    color: var(--galaxy-cyan) !important;
+}
+
+.andromeda-title,
+.andromeda-hero h1 {
+    color: var(--andromeda-cyan) !important;
+}
+
+.nebula-title,
+.nebula-hero h1 {
+    color: var(--nebula-cyan) !important;
+}
+
+.iss-title,
+.iss-hero h1 {
+    color: var(--iss-blue) !important;
+}
+
+.planet-title {
+    color: var(--planet-orange) !important;
+}
+
+.feature-title {
+    color: var(--comet-green) !important;
+}
+
+.card-title {
+    color: var(--starlight) !important;
+}
+
+h1, h2, h3 {
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+.hero-main-title,
+.milkyway-title,
+.andromeda-title,
+.nebula-title,
+.sun-title,
+.stellar-title,
+.jupiter-title,
+.saturn-title,
+.uranus-title,
+.neptune-title,
+.mars-title,
+.earth-title,
+.venus-title,
+.mercury-title {
+    background: none !important;
+    background-image: none !important;
+}
+</style>
+</head>
+
+
+<body>
+
+<div class="stars" ></div>
+    <div id="header"></div>    
+
+    <section class="sun-hero" id="overview">
+        <div class="container">
+            <h1 class="sun-title animate__animated animate__fadeInDown text-center">The Sun</h1>
+            <p class="sun-subtitle animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                The star at the center of our Solar System. A nearly perfect sphere of hot plasma, 
+                the Sun provides the energy necessary for life on Earth. It accounts for 99.86% of 
+                the total mass of the Solar System and is about 4.6 billion years old.
+            </p>
+
+            <div class="planet-stats animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                <div class="row">
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">1.3927M km</div>
+                            <div class="stat-label">Diameter</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">~4.6B years</div>
+                            <div class="stat-label">Age</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">5778 K</div>
+                            <div class="stat-label">Surface Temp</div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-6">
+                        <div class="stat-item">
+                            <div class="stat-value">8 planets</div>
+                            <div class="stat-label">Orbiting Planets</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cards-section" id="features">
+        <div class="container">
+            <h2 class="section-title animate__animated animate__fadeIn">The Sun's Spectacular Features</h2>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.1s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                               <img src="assets/images/S-NUCLEAR.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Nuclear Fusion Core</h3>
+                        <p class="feature-description">
+                            At its core, the Sun fuses about 600 million tons of hydrogen into helium every second, 
+                            converting 4 million tons of matter into energy. This nuclear fusion process has been 
+                            ongoing for 4.6 billion years and will continue for about 5 billion more years.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-sun">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                 <img src="assets/images/s-SOLAR.jpeg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Solar Energy Output</h3>
+                        <p class="feature-description">
+                            The Sun emits 3.86×10²⁶ watts of energy, with Earth receiving about 1,360 watts per square 
+                            meter. Just one hour of sunlight could power the entire world for a year if efficiently 
+                            captured. This energy drives Earth's climate and weather systems.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-sun">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.3s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                               <img src="assets/images/S-MG.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Magnetic Activity</h3>
+                        <p class="feature-description">
+                            The Sun has a powerful magnetic field that drives the 11-year solar cycle. This cycle 
+                            includes sunspots, solar flares, and coronal mass ejections. These phenomena can affect 
+                            Earth's power grids, satellites, and create beautiful auroras.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-sun">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                               <img src="assets/images/S SOLARATMOS.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Solar Atmosphere</h3>
+                        <p class="feature-description">
+                            The Sun's atmosphere consists of three main layers: the photosphere (visible surface), 
+                            the chromosphere, and the corona. The corona extends millions of kilometers into space 
+                            and is hotter than the surface, reaching temperatures of 1-3 million degrees Celsius.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-sun">
+                                 <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.5s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                                <img src="assets/images/SOLAR WINDS.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Solar Wind</h3>
+                        <p class="feature-description">
+                            The Sun constantly emits a stream of charged particles called the solar wind, traveling 
+                            at speeds of 400-800 km/s. This wind creates the heliosphere that extends far beyond 
+                            Pluto. When interacting with Earth's magnetic field, it causes auroras and geomagnetic 
+                            storms.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-sun">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mb-4 animate__animated animate__fadeInUp" style="animation-delay: 0.6s">
+                    <div class="feature-card">
+                        <div class="feature-image">
+                            <div class="image-placeholder">
+                              <img src="assets/images/LIFE CUCLE.jpg" alt="">
+                            </div>
+                        </div>
+                        <h3 class="feature-title">Solar Life Cycle</h3>
+                        <p class="feature-description">
+                            The Sun is currently a main-sequence star (G-type yellow dwarf) and is about halfway 
+                            through its 10-billion-year lifespan. In about 5 billion years, it will expand into a 
+                            red giant, eventually shedding its outer layers to form a planetary nebula, leaving 
+                            behind a white dwarf.
+                        </p>
+                        <div class="feature-button">
+                            <button class="btn btn-sun">
+                                <i class="fas fa-search"></i> See Details
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-cards" id="structure">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4 animate__animated animate__fadeInLeft">
+                <div class="info-card sun-card-structure">
+                    
+                    <h3 class="info-title">
+                         Internal Structure
+                    </h3>
+                    <p class="feature-description" style="margin-bottom: 1.5rem;">
+                        The Sun consists of six layers: core, radiative zone, convective zone, photosphere, 
+                        chromosphere, and corona. The core temperature reaches 15 million°C where fusion occurs. 
+                        Energy takes about 170,000 years to travel from the core to the photosphere.
+                    </p>
+                    <div class="info-button">
+                        <button class="btn btn-sun">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 animate__animated animate__fadeInUp">
+                <div class="info-card sun-card-cycles">
+                    <h3 class="info-title">
+                         Sunspots & Solar Cycles
+                    </h3>
+                    <p class="feature-description" style="margin-bottom: 1.5rem;">
+                        Sunspots are temporary phenomena caused by intense magnetic activity. They appear 
+                        darker because they're cooler than surrounding areas. The number of sunspots follows 
+                        an 11-year cycle, with solar maximum featuring increased solar flares and coronal 
+                        mass ejections.
+                    </p>
+                    <div class="info-button">
+                        <button class="btn btn-sun">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4 animate__animated animate__fadeInRight">
+                <div class="info-card sun-card-influence">
+                    
+                    <h3 class="info-title">
+                         Solar Influence on Earth
+                    </h3>
+                    <p class="feature-description" style="margin-bottom: 1.5rem;">
+                        The Sun drives Earth's climate, seasons, and weather. Solar activity affects satellite 
+                        communications, power grids, and GPS systems. The Sun's ultraviolet radiation is 
+                        essential for vitamin D production but also causes skin damage and affects atmospheric 
+                        chemistry.
+                    </p>
+                    <div class="info-button">
+                        <button class="btn btn-sun">
+                            <i class="fas fa-search"></i> See Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal fade sun-modal" id="sunDetailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Sun Details</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="container-fluid p-0">
+                    <div class="row g-0">
+                        <div class="col-12">
+                            <div class="modal-image-container">
+                                <img id="sunModalImage" src="" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                        
+                        <div class="col-12">
+                            <div class="modal-content-container">
+                                <h3 class="modal-feature-title" id="sunModalTitle"></h3>
+                                <p class="modal-description" id="sunModalDescription"></p>
+                                
+                                <div class="row">
+                                    <div class="col-md-6">
+                                        <h5 class="modal-section-title">Key Features</h5>
+                                        <ul class="info-list" id="sunModalInfoList"></ul>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <h5 class="modal-section-title">Quick Facts</h5>
+                                        <div class="facts-grid" id="sunModalFactsGrid"></div>
+                                    </div>
+                                </div>
+                                
+                                <div class="additional-details" id="sunModalAdditional"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">
+                    <i class="fas fa-times"></i> Close
+                </button>
+                <button type="button" class="btn btn-sun btn-sm" id="sunLearnMoreBtn">
+                    <i class="fas fa-rocket"></i> Explore More
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    const sunModalData = [
+        {
+            title: "Nuclear Fusion Core",
+            description: "The Sun's core is where nuclear fusion occurs, converting hydrogen into helium and releasing enormous amounts of energy that power the entire Solar System.",
+            features: [
+                "Temperature: 15 million °C (27 million °F)",
+                "Pressure: 250 billion atmospheres",
+                "Fusion rate: 620 million metric tons of hydrogen per second",
+                "Energy production: 3.8×10²⁶ watts (386 yottawatts)",
+                "Process: Proton-proton chain reaction"
+            ],
+            facts: [
+                { label: "Core Temperature", value: "15M °C" },
+                { label: "Fusion Rate", value: "620M tons/s" },
+                { label: "Energy Output", value: "386 yottawatts" },
+                { label: "Process", value: "p-p chain" }
+            ],
+            additional: "The energy produced in the core takes between 10,000 to 170,000 years to reach the surface."
+        },
+        {
+            title: "Solar Energy Output",
+            description: "The Sun emits an enormous amount of energy, with Earth receiving only a tiny fraction—about one two-billionth of the total solar output.",
+            features: [
+                "Total luminosity: 3.828×10²⁶ watts",
+                "Earth receives: 1,360 watts/m² (solar constant)",
+                "Solar energy per hour: Could power Earth for a year",
+                "Conversion efficiency: 0.000000045% of mass to energy",
+                "Radiation types: Visible light, infrared, ultraviolet, X-rays"
+            ],
+            facts: [
+                { label: "Total Output", value: "3.828×10²⁶ W" },
+                { label: "Earth Receives", value: "1,360 W/m²" },
+                { label: "Mass Conversion", value: "0.0000045%" },
+                { label: "Age", value: "4.6B years" }
+            ],
+            additional: "The Sun has converted about 100 Earth masses of hydrogen into helium over its lifetime."
+        },
+        {
+            title: "Magnetic Activity",
+            description: "The Sun's magnetic field drives solar activity including sunspots, solar flares, and coronal mass ejections, following an 11-year cycle.",
+            features: [
+                "Solar cycle: 11-year period of activity",
+                "Sunspots: Cooler regions caused by magnetic activity",
+                "Solar flares: Sudden energy releases (10²⁵ joules)",
+                "Coronal mass ejections: Billion-ton plasma clouds",
+                "Magnetic field strength: 1-3 gauss (varies)"
+            ],
+            facts: [
+                { label: "Cycle Period", value: "11 years" },
+                { label: "Flare Energy", value: "10²⁵ joules" },
+                { label: "Field Strength", value: "1-3 gauss" },
+                { label: "Last Maximum", value: "2014" }
+            ],
+            additional: "The Sun's magnetic field completely reverses polarity every 11 years during solar maximum."
+        },
+        {
+            title: "Solar Atmosphere",
+            description: "The Sun's atmosphere consists of three distinct layers, each with unique characteristics and temperatures that increase outward from the surface.",
+            features: [
+                "Photosphere: Visible surface (5,800 K, 500 km thick)",
+                "Chromosphere: Reddish layer (4,000-25,000 K)",
+                "Corona: Outer atmosphere (1-3 million K)",
+                "Temperature paradox: Corona hotter than surface",
+                "Solar prominences: Loops of plasma following magnetic fields"
+            ],
+            facts: [
+                { label: "Photosphere Temp", value: "5,800 K" },
+                { label: "Corona Temp", value: "1-3M K" },
+                { label: "Chromosphere", value: "2,000 km thick" },
+                { label: "Corona", value: "Millions of km" }
+            ],
+            additional: "The corona's extreme temperature remains one of the biggest mysteries in solar physics."
+        },
+        {
+            title: "Solar Wind",
+            description: "The solar wind is a continuous stream of charged particles flowing outward from the Sun, creating the heliosphere that extends beyond Pluto.",
+            features: [
+                "Composition: Mostly electrons and protons",
+                "Speed: 400-800 km/s (faster from coronal holes)",
+                "Density: 5-10 particles/cm³ near Earth",
+                "Effects: Creates auroras, affects satellites",
+                "Termination shock: Where solar wind slows"
+            ],
+            facts: [
+                { label: "Wind Speed", value: "400-800 km/s" },
+                { label: "Particle Density", value: "5-10/cm³" },
+                { label: "Heliosphere Size", value: "~120 AU" },
+                { label: "Discovery", value: "1959" }
+            ],
+            additional: "The solar wind extends the Sun's magnetic influence to about four times Pluto's distance."
+        },
+        {
+            title: "Solar Life Cycle",
+            description: "The Sun is a middle-aged star currently in its main sequence phase, with about 5 billion years remaining before significant changes begin.",
+            features: [
+                "Current age: 4.6 billion years",
+                "Main sequence: 10 billion years total",
+                "Red giant phase: Begins in ~5 billion years",
+                "Planetary nebula: Outer layers expelled",
+                "White dwarf: Final stage (Earth-sized)"
+            ],
+            facts: [
+                { label: "Current Age", value: "4.6B years" },
+                { label: "Main Sequence", value: "10B years total" },
+                { label: "Next Phase", value: "Red giant" },
+                { label: "Final Stage", value: "White dwarf" }
+            ],
+            additional: "When the Sun becomes a red giant, it will expand to about Earth's orbit, vaporizing Mercury and Venus."
+        },
+        {
+            title: "Internal Structure",
+            description: "The Sun has a complex layered structure with different energy transport mechanisms in each region, from nuclear fusion in the core to convection near the surface.",
+            features: [
+                "Core: Fusion zone (0-0.25 solar radii)",
+                "Radiative zone: Energy transport by photons (0.25-0.7 R☉)",
+                "Convective zone: Energy transport by plasma motion (0.7-1.0 R☉)",
+                "Tachocline: Boundary between radiative and convective zones",
+                "Energy travel time: 10,000-170,000 years to surface"
+            ],
+            facts: [
+                { label: "Core Radius", value: "0.25 R☉" },
+                { label: "Radiative Zone", value: "0.25-0.7 R☉" },
+                { label: "Convective Zone", value: "0.7-1.0 R☉" },
+                { label: "Energy Travel", value: "10k-170k years" }
+            ],
+            additional: "The tachocline is where the Sun's magnetic field is believed to be generated."
+        },
+        {
+            title: "Sunspots & Solar Cycles",
+            description: "Sunspots are temporary phenomena on the Sun's photosphere that appear as spots darker than surrounding areas, following an 11-year activity cycle.",
+            features: [
+                "Appearance: Darker, cooler regions (3,800-4,800 K)",
+                "Cause: Intense magnetic activity",
+                "Cycle: 11-year period from minimum to maximum",
+                "Maunder Minimum: Period of few sunspots (1645-1715)",
+                "Solar maximum: Increased flares and CMEs"
+            ],
+            facts: [
+                { label: "Sunspot Temp", value: "3,800-4,800 K" },
+                { label: "Cycle Length", value: "11 years" },
+                { label: "Maunder Minimum", value: "1645-1715" },
+                { label: "Next Maximum", value: "2025-2026" }
+            ],
+            additional: "The number of sunspots varies from near zero during solar minimum to over 200 during solar maximum."
+        },
+        {
+            title: "Solar Influence on Earth",
+            description: "The Sun profoundly affects Earth's climate, weather, technology, and biological systems through various mechanisms including radiation and solar wind.",
+            features: [
+                "Climate driver: Primary energy source for Earth",
+                "Auroras: Caused by solar wind interacting with magnetosphere",
+                "Space weather: Can damage satellites and power grids",
+                "Seasonal changes: Due to Earth's axial tilt",
+                "Biological effects: Vitamin D synthesis, circadian rhythms"
+            ],
+            facts: [
+                { label: "Energy to Earth", value: "174 petawatts" },
+                { label: "Aurora Height", value: "80-640 km" },
+                { label: "Space Weather", value: "Affects technology" },
+                { label: "Vitamin D", value: "Sunlight essential" }
+            ],
+            additional: "The Sun's UV radiation both creates and destroys ozone in Earth's atmosphere."
+        },
+        {
+            title: "Amazing Sun Facts",
+            description: "The Sun holds many incredible records and characteristics that make it the most important object in our Solar System.",
+            features: [
+                "Mass dominance: 99.86% of Solar System mass",
+                "Light travel time: 8 minutes 20 seconds to Earth",
+                "Differential rotation: Equator (25 days) vs poles (35 days)",
+                "Energy conversion: 4 million tons matter to energy per second",
+                "Future evolution: Will become white dwarf in 5B years",
+                "Coronal heating: Mystery of million-degree corona",
+                "Ancient worship: Central to many ancient religions",
+                "Solar neutrinos: Billions pass through you every second"
+            ],
+            facts: [
+                { label: "Solar System Mass", value: "99.86%" },
+                { label: "Light Travel Time", value: "8m 20s" },
+                { label: "Rotation", value: "25-35 days" },
+                { label: "Matter Conversion", value: "4M tons/s" }
+            ],
+            additional: "If the Sun were the size of a typical front door, Earth would be the size of a nickel."
+        },
+        {
+            title: "Solar Research & Future",
+            description: "Current and future solar missions are revolutionizing our understanding of the Sun and developing technologies to harness its energy safely.",
+            features: [
+                "Parker Solar Probe: Closest approach to Sun (2025)",
+                "Solar Orbiter: First images of Sun's poles",
+                "Space weather prediction: Protecting satellites and power grids",
+                "Fusion research: Recreating solar energy on Earth",
+                "Solar telescopes: Ground-based and space observatories",
+                "Climate studies: Understanding solar influence on climate",
+                "Heliophysics: Study of Sun-Earth connections",
+                "Future missions: More advanced solar observatories"
+            ],
+            facts: [
+                { label: "Parker Probe", value: "6.2M km approach" },
+                { label: "Solar Orbiter", value: "42M km approach" },
+                { label: "Fusion Research", value: "ITER, etc." },
+                { label: "Space Weather", value: "Critical for tech" }
+            ],
+            additional: "The Parker Solar Probe will eventually fly through the Sun's corona at speeds up to 700,000 km/h."
+        },
+        {
+            title: "Detailed Solar Study",
+            description: "Understanding the Sun's complex structure and dynamics is crucial for predicting space weather and developing sustainable energy sources.",
+            features: [
+                "Core dynamics: Nuclear fusion processes and neutrino production",
+                "Energy transport: Radiation and convection mechanisms",
+                "Magnetic field: Generation and effects on solar activity",
+                "Atmospheric layers: Photosphere, chromosphere, corona interactions",
+                "Solar variability: 11-year cycles and long-term changes",
+                "Heliosphere: Solar wind and interstellar medium interactions",
+                "Observational techniques: Ground-based and space telescopes",
+                "Theoretical models: Simulations of solar interior and atmosphere"
+            ],
+            facts: [
+                { label: "Core Pressure", value: "250B atm" },
+                { label: "Neutrino Flux", value: "65B/cm²/s" },
+                { label: "Magnetic Field", value: "1-3 gauss" },
+                { label: "Solar Observatories", value: "Multiple" }
+            ],
+            additional: "Solar neutrinos provide direct evidence of nuclear fusion in the Sun's core, as they escape immediately after production."
+        }
+    ];
+
+    const sunModal = new bootstrap.Modal(document.getElementById('sunDetailModal'));
+
+    function showSunModal(cardIndex) {
+        const data = sunModalData[cardIndex];
+        
+        const cards = document.querySelectorAll('.feature-card, .info-card');
+        const card = cards[cardIndex];
+        
+        let imgSrc;
+        const imgElement = card.querySelector('img');
+        if (imgElement && imgElement.src) {
+            imgSrc = imgElement.src;
+        } else {
+            imgSrc = "https://images.unsplash.com/photo-1462331940025-496dfbfc7564?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80";
+        }
+        
+        document.getElementById('sunModalImage').src = imgSrc;
+        document.getElementById('sunModalImage').alt = data.title;
+        
+        document.getElementById('sunModalTitle').textContent = data.title;
+        document.getElementById('sunModalDescription').textContent = data.description;
+        
+        const infoList = document.getElementById('sunModalInfoList');
+        infoList.innerHTML = '';
+        data.features.forEach(feature => {
+            const li = document.createElement('li');
+            li.textContent = feature;
+            infoList.appendChild(li);
+        });
+        
+        const factsGrid = document.getElementById('sunModalFactsGrid');
+        factsGrid.innerHTML = '';
+        data.facts.forEach(fact => {
+            const factCard = document.createElement('div');
+            factCard.className = 'fact-card';
+            factCard.innerHTML = `
+                <div class="fact-label">${fact.label}</div>
+                <div class="fact-value">${fact.value}</div>
+            `;
+            factsGrid.appendChild(factCard);
+        });
+        
+        document.getElementById('sunModalAdditional').innerHTML = `
+            <div class="alert alert-sun">
+                <i class="fas fa-info-circle"></i> ${data.additional}
+            </div>
+        `;
+        
+        document.getElementById('sunLearnMoreBtn').onclick = function() {
+            alert(`Opening detailed information about: ${data.title}`);
+            sunModal.hide();
+        };
+        
+        sunModal.show();
+    }
+
+    document.querySelectorAll('.btn-sun').forEach((button, index) => {
+        const newButton = button.cloneNode(true);
+        button.parentNode.replaceChild(newButton, button);
+        
+        newButton.addEventListener('click', function (e) {
+            e.preventDefault();
+            showSunModal(index);
+        });
+    });
+
+    document.querySelectorAll('.feature-card, .info-card').forEach((card, index) => {
+        card.setAttribute('data-index', index);
+    });
+});
+</script>
+
+    <div id="footer"></div>
+</body>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.9.2/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.0/js/bootstrap.min.js"></script>
+<script src="assets/js/header.js"></script>
+<script src="assets/js/footer.js"></script>
+
+</html>
